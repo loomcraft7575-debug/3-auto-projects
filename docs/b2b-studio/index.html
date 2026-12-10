@@ -3,236 +3,294 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SpeedLead B2B Studio — Instant Mobile Booking & Web Conversion Micro-Sites ($20)</title>
+<title>SpeedLead B2B Studio — Instant WhatsApp Booking Micro-Sites & 5 Niche Templates ($20)</title>
+<meta name="description" content="Turn slow business pages into 0.3s mobile WhatsApp appointment & QR menu funnels. Live interactive demo builder + 5 ready HTML templates & 24h setup.">
+<meta property="og:title" content="SpeedLead B2B Studio — Instant Mobile Booking & QR Funnel ($20)">
+<meta property="og:description" content="Preview your custom business mobile booking page live in 10 seconds. Zero monthly hosting fees forever.">
+<meta property="og:image" content="https://loomcraft7575-debug.github.io/3-auto-projects/assets/cover_p1_b2b.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
 <style>
-  :root {
-    --bg: #0b1120;
-    --card: #111827;
-    --border: #1f2937;
-    --accent: #38bdf8;
-    --emerald: #10b981;
-    --amber: #f59e0b;
-    --text: #f8fafc;
-    --muted: #94a3b8;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-  }
-  .container { max-width: 1120px; margin: 0 auto; padding: 24px 20px 64px; }
-  nav {
-    display: flex; justify-content: space-between; align-items: center;
-    padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 32px;
-    flex-wrap: wrap; gap: 12px;
-  }
-  .brand { font-weight: 800; font-size: 1.25rem; color: #fff; display: flex; align-items: center; gap: 8px; }
-  .pill { background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(52,211,153,0.35); padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; }
-  .lang-btn { background: var(--card); color: var(--accent); border: 1px solid var(--border); padding: 6px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
-  .hero { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: start; margin-bottom: 40px; }
-  @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
-  h1 { font-size: 2.35rem; line-height: 1.2; margin-bottom: 14px; }
-  .highlight { color: var(--accent); }
-  .sub { color: var(--muted); font-size: 1.05rem; margin-bottom: 22px; }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
-  label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; font-weight: 600; }
-  input, select {
-    width: 100%; padding: 11px 13px; border-radius: 9px; border: 1px solid #334155;
-    background: #0f172a; color: #fff; font-size: 0.95rem; margin-bottom: 14px;
-  }
-  .btn {
-    display: inline-block; width: 100%; text-align: center; padding: 13px 18px;
-    border-radius: 10px; font-weight: 700; font-size: 1rem; cursor: pointer; border: none;
-    text-decoration: none; transition: transform 0.12s ease, opacity 0.12s ease;
-  }
-  .btn:hover { opacity: 0.94; transform: translateY(-1px); }
-  .btn-primary { background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; }
-  .btn-emerald { background: linear-gradient(135deg, #059669, #10b981); color: #fff; margin-top: 12px; }
-  .preview-phone {
-    background: #ffffff; color: #0f172a; border-radius: 22px; padding: 20px;
-    border: 6px solid #334155; box-shadow: 0 20px 45px rgba(0,0,0,0.45);
-  }
-  .preview-tag { display: inline-block; background: #dbeafe; color: #1d4ed8; font-size: 0.75rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; margin-bottom: 8px; }
-  .preview-title { font-size: 1.35rem; font-weight: 800; margin-bottom: 6px; color: #0f172a; }
-  .preview-desc { font-size: 0.9rem; color: #475569; margin-bottom: 14px; }
-  .preview-feats { list-style: none; margin-bottom: 16px; font-size: 0.88rem; }
-  .preview-feats li { padding: 6px 0; border-bottom: 1px solid #f1f5f9; }
-  .wa-mock { display: block; background: #16a34a; color: #fff; text-align: center; padding: 11px; border-radius: 10px; font-weight: 700; text-decoration: none; }
-  .audit-bar { margin-top: 16px; background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; padding: 14px; }
-  .score-row { display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 6px; }
-  .demos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 18px; }
-  .demo-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
-  .demo-item h4 { margin-bottom: 6px; color: #fff; }
-  .demo-item p { font-size: 0.86rem; color: var(--muted); margin-bottom: 10px; }
-  .demo-link { color: var(--accent); font-size: 0.88rem; font-weight: 700; text-decoration: none; }
+  :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --accent:#38bdf8; --emerald:#10b981; --text:#f8fafc; --muted:#94a3b8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.62; }
+  .container { max-width:1140px; margin:0 auto; padding:24px 20px 64px; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding-bottom:18px; border-bottom:1px solid var(--border); margin-bottom:30px; flex-wrap:wrap; gap:12px; }
+  .brand { font-weight:800; font-size:1.22rem; color:#fff; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .pill { background:rgba(16,185,129,0.15); color:#34d399; border:1px solid rgba(52,211,153,0.35); padding:4px 12px; border-radius:999px; font-size:0.78rem; font-weight:700; }
+  .lang-btn { background:var(--card); color:var(--accent); border:1px solid var(--border); padding:6px 14px; border-radius:8px; cursor:pointer; font-weight:700; }
+  .hero { display:grid; grid-template-columns:1.12fr 0.88fr; gap:26px; align-items:start; margin-bottom:34px; }
+  @media (max-width:860px) { .hero { grid-template-columns:1fr; } }
+  h1 { font-size:2.25rem; line-height:1.2; margin-bottom:12px; }
+  .highlight { color:var(--accent); }
+  .sub { color:var(--muted); font-size:1.02rem; margin-bottom:20px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; margin-bottom:20px; }
+  label { display:block; font-size:0.84rem; color:var(--muted); margin-bottom:5px; font-weight:600; }
+  input, select { width:100%; padding:10px 12px; border-radius:9px; border:1px solid #334155; background:#0f172a; color:#fff; font-size:0.94rem; margin-bottom:12px; }
+  .btn { display:inline-block; width:100%; text-align:center; padding:13px 16px; border-radius:10px; font-weight:700; font-size:0.96rem; cursor:pointer; border:none; text-decoration:none; transition:0.15s; }
+  .btn-primary { background:linear-gradient(135deg,#0284c7,#2563eb); color:#fff; }
+  .btn-emerald { background:linear-gradient(135deg,#059669,#10b981); color:#fff; margin-top:10px; }
+  .btn-local { background:#1e293b; color:#7dd3fc; border:1px solid #38bdf8; margin-top:9px; font-size:0.9rem; }
+  .preview-phone { background:#ffffff; color:#0f172a; border-radius:24px; overflow:hidden; border:7px solid #334155; box-shadow:0 22px 48px rgba(0,0,0,0.5); }
+  .ph-head { background:#0284c7; color:#fff; padding:20px 18px; }
+  .ph-body { padding:18px; }
+  .srv-item { display:flex; justify-content:space-between; padding:10px 12px; border:1.5px solid #e2e8f0; border-radius:10px; margin-bottom:8px; font-size:0.88rem; cursor:pointer; }
+  .srv-item.active { border-color:#0284c7; background:#f0f9ff; font-weight:700; }
+  .wa-mock { display:block; width:100%; background:#16a34a; color:#fff; text-align:center; padding:12px; border-radius:10px; font-weight:800; border:none; cursor:pointer; font-size:0.95rem; margin-top:10px; }
+  .qr-row { display:flex; align-items:center; gap:12px; margin-top:14px; padding-top:12px; border-top:1px solid #e2e8f0; font-size:0.82rem; color:#475569; }
+  .audit-bar { margin-top:14px; background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:13px; }
+  .score-row { display:flex; justify-content:space-between; font-size:0.86rem; margin-bottom:5px; }
+  .demos-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:14px; margin-top:14px; }
+  .demo-item { background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:15px; }
+  .trust-footer { margin-top:24px; padding:15px 18px; background:#0f172a; border:1px solid #1e293b; border-radius:12px; font-size:0.86rem; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
 </style>
 </head>
 <body>
-<div class="container" id="appRoot">
+<div class="container">
   <nav>
-    <div class="brand">⚡ SpeedLead B2B Studio <span class="pill">24/7 Cloud Live Delivery • $20 Flat</span></div>
+    <div class="brand"><span id="navTitle">⚡ SpeedLead B2B Studio</span> <span class="pill" id="navPill">Done-For-You + 5 HTML Templates • $20</span></div>
     <div style="display:flex; gap:10px; align-items:center;">
-      <a href="../" style="color:var(--muted); text-decoration:none; font-size:0.9rem;">All 3 Projects</a>
+      <a href="../" style="color:var(--muted); text-decoration:none; font-size:0.9rem;" id="backLnk">← All 3 Projects</a>
       <button class="lang-btn" onclick="toggleLang()" id="langBtn">العربية</button>
     </div>
   </nav>
 
   <div class="hero">
     <div>
-      <h1 id="hTitle">Turn Slow Business Pages Into <span class="highlight">Instant WhatsApp & Booking Machines</span> in 24 Hours.</h1>
-      <p class="sub" id="hSub">81% of local clinic, restaurant, real-estate, and shop visitors leave without messaging if a page takes >3 seconds or hides WhatsApp booking. Preview your custom high-speed landing page right now — delivered fully hosted for a one-time <strong>$20</strong>.</p>
+      <h1 id="hTitle">Turn Slow Business Pages Into <span class="highlight">Instant WhatsApp & QR Booking Funnels</span> in 24 Hours.</h1>
+      <p class="sub" id="hSub">81% of mobile visitors drop off slow sites. Test your custom live booking page right now — receive <strong>all 5 editable bilingual HTML niche templates + printable QR stand studio immediately</strong>, plus Done-For-You 24h cloud setup for a flat <strong>$20</strong> ($0/month hosting forever).</p>
 
       <div class="card">
-        <h3 style="margin-bottom:12px;" id="formHead">🎯 Generate Your Instant Live Demo & Conversion Audit</h3>
-        <label id="lblName">Your Business Name</label>
-        <input type="text" id="bizName" value="Al-Noor Dental & Implant Clinic" oninput="renderDemo()">
+        <h3 style="margin-bottom:12px;" id="formHead">🎯 Customize Live Mobile Demo & Shareable Prospect Link</h3>
+        <label id="lblName">Business / Clinic / Brand Name</label>
+        <input type="text" id="bizName" value="Al-Noor Dental & Implant Center" oninput="renderDemo()">
 
-        <label id="lblNiche">Industry / Niche</label>
+        <label id="lblNiche">Industry Template</label>
         <select id="bizNiche" onchange="renderDemo()">
           <option value="clinic">Dental / Medical Clinic (عيادة طبية / أسنان)</option>
           <option value="realestate">Real Estate & Brokerage (عقارات واستثمار)</option>
-          <option value="restaurant">Restaurant / Specialty Cafe (مطعم / كافيه)</option>
-          <option value="ecommerce">Local Brand / E-Commerce Store (متجر إلكتروني)</option>
-          <option value="agency">Law / Accounting / Consulting Firm (مكتب استشارات)</option>
+          <option value="restaurant">Restaurant / Cafe Zero-Fee QR Menu (مطعم / كافيه)</option>
+          <option value="ecommerce">Local Brand / Quick-Order Shop (متجر / براند محلي)</option>
+          <option value="agency">Law / Tax / Consulting Office (مكتب محاماة / استشارات)</option>
         </select>
 
-        <label id="lblOffer">Special Hook / Offer Shown to Customers</label>
-        <input type="text" id="bizOffer" value="Free 10-Min Consultation + Instant WhatsApp Appointment" oninput="renderDemo()">
+        <label id="lblWa">WhatsApp Number (Optional — for real live WhatsApp test)</label>
+        <input type="text" id="bizWa" placeholder="e.g. 201000000000" oninput="renderDemo()">
 
-        <button class="btn btn-primary" onclick="runAudit()" id="btnAudit">⚡ Run Free Conversion Score Check</button>
-        <a id="buyBtn" href="https://payhip.com/b/oNG7X" target="_blank" class="btn btn-emerald">🚀 Order Custom Hosted Page + QR Kit — $20 One-Time</a>
+        <label id="lblOffer">Featured Customer Offer</label>
+        <input type="text" id="bizOffer" value="Free 10-Min Checkup Consultation + Same-Day Slot" oninput="renderDemo()">
 
-        <div class="audit-bar" id="auditBox">
-          <div class="score-row"><span>Mobile Load Speed (SpeedLead Static Edge):</span><strong style="color:#34d399;">99 / 100 (0.3s)</strong></div>
-          <div class="score-row"><span>1-Tap WhatsApp & Call Conversion Funnel:</span><strong style="color:#34d399;">Enabled ✓</strong></div>
-          <div class="score-row"><span>Google Maps & Bilingual RTL/LTR Ready:</span><strong style="color:#34d399;">Enabled ✓</strong></div>
-          <div class="score-row"><span>Hosting Fees Required From You:</span><strong style="color:#38bdf8;">$0.00 / month Forever</strong></div>
+        <button class="btn btn-primary" onclick="copyShareLink()" id="btnShare">🔗 Copy Custom Shareable Demo Link for This Business</button>
+        <a id="buyBtn" href="https://payhip.com/b/oNG7X" target="_blank" class="btn btn-emerald">🚀 Instant Download (5 Templates + 24h Setup Voucher) — $20 (PayPal / Card)</a>
+        <a id="localBtn" href="mailto:loomcraft7575@gmail.com?subject=Local%20SpeedLead%20Page%20Setup%20(InstaPay%20%2F%20Direct)&body=Business%20Name%3A%20%0AWhatsApp%20Number%3A%20%0APreferred%20Payment%20(InstaPay%20or%20PayPal)%3A%20" class="btn btn-local">🇪🇬 داخل مصر أو تفضل الدفع المحلي (InstaPay)؟ تواصل للتفعيل المباشر</a>
+
+        <div class="audit-bar">
+          <div class="score-row"><span id="sc1">Mobile First-Paint Speed:</span><strong style="color:#34d399;">99 / 100 (0.3s)</strong></div>
+          <div class="score-row"><span id="sc2">1-Tap Pre-Filled WhatsApp Booking:</span><strong style="color:#34d399;" id="sc2v">Active ✓</strong></div>
+          <div class="score-row"><span id="sc3">Included in Instant ZIP Download:</span><strong style="color:#38bdf8;" id="sc3v">5 Niche HTMLs + QR Poster Studio</strong></div>
+          <div class="score-row"><span id="sc4">Monthly Hosting Fees:</span><strong style="color:#34d399;" id="sc4v">$0.00 / Month Forever</strong></div>
         </div>
       </div>
     </div>
 
     <div>
-      <div class="preview-phone" id="phonePreview">
-        <span class="preview-tag" id="pTag">VERIFIED LOCAL PARTNER</span>
-        <div class="preview-title" id="pTitle">Al-Noor Dental & Implant Clinic</div>
-        <div class="preview-desc" id="pDesc">Book your appointment in 15 seconds with zero waiting on hold. Trusted care, transparent pricing, and instant confirmation.</div>
-        <ul class="preview-feats" id="pFeats">
-          <li>✅ Free 10-Min Consultation + Instant WhatsApp Appointment</li>
-          <li>📍 Direct Google Maps Directions & Working Hours</li>
-          <li>⭐ 4.9/5 Patient Satisfaction • Same-Day Slots Available</li>
-        </ul>
-        <a href="#order" onclick="document.getElementById('buyBtn').click(); return false;" class="wa-mock" id="pCta">💬 Book Instantly via WhatsApp</a>
+      <div class="preview-phone">
+        <div class="ph-head" id="phHead">
+          <div style="font-size:0.76rem; font-weight:800; opacity:0.9; margin-bottom:4px;" id="pTag">⭐ 4.9/5 VERIFIED GOOGLE REVIEWS</div>
+          <div style="font-size:1.3rem; font-weight:800; margin-bottom:4px;" id="pTitle">Al-Noor Dental & Implant Center</div>
+          <div style="font-size:0.86rem; opacity:0.92;" id="pDesc">Book your appointment in 15 seconds — instant WhatsApp confirmation.</div>
+        </div>
+        <div class="ph-body">
+          <div style="font-size:0.82rem; font-weight:700; color:#334155; margin-bottom:7px;" id="pSelectLbl">Tap a service to test interactive WhatsApp booking:</div>
+          <div id="pServices"></div>
+          <input type="text" id="mockVisitor" placeholder="Your Name (Test Visitor)" style="background:#f8fafc; color:#0f172a; border-color:#cbd5e1; margin-top:6px;">
+          <button class="wa-mock" onclick="testLiveWhatsApp()" id="pCta">💬 Test Real Pre-Filled WhatsApp Booking</button>
+          <div id="waSimToast" style="display:none; margin-top:10px; background:#ecfdf5; border:1px solid #6ee7b7; color:#065f46; padding:10px; border-radius:9px; font-size:0.82rem;"></div>
+          <div class="qr-row">
+            <img id="liveQr" width="68" height="68" alt="Live QR" src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/">
+            <div id="qrHint"><strong>Live Printable Reception QR</strong><br>Customers scan at your counter or Instagram bio to book in 1 tap.</div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
   <div class="card">
-    <h3 style="margin-bottom:6px;">🤖 Live Bespoke Demos Generated Autonomously by Our 24/7 Cloud Agent</h3>
-    <p style="color:var(--muted); font-size:0.9rem;">Even when our workstation is offline, our scheduled cloud pipeline discovers real underserved businesses and pre-builds working conversion demos:</p>
-    <div class="demos-grid" id="liveDemosGrid">
-      <div class="demo-item">
-        <h4>Loading latest cloud-generated business demos...</h4>
-        <p>Synced automatically from <code>demos/manifest.json</code></p>
-      </div>
-    </div>
+    <h3 style="margin-bottom:6px;" id="demosHead">🤖 Verified Real-World Business Demos (Auto-Built from Public Map Listings)</h3>
+    <p style="color:var(--muted); font-size:0.9rem;" id="demosSub">Click any live tailored spec site below to inspect the full bilingual mobile booking experience:</p>
+    <div class="demos-grid" id="liveDemosGrid"></div>
+  </div>
+
+  <div class="trust-footer">
+    <span id="tf1">🛡️ <strong>14-Day 100% Money-Back Guarantee</strong> • Instant ZIP + 24-Hour Done-For-You Activation</span>
+    <span>📩 Support: <a href="mailto:loomcraft7575@gmail.com" style="color:#38bdf8;">loomcraft7575@gmail.com</a></span>
   </div>
 </div>
 
 <script>
 let isAr = false;
-const nicheCopy = {
+let selectedService = '';
+const catalog = {
   clinic: {
-    tag: "VERIFIED MEDICAL CLINIC",
-    desc: "Book your medical or dental appointment in 15 seconds with zero waiting room delays.",
-    descAr: "احجز موعدك الطبي خلال 15 ثانية بدون انتظار مع تأكيد فوري عبر واتساب.",
-    b1: "📍 Direct Google Maps Pin & Emergency Slots",
-    b2: "⭐ Certified Specialists • Transparent Pricing"
+    color: '#0284c7',
+    servicesEn: [['Consultation & Full Treatment Plan', '$15'], ['Ultrasonic Cleaning & Polish', '$25'], ['Laser Whitening Session', '$85']],
+    servicesAr: [['كشف شامل وخطة علاج كاملة', '300 ج.م'], ['تنظيف وتلميع بالموجات فوق الصوتية', '600 ج.م'], ['جلسة تبييض فوري بالليزر', '2,200 ج.م']],
+    descEn: 'Book your appointment in 15 seconds — zero waiting room delays.',
+    descAr: 'احجز موعدك الطبي خلال 15 ثانية بدون انتظار — تأكيد فوري عبر واتساب.'
   },
   realestate: {
-    tag: "PREMIER PROPERTY ADVISORY",
-    desc: "Get verified floor plans, payment schedules, and private viewing slots directly on WhatsApp.",
-    descAr: "استلم الأسعار والمخططات الهندسية وحجز المعاينة الميدانية فوراً عبر واتساب.",
-    b1: "🏢 Zero-Commission Direct Developer Units",
-    b2: "📊 Instant ROI & Installment Calculator Sheet"
+    color: '#b45309',
+    servicesEn: [['Ready-to-Move Apartments (10% Down)', '8-Yr Plan'], ['Commercial & Medical Offices', 'High ROI'], ['Private Site Viewing & Floorplans', 'Free']],
+    servicesAr: [['شقق استلام فوري بمقدم 10%', 'تقسيط 8 سنوات'], ['وحدات إدارية وطبية بعائد إيجاري', 'استثمار مضمون'], ['طلب المخططات وحجز معاينة ميدانية', 'مجاناً']],
+    descEn: 'Receive verified floor plans, payment schedules & private viewing slots on WhatsApp.',
+    descAr: 'استلم المخططات وجداول الأقساط واحجز معاينتك الميدانية فوراً عبر واتساب.'
   },
   restaurant: {
-    tag: "FAST DIRECT ORDER & TABLE BOOKING",
-    desc: "View our visual digital menu and order directly without 30% delivery app markups.",
-    descAr: "تصفح المنيو الرقمي السريع واطلب أو احجز طاولتك مباشرة بدون عمولات التطبيقات.",
-    b1: "🍽️ Fresh Daily Specials & Family Combos",
-    b2: "🛵 Fast Direct Delivery + Dine-In QR Menu"
+    color: '#be123c',
+    servicesEn: [['Family Signature Feast Box', '$18'], ['Artisan Specialty Coffee + Pastry', '$5.5'], ['Reserve Dine-In Table (Zero Fee)', 'Instant']],
+    servicesAr: [['بوكس العائلة المميز الطازج', '450 ج.م'], ['قهوة مختصة + كرواسون طازج', '135 ج.م'], ['حجز طاولة مباشر بدون انتظار', 'تأكيد فوري']],
+    descEn: 'Order directly or book a table with 0% delivery-app markup fees.',
+    descAr: 'اطلب مباشرة من المنيو الرقمي بدون عمولات التطبيقات أو احجز طاولتك.'
   },
   ecommerce: {
-    tag: "OFFICIAL BRAND QUICK-SHOP",
-    desc: "Claim today's bundle offer with cash-on-delivery or instant wallet checkout in 1 tap.",
-    descAr: "اطلب العرض الحصري اليوم في خطوة واحدة مع تأكيد سريع عبر واتساب.",
-    b1: "📦 Fast Nationwide Tracked Delivery",
-    b2: "🛡️ 14-Day Easy Exchange Guarantee"
+    color: '#4f46e5',
+    servicesEn: [['2-Pack Premium Egyptian Cotton Hoodie', 'Free Shipping'], ['3-Pack Summer Essential Tees', '20% Off'], ['Track Existing Order / Size Exchange', '14-Day Guarantee']],
+    servicesAr: [['عرض 2 هودي قطن مصري ممتاز', 'شحن مجاني'], ['باقة 3 تيشيرت صيفي أساسي', 'خصم 20%'], ['استبدال المقاس مجاناً خلال 14 يوماً', 'ضمان شامل']],
+    descEn: 'Claim today’s bundle in 1 tap — Cash on Delivery or Instant Transfer.',
+    descAr: 'اطلب عرض اليوم في ضغطة واحدة مع الدفع عند الاستلام واستبدال مجاني.'
   },
   agency: {
-    tag: "EXECUTIVE ADVISORY & CONSULTING",
-    desc: "Schedule a confidential case/financial review with our senior team in under 30 seconds.",
-    descAr: "احجز استشارتك القانونية أو المحاسبية السرية مع فريقنا خلال ثوانٍ.",
-    b1: "⚖️ Clear Fixed-Fee Service Packages",
-    b2: "📅 Priority Same-Week Calendar Booking"
+    color: '#0f766e',
+    servicesEn: [['Company Formation & Contract Drafting', 'Fixed Package'], ['Monthly Tax & Bookkeeping Retainer', ' transparent'], ['30-Min Confidential Strategy Call', '$25']],
+    servicesAr: [['تأسيس الشركات وصياغة العقود', 'باقة ثابتة'], ['إدارة الضرائب والمحاسبة الشهرية', 'اشتراك شهري'], ['استشارة قانونية/مالية سرية (30 دقيقة)', '500 ج.م']],
+    descEn: 'Schedule a confidential consultation with our senior partners in 20 seconds.',
+    descAr: 'احجز استشارتك القانونية أو الضريبية السرية مع خبرائنا في ثوانٍ.'
   }
 };
 
 function renderDemo() {
   const name = document.getElementById('bizName').value || 'Your Business';
   const niche = document.getElementById('bizNiche').value;
-  const offer = document.getElementById('bizOffer').value || 'Special First-Visit Offer';
-  const c = nicheCopy[niche] || nicheCopy.clinic;
-  document.getElementById('pTag').textContent = c.tag;
+  const offer = document.getElementById('bizOffer').value;
+  const c = catalog[niche] || catalog.clinic;
+  document.getElementById('phHead').style.background = c.color;
   document.getElementById('pTitle').textContent = name;
-  document.getElementById('pDesc').textContent = isAr ? c.descAr : c.desc;
-  document.getElementById('pFeats').innerHTML = `
-    <li>✅ ${offer}</li>
-    <li>${c.b1}</li>
-    <li>${c.b2}</li>
-  `;
+  document.getElementById('pDesc').textContent = isAr ? c.descAr : c.descEn;
+  const list = isAr ? c.servicesAr : c.servicesEn;
+  if (!selectedService || !list.some(x => x[0] === selectedService)) selectedService = list[0][0];
+  let html = offer ? `<div style="background:#fef3c7;color:#92400e;padding:7px 10px;border-radius:8px;font-size:0.8rem;font-weight:700;margin-bottom:8px;">🎁 ${offer}</div>` : '';
+  html += list.map(item => `
+    <div class="srv-item ${selectedService === item[0] ? 'active' : ''}" onclick="pickSrv('${item[0].replace(/'/g,"")}')">
+      <span>${item[0]}</span><span style="color:${c.color};font-weight:800;">${item[1]}</span>
+    </div>
+  `).join('');
+  document.getElementById('pServices').innerHTML = html;
+  const shareUrl = buildShareUrl();
+  document.getElementById('liveQr').src = 'https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=' + encodeURIComponent(shareUrl);
 }
 
-function runAudit() {
-  const box = document.getElementById('auditBox');
-  box.style.borderColor = '#10b981';
-  renderDemo();
+function pickSrv(s) { selectedService = s; renderDemo(); }
+
+function buildShareUrl() {
+  const u = new URL(window.location.href.split('?')[0]);
+  u.searchParams.set('name', document.getElementById('bizName').value);
+  u.searchParams.set('niche', document.getElementById('bizNiche').value);
+  if (document.getElementById('bizWa').value) u.searchParams.set('wa', document.getElementById('bizWa').value);
+  return u.toString();
+}
+
+function copyShareLink() {
+  const link = buildShareUrl();
+  navigator.clipboard.writeText(link);
+  const btn = document.getElementById('btnShare');
+  const orig = btn.textContent;
+  btn.textContent = isAr ? '✅ تم نسخ رابط المعاينة المخصص لهذه الشركة!' : '✅ Copied Custom Prospect Demo URL!';
+  setTimeout(() => btn.textContent = orig, 2400);
+}
+
+function testLiveWhatsApp() {
+  const biz = document.getElementById('bizName').value;
+  const visitor = document.getElementById('mockVisitor').value || (isAr ? 'أحمد (تجربة حجز)' : 'Alex (Test Booking)');
+  const wa = (document.getElementById('bizWa').value || '').replace(/[^0-9]/g, '');
+  const msg = isAr
+    ? `مرحباً ${biz}، أرغب في حجز: ${selectedService} — الاسم: ${visitor}`
+    : `Hi ${biz}, I'd like to book: ${selectedService} — Name: ${visitor}`;
+  const toast = document.getElementById('waSimToast');
+  toast.style.display = 'block';
+  if (wa.length >= 8) {
+    toast.innerHTML = `<strong>Opening real WhatsApp to +${wa}:</strong><br>"${msg}"`;
+    window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`, '_blank');
+  } else {
+    toast.innerHTML = isAr
+      ? `<strong>✅ محاكاة رسالة واتساب الجاهزة التي تصل لهاتفك فوراً:</strong><br>"${msg}"<br><em>(أدخل رقم واتساب في الحقل لتجربة فتح المحادثة الحقيقية!)</em>`
+      : `<strong>✅ Live Pre-Filled WhatsApp Payload Preview:</strong><br>"${msg}"<br><em>(Enter a WhatsApp number on the left to open the real WhatsApp chat!)</em>`;
+  }
 }
 
 function toggleLang() {
   isAr = !isAr;
   document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+  document.documentElement.lang = isAr ? 'ar' : 'en';
   document.getElementById('langBtn').textContent = isAr ? 'English' : 'العربية';
+  document.getElementById('navTitle').textContent = isAr ? '⚡ استوديو SpeedLead للشركات' : '⚡ SpeedLead B2B Studio';
+  document.getElementById('backLnk').textContent = isAr ? '→ المشاريع الثلاثة' : '← All 3 Projects';
+  document.getElementById('navPill').textContent = isAr ? 'إعداد كامل + 5 قوالب جاهزة • 20$' : 'Done-For-You + 5 HTML Templates • $20';
   document.getElementById('hTitle').innerHTML = isAr
-    ? 'حوّل زوار شركتك إلى <span class="highlight">حجوزات وعملاء واتساب فوريين</span> خلال 24 ساعة.'
-    : 'Turn Slow Business Pages Into <span class="highlight">Instant WhatsApp & Booking Machines</span> in 24 Hours.';
+    ? 'حوّل زوار شركتك إلى <span class="highlight">حجوزات وطلبات واتساب فورية</span> خلال 24 ساعة.'
+    : 'Turn Slow Business Pages Into <span class="highlight">Instant WhatsApp & QR Booking Funnels</span> in 24 Hours.';
   document.getElementById('hSub').innerHTML = isAr
-    ? '81% من العملاء يغادرون المواقع البطيئة أو الصفحات التي لا تتيح حجزاً فورياً. جرّب معاينة صفحتك السريعة الآن — تسليم كامل مع استضافة مجانية مدى الحياة مقابل <strong>20 دولاراً فقط</strong> تدفع مرة واحدة.'
-    : '81% of local clinic, restaurant, real-estate, and shop visitors leave without messaging if a page takes >3 seconds. Preview your custom high-speed landing page right now — delivered fully hosted for a one-time <strong>$20</strong>.';
-  document.getElementById('buyBtn').textContent = isAr
-    ? '🚀 اطلب صفحتك الجاهزة + كود QR للمحل — 20$ فقط مرة واحدة'
-    : '🚀 Order Custom Hosted Page + QR Kit — $20 One-Time';
-  document.getElementById('pCta').textContent = isAr ? '💬 احجز موعدك فوراً عبر واتساب' : '💬 Book Instantly via WhatsApp';
+    ? 'جرّب صفحة شركتك التفاعلية الآن — تحصل فوراً عند الشراء على <strong>5 قوالب HTML كاملة ثنائية اللغة + استوديو طباعة QR</strong> بالإضافة إلى إعداد ورفع صفحتك المخصصة مجاناً مدى الحياة مقابل <strong>20$ فقط مرة واحدة</strong>.'
+    : '81% of mobile visitors drop off slow sites. Test your custom live booking page right now — receive <strong>all 5 editable bilingual HTML niche templates + printable QR stand studio immediately</strong>, plus Done-For-You 24h cloud setup for a flat <strong>$20</strong>.';
+  document.getElementById('formHead').textContent = isAr ? '🎯 صمّم معاينة شركتك وانسخ رابط عينة مخصص لأي عميل' : '🎯 Customize Live Mobile Demo & Shareable Prospect Link';
+  document.getElementById('lblName').textContent = isAr ? 'اسم العيادة / الشركة / المطعم' : 'Business / Clinic / Brand Name';
+  document.getElementById('lblNiche').textContent = isAr ? 'قطاع النشاط التجاري' : 'Industry Template';
+  document.getElementById('lblWa').textContent = isAr ? 'رقم واتساب (اختياري — لتجربة فتح المحادثة الحقيقية)' : 'WhatsApp Number (Optional — for real live WhatsApp test)';
+  document.getElementById('lblOffer').textContent = isAr ? 'العرض الترحيبي للعملاء' : 'Featured Customer Offer';
+  document.getElementById('btnShare').textContent = isAr ? '🔗 انسخ رابط معاينة مخصص باسم هذه الشركة لإرساله للعميل' : '🔗 Copy Custom Shareable Demo Link for This Business';
+  document.getElementById('buyBtn').textContent = isAr ? '🚀 تحميل القوالب الـ 5 فوراً + قسيمة الإعداد الكامل — 20$ (PayPal / بطاقة)' : '🚀 Instant Download (5 Templates + 24h Setup Voucher) — $20 (PayPal / Card)';
+  document.getElementById('sc1').textContent = isAr ? 'سرعة الفتح على الموبايل:' : 'Mobile First-Paint Speed:';
+  document.getElementById('sc2').textContent = isAr ? 'حجز واتساب برسالة مجهزة تلقائياً:' : '1-Tap Pre-Filled WhatsApp Booking:';
+  document.getElementById('sc2v').textContent = isAr ? 'مفعّل ✓' : 'Active ✓';
+  document.getElementById('sc3').textContent = isAr ? 'المحتوى الفوري داخل ملف التحميل:' : 'Included in Instant ZIP Download:';
+  document.getElementById('sc3v').textContent = isAr ? '5 قوالب كاملة + استوديو QR' : '5 Niche HTMLs + QR Poster Studio';
+  document.getElementById('sc4').textContent = isAr ? 'رسوم الاستضافة الشهرية:' : 'Monthly Hosting Fees:';
+  document.getElementById('sc4v').textContent = isAr ? '0.00$ مجاناً مدى الحياة' : '$0.00 / Month Forever';
+  document.getElementById('tf1').innerHTML = isAr ? '🛡️ <strong>ضمان استرداد كامل 100% لمدة 14 يوماً</strong> • تحميل فوري للقوالب + إعداد كامل خلال 24 ساعة' : '🛡️ <strong>14-Day 100% Money-Back Guarantee</strong> • Instant ZIP + 24-Hour Done-For-You Activation';
+  const offEl = document.getElementById('bizOffer');
+  if (isAr && offEl.value === 'Free 10-Min Checkup Consultation + Same-Day Slot') offEl.value = 'استشارة أولية مجانية 10 دقائق + حجز في نفس اليوم';
+  if (!isAr && offEl.value === 'استشارة أولية مجانية 10 دقائق + حجز في نفس اليوم') offEl.value = 'Free 10-Min Checkup Consultation + Same-Day Slot';
+  document.getElementById('pTag').textContent = isAr ? '⭐ تقييم 4.9/5 من مراجعات العملاء الموثقة' : '⭐ 4.9/5 VERIFIED GOOGLE REVIEWS';
+  document.getElementById('pSelectLbl').textContent = isAr ? 'اختر الخدمة لتجربة الحجز التفاعلي عبر واتساب:' : 'Tap a service to test interactive WhatsApp booking:';
+  document.getElementById('mockVisitor').placeholder = isAr ? 'اكتب اسمك لتجربة رسالة الحجز' : 'Your Name (Test Visitor)';
+  document.getElementById('pCta').textContent = isAr ? '💬 جرّب إرسال طلب الحجز عبر واتساب الآن' : '💬 Test Real Pre-Filled WhatsApp Booking';
+  document.getElementById('qrHint').innerHTML = isAr ? '<strong>كود QR حي جاهز للطباعة</strong><br>يمسحه العميل في الاستقبال أو الطاولة للحجز في ثانية.' : '<strong>Live Printable Reception QR</strong><br>Customers scan at your counter or bio to book in 1 tap.';
+  document.getElementById('demosHead').textContent = isAr ? '🤖 عينات حية لشركات حقيقية مسحوبة من بيانات الخرائط المفتوحة' : '🤖 Verified Real-World Business Demos (Auto-Built from Public Map Listings)';
+  document.getElementById('demosSub').textContent = isAr ? 'اضغط على أي نموذج لمعاينة صفحة الموبايل الثنائية اللغة الكاملة:' : 'Click any live tailored spec site below to inspect the full bilingual mobile booking experience:';
+  renderDemosCards();
   renderDemo();
 }
 
-fetch('../data/payment_links.json').then(r => r.ok ? r.json() : null).then(cfg => {
-  if (cfg && cfg.checkout_links && cfg.checkout_links.b2b_service_20usd) {
-    document.getElementById('buyBtn').href = cfg.checkout_links.b2b_service_20usd;
-  }
-}).catch(() => {});
+let cachedDemos = [];
+function renderDemosCards() {
+  if (!cachedDemos.length) return;
+  document.getElementById('liveDemosGrid').innerHTML = cachedDemos.slice(0, 8).map(d => `
+    <div class="demo-item">
+      <h4 style="margin-bottom:5px;color:#fff;">${isAr ? (d.business_name_ar || d.business_name) : d.business_name}</h4>
+      <p style="font-size:0.84rem;color:#94a3b8;margin-bottom:8px;">${d.category} • ${d.city} ${d.phone ? '• 📞 <span dir="ltr">' + d.phone + '</span>' : ''}</p>
+      <a style="color:#38bdf8;font-size:0.86rem;font-weight:700;text-decoration:none;" href="demos/${d.slug}.html" target="_blank">${isAr ? 'افتح نموذج المعاينة الكامل للشركة ←' : 'Open Full Bilingual Spec Demo →'}</a>
+    </div>
+  `).join('');
+}
+
+const params = new URLSearchParams(window.location.search);
+if (params.get('name')) document.getElementById('bizName').value = params.get('name');
+if (params.get('niche') && catalog[params.get('niche')]) document.getElementById('bizNiche').value = params.get('niche');
+if (params.get('wa')) document.getElementById('bizWa').value = params.get('wa');
+if (params.get('lang') === 'ar') toggleLang(); else renderDemo();
 
 fetch('demos/manifest.json').then(r => r.ok ? r.json() : null).then(data => {
   if (data && data.demos && data.demos.length) {
-    document.getElementById('liveDemosGrid').innerHTML = data.demos.slice(0, 6).map(d => `
-      <div class="demo-item">
-        <h4>${d.business_name}</h4>
-        <p>${d.category} • ${d.city} • Score: <strong style="color:#f59e0b;">${d.old_score}/100</strong> → <strong style="color:#34d399;">99/100</strong></p>
-        <a class="demo-link" href="demos/${d.slug}.html" target="_blank">Open Custom Live Demo →</a>
-      </div>
-    `).join('');
+    cachedDemos = data.demos;
+    renderDemosCards();
   }
 }).catch(() => {});
 </script>

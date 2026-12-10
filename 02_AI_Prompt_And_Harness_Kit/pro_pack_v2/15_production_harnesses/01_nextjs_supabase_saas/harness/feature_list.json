@@ -1,0 +1,28 @@
+{
+  "template_id": "01_nextjs_supabase_saas",
+  "stack": "Next.js 15 App Router + Supabase Auth/RLS + Cloudflare Pages",
+  "default_contract": "FAIL_UNTIL_EVIDENCE_EXISTS",
+  "features": [
+    {
+      "id": "CHK-01",
+      "description": "Verify Supabase RLS policies reject anon cross-tenant reads",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-02",
+      "description": "Verify Stripe/Payhip webhook signature check returns 200",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-03",
+      "description": "Verify zero hydration errors in headless browser console",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    }
+  ]
+}

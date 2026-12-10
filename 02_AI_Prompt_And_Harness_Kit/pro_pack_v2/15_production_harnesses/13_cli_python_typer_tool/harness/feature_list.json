@@ -1,0 +1,28 @@
+{
+  "template_id": "13_cli_python_typer_tool",
+  "stack": "Cross-Platform CLI Package (Python + Typer/Argparse + Rich Output)",
+  "default_contract": "FAIL_UNTIL_EVIDENCE_EXISTS",
+  "features": [
+    {
+      "id": "CHK-01",
+      "description": "--json flag emits strict machine-parseable JSON output",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-02",
+      "description": "Non-zero exit codes map distinctly to validation vs network errors",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-03",
+      "description": "Works identically on Windows PowerShell & Linux bash",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    }
+  ]
+}

@@ -1,20 +1,23 @@
 {
-  "updated_utc": "2026-12-10 20:41:48 UTC",
+  "updated_utc": "2026-12-10 21:50:12 UTC",
   "guides": [
     {
-      "title": "Anthropic Default-FAIL JSON Ledgers vs Markdown Lists",
-      "summary": "Why structured feature_list.json eliminates 90% of premature completion hallucinations.",
-      "updated": "2026-12-10 20:41:48 UTC"
+      "title": "How to Stop Claude Code & Google Antigravity From Losing Context (Default-FAIL JSON Harness Guide)",
+      "summary": "Step-by-step engineering pattern using AGENTS.md, CLAUDE.md, and Default-FAIL feature_list.json verification gates.",
+      "url": "guides/anthropic-default-fail-agent-memory-harness.html",
+      "updated": "2026-12-10 21:50:12 UTC"
     },
     {
-      "title": "Running 24/7 AI Business Loops on GitHub Actions ($0/mo)",
-      "summary": "How to persist memory safely across ephemeral Ubuntu cron runners while your PC is off.",
-      "updated": "2026-12-10 20:41:48 UTC"
+      "title": "Running 24/7 Serverless AI Agent Loops on GitHub Actions for $0/Month",
+      "summary": "How to execute recurring 4-hour Python automation pipelines while your local laptop is completely powered off.",
+      "url": "guides/run-24x7-autonomous-ai-agents-github-actions-free.html",
+      "updated": "2026-12-10 21:50:12 UTC"
     },
     {
-      "title": "Cross-Booting Claude Code & Google Antigravity Workspaces",
-      "summary": "Mirroring CLAUDE.md and AGENTS.md with atomic evidence locks.",
-      "updated": "2026-12-10 20:41:48 UTC"
+      "title": "Why 75% of Resumes Fail ATS Filters (Compound Keywords & Clean Single-Column Parsing)",
+      "summary": "How modern Applicant Tracking Systems score multi-word technical competencies and reject multi-column graphics.",
+      "url": "guides/how-to-pass-ats-resume-filters-compound-keywords.html",
+      "updated": "2026-12-10 21:50:12 UTC"
     }
   ]
 }

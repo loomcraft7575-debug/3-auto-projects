@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>09 — Standalone Freelancer PDF Invoice Generator</title>
+<style>
+  @page { size:A4; margin:14mm; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; background:#f1f5f9; color:#0f172a; padding:20px; }
+  .sheet { max-width:780px; margin:0 auto; background:#fff; padding:34px; border-radius:14px; box-shadow:0 10px 30px rgba(0,0,0,0.08); }
+  .top { display:flex; justify-content:space-between; border-bottom:2px solid #0f172a; padding-bottom:16px; margin-bottom:20px; }
+  table { width:100%; border-collapse:collapse; margin:18px 0; }
+  th { background:#0f172a; color:#fff; text-align:left; padding:10px; }
+  td { padding:10px; border-bottom:1px solid #e2e8f0; }
+  .tot { text-align:right; font-size:1.25rem; font-weight:800; margin-top:14px; }
+  .bar { max-width:780px; margin:0 auto 14px; display:flex; justify-content:space-between; background:#dbeafe; padding:10px 16px; border-radius:10px; }
+  button { background:#0284c7; color:#fff; border:none; padding:8px 16px; border-radius:7px; font-weight:700; cursor:pointer; }
+  @media print { .bar { display:none; } body { background:#fff; padding:0; } .sheet { box-shadow:none; padding:0; } }
+</style></head>
+<body>
+<div class="bar"><span>✏️ Edit any cell directly, click Recalculate, then Save as PDF:</span>
+  <div><button onclick="recalc()" style="background:#0f766e;margin-right:6px;">Recalculate Total</button><button onclick="window.print()">Print / Save PDF Invoice</button></div>
+</div>
+<div class="sheet" contenteditable="true">
+  <div class="top">
+    <div><h1 style="margin:0;font-size:1.8rem;">INVOICE</h1><p style="color:#475569;">Invoice #: INV-2026-001 • Date: 2026-12-10</p></div>
+    <div style="text-align:right;"><strong>Your Studio / Full Name</strong><br>loomcraft7575@gmail.com<br>PayPal / Bank Transfer</div>
+  </div>
+  <p><strong>Bill To:</strong> Client Company Name • client@company.com</p>
+  <table id="invTbl">
+    <thead><tr><th>Service Description</th><th style="width:90px;">Qty</th><th style="width:120px;">Rate (USD)</th><th style="width:120px;">Subtotal</th></tr></thead>
+    <tbody>
+      <tr><td>Custom Mobile Landing Page & WhatsApp Funnel Setup</td><td class="q">1</td><td class="r">120.00</td><td class="s">$120.00</td></tr>
+      <tr><td>SEO Keyword Optimization & Analytics Integration</td><td class="q">1</td><td class="r">45.00</td><td class="s">$45.00</td></tr>
+    </tbody>
+  </table>
+  <div class="tot" id="grandTot">Total Due: $165.00 USD</div>
+  <p style="margin-top:24px;font-size:0.9rem;color:#475569;"><strong>Payment Terms:</strong> Due upon receipt via PayPal or direct transfer. Thank you for your business!</p>
+</div>
+<script>
+function recalc(){
+  let sum = 0;
+  document.querySelectorAll('#invTbl tbody tr').forEach(tr => {
+    const q = parseFloat(tr.querySelector('.q').innerText) || 0;
+    const r = parseFloat(tr.querySelector('.r').innerText.replace(/[^0-9.]/g,'')) || 0;
+    const sub = q * r;
+    sum += sub;
+    tr.querySelector('.s').innerText = '$' + sub.toFixed(2);
+  });
+  document.getElementById('grandTot').innerText = 'Total Due: $' + sum.toFixed(2) + ' USD';
+}
+</script></body></html>

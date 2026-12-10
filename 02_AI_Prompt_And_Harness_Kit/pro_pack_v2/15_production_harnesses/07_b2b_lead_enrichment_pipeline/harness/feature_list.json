@@ -1,0 +1,28 @@
+{
+  "template_id": "07_b2b_lead_enrichment_pipeline",
+  "stack": "Open-Data B2B Lead Discovery & Bespoke HTML Demo Generator",
+  "default_contract": "FAIL_UNTIL_EVIDENCE_EXISTS",
+  "features": [
+    {
+      "id": "CHK-01",
+      "description": "Deduplicates leads by normalized phone/domain hash",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-02",
+      "description": "Validates HTTP 200 on prospect websites before scoring",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-03",
+      "description": "Generates mobile-responsive spec demo with working CTA",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    }
+  ]
+}

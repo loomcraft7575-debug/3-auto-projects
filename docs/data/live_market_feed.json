@@ -1,11 +1,7 @@
 {
-  "updated_utc": "2026-12-10 20:41:48 UTC",
+  "updated_utc": "2026-12-10 21:50:13 UTC",
   "jobs_analyzed": 14,
   "top_skills": [
-    {
-      "skill": "API",
-      "count": 14
-    },
     {
       "skill": "AI",
       "count": 12
@@ -48,6 +44,10 @@
     },
     {
       "skill": "Python",
+      "count": 2
+    },
+    {
+      "skill": "Project Management",
       "count": 2
     }
   ]

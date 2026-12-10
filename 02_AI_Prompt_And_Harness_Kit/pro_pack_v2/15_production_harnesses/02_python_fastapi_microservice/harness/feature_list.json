@@ -1,0 +1,28 @@
+{
+  "template_id": "02_python_fastapi_microservice",
+  "stack": "Python 3.12 + FastAPI + Pydantic v2 + SQLite WAL",
+  "default_contract": "FAIL_UNTIL_EVIDENCE_EXISTS",
+  "features": [
+    {
+      "id": "CHK-01",
+      "description": "OpenAPI /docs schema validates cleanly",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-02",
+      "description": "Pytest coverage >=85% with async httpx test client",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-03",
+      "description": "Rate-limiter middleware returns HTTP 429 above threshold",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    }
+  ]
+}

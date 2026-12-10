@@ -22,11 +22,28 @@
       "last_tick_utc": "2026-12-10 20:40:16 UTC"
     },
     {
+      "version": "2.0",
       "cloud_ticks_completed": 1,
-      "b2b_demos_built": 6,
+      "b2b_demos_built": 0,
       "harness_guides_published": 3,
       "remote_jobs_analyzed": 14,
-      "last_tick_utc": "2026-12-10 20:41:33 UTC"
+      "last_tick_utc": "2026-12-10 21:18:04 UTC"
+    },
+    {
+      "version": "2.0",
+      "cloud_ticks_completed": 2,
+      "b2b_demos_built": 0,
+      "harness_guides_published": 3,
+      "remote_jobs_analyzed": 14,
+      "last_tick_utc": "2026-12-10 21:20:20 UTC"
+    },
+    {
+      "version": "2.0",
+      "cloud_ticks_completed": 3,
+      "b2b_demos_built": 5,
+      "harness_guides_published": 3,
+      "remote_jobs_analyzed": 14,
+      "last_tick_utc": "2026-12-10 21:49:54 UTC"
     }
   ]
 }

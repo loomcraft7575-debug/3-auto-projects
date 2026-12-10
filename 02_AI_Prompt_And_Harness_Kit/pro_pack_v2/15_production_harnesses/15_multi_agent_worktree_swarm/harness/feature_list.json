@@ -1,0 +1,28 @@
+{
+  "template_id": "15_multi_agent_worktree_swarm",
+  "stack": "Parallel Multi-Agent Git Worktree Swarm Coordinator",
+  "default_contract": "FAIL_UNTIL_EVIDENCE_EXISTS",
+  "features": [
+    {
+      "id": "CHK-01",
+      "description": "Each subagent operates in isolated git worktree branch",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-02",
+      "description": "File-lock registry blocks overlapping edits across sibling worktrees",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-03",
+      "description": "Coordinator merges only after verify_harness.py exits 0",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    }
+  ]
+}

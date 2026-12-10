@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loomcraft7575-debug.github.io/3-auto-projects/sitemap.xml

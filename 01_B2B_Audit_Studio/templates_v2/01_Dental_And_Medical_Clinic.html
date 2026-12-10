@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيادة النور لطب وزراعة الأسنان | Al-Noor Dental Clinic</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',Tahoma,sans-serif; background:#f1f5f9; color:#0f172a; padding:18px; line-height:1.65; }
+  .card { max-width:540px; margin:12px auto; background:#fff; border-radius:22px; overflow:hidden; box-shadow:0 18px 45px rgba(15,23,42,0.12); border:1px solid #e2e8f0; }
+  .hero { background:#0284c7; color:#fff; padding:26px 22px; }
+  .stars { background:rgba(255,255,255,0.18); display:inline-block; padding:3px 11px; border-radius:999px; font-size:0.8rem; font-weight:700; margin-bottom:8px; }
+  .body { padding:22px; }
+  .srv { display:flex; justify-content:space-between; padding:12px 14px; border:1.5px solid #e2e8f0; border-radius:12px; margin-bottom:9px; cursor:pointer; transition:0.15s; }
+  .srv:hover, .srv.sel { border-color:#0284c7; background:#f8fafc; }
+  input { width:100%; padding:11px; border:1px solid #cbd5e1; border-radius:10px; margin-bottom:10px; font-size:0.95rem; }
+  .wa-btn { display:block; width:100%; background:#16a34a; color:#fff; border:none; padding:14px; border-radius:12px; font-size:1.02rem; font-weight:800; cursor:pointer; text-align:center; text-decoration:none; }
+  .reviews { margin-top:16px; padding-top:14px; border-top:1px solid #e2e8f0; font-size:0.86rem; color:#475569; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="hero">
+    <div class="stars">⭐ تقييم 4.9 / 5 من المراجعات الموثقة • حجز فوري</div>
+    <h1 style="font-size:1.45rem; margin-bottom:6px;">عيادة النور لطب وزراعة الأسنان | Al-Noor Dental Clinic</h1>
+    <p style="opacity:0.92; font-size:0.93rem;">احجز موعدك الطبي في 15 ثانية بدون انتظار — تأكيد فوري عبر واتساب</p>
+  </div>
+  <div class="body">
+    <h3 style="margin-bottom:10px; font-size:1.02rem;">1. اختر الخدمة أو العرض المطلوب:</h3>
+    <div class="srv" onclick="selectSrv('كشف واستشارة شاملة + خطة علاج')"><span>كشف واستشارة شاملة + خطة علاج</span><strong>300 ج.م / $15</strong></div>
+<div class="srv" onclick="selectSrv('تنظيف وتلميع الأسنان بالموجات')"><span>تنظيف وتلميع الأسنان بالموجات</span><strong>600 ج.م / $25</strong></div>
+<div class="srv" onclick="selectSrv('تبييض الأسنان بالليزر الفوري')"><span>تبييض الأسنان بالليزر الفوري</span><strong>2,200 ج.م / $85</strong></div>
+    <h3 style="margin:14px 0 8px; font-size:1.02rem;">2. بيانات الحجز السريع (10 ثوانٍ):</h3>
+    <input type="text" id="cName" placeholder="الاسم الكريم / Your Name">
+    <input type="text" id="cTime" placeholder="الموعد المفضل (مثال: اليوم 6 مساءً)">
+    <button class="wa-btn" onclick="sendWA()">💬 إرسال طلب الحجز فوراً عبر واتساب</button>
+    <div class="reviews">
+      <strong>📍 العنوان وساعات العمل:</strong> يومياً من 10 صباحاً حتى 10 مساءً • استبدل رقم الهاتف في متغير <code>OWNER_WA_PHONE</code> لتفعيل صفحتك فوراً.
+    </div>
+  </div>
+</div>
+<script>
+let chosen = "كشف واستشارة شاملة + خطة علاج";
+const OWNER_WA_PHONE = "201000000000"; // Replace with your WhatsApp business number
+function selectSrv(name) {
+  chosen = name;
+  document.querySelectorAll('.srv').forEach(el => el.classList.toggle('sel', el.innerText.includes(name)));
+}
+function sendWA() {
+  const n = document.getElementById('cName').value || 'عميل جديد';
+  const t = document.getElementById('cTime').value || 'أقرب موعد متاح';
+  const msg = encodeURIComponent(`مرحباً، أرغب في حجز: ${chosen}\nالاسم: ${n}\nالموعد المفضل: ${t}`);
+  window.open(`https://wa.me/${OWNER_WA_PHONE}?text=${msg}`, '_blank');
+}
+</script>
+</body>
+</html>

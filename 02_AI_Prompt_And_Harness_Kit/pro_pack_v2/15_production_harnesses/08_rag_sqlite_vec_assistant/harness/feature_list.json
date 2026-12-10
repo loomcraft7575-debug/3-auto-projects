@@ -1,0 +1,28 @@
+{
+  "template_id": "08_rag_sqlite_vec_assistant",
+  "stack": "Local-First RAG Document QA (SQLite + Embeddings + Citation Lock)",
+  "default_contract": "FAIL_UNTIL_EVIDENCE_EXISTS",
+  "features": [
+    {
+      "id": "CHK-01",
+      "description": "Every answer cites exact chunk_id & source page number",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-02",
+      "description": "Zero hallucination test: out-of-corpus query returns explicit 'Not found in docs'",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CHK-03",
+      "description": "Chunking preserves markdown tables & code blocks",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    }
+  ]
+}

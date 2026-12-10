@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>SpeedLead Printable Table-Tent & Sticker QR Generator</title>
+<style>body{font-family:system-ui,sans-serif;background:#f8fafc;padding:30px;text-align:center;}
+.card{max-width:420px;margin:20px auto;background:#fff;padding:30px;border-radius:20px;border:2px dashed #0284c7;}
+@media print {.no-print{display:none;} .card{border:2px solid #000;}}</style></head>
+<body>
+<div class="no-print">
+  <h2>Printable Reception & Table QR Stand Generator</h2>
+  <input id="u" style="width:360px;padding:10px;" value="https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/" oninput="upd()">
+  <input id="t" style="width:260px;padding:10px;" value="Scan to Book via WhatsApp" oninput="upd()">
+  <button onclick="window.print()" style="padding:10px 18px;background:#0284c7;color:#fff;border:none;border-radius:8px;cursor:pointer;">Print Poster PDF</button>
+</div>
+<div class="card">
+  <h2 id="titleOut">Scan to Book via WhatsApp</h2>
+  <p style="color:#475569;margin:8px 0 16px;">Point your phone camera below — zero waiting!</p>
+  <img id="qrImg" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/" width="220" height="220" alt="QR">
+  <p style="margin-top:14px;font-weight:700;color:#0284c7;">⚡ Instant Mobile Booking</p>
+</div>
+<script>
+function upd(){
+  document.getElementById('titleOut').textContent = document.getElementById('t').value;
+  document.getElementById('qrImg').src = 'https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=' + encodeURIComponent(document.getElementById('u').value);
+}
+</script></body></html>

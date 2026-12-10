@@ -1,56 +1,67 @@
 [
   {
-    "business_name": "Nile Smile Dental Center",
+    "osm_id": 14124237715,
+    "business_name": "Paramount Dental Clinic | عيادة د.أحمد مجدي للأسنان",
+    "business_name_ar": "Paramount Dental Clinic | عيادة د.أحمد مجدي للأسنان",
     "category": "Dentist",
-    "city": "Cairo",
-    "phone": "",
-    "missing_asset": "Missing 1-tap WhatsApp booking landing page",
-    "old_score": 41,
-    "slug": "01-nile-smile-dental-center"
-  },
-  {
-    "business_name": "Maadi Specialty Medical Clinic",
-    "category": "Clinic",
-    "city": "Cairo",
-    "phone": "",
-    "missing_asset": "Slow mobile contact flow",
-    "old_score": 44,
-    "slug": "02-maadi-specialty-medical-clinic"
-  },
-  {
-    "business_name": "Zamalek Artisan Roastery & Cafe",
-    "category": "Cafe",
-    "city": "Cairo",
-    "phone": "",
-    "missing_asset": "No direct QR digital menu without app fees",
+    "city": "الدقى, الجيزة",
+    "phone": "+201060027799",
+    "whatsapp_digits": "201060027799",
+    "maps_url": "https://www.google.com/maps?q=30.0361546,31.2009475",
+    "source": "OpenStreetMap Nominatim Verified Listing",
     "old_score": 39,
-    "slug": "03-zamalek-artisan-roastery-cafe"
+    "slug": "01-paramount-dental-clinic-14124237715"
   },
   {
-    "business_name": "Heliopolis Prime Realty Office",
-    "category": "Real Estate",
-    "city": "Cairo",
-    "phone": "",
-    "missing_asset": "No instant WhatsApp brochure funnel",
-    "old_score": 42,
-    "slug": "04-heliopolis-prime-realty-office"
+    "osm_id": 14158067574,
+    "business_name": "Dr Ahmad Anwar Dental Clinic",
+    "business_name_ar": "Dr Ahmad Anwar Dental Clinic",
+    "category": "Dentist",
+    "city": "الحى الثالث, السادس من أكتوبر",
+    "phone": "+201032210345",
+    "whatsapp_digits": "201032210345",
+    "maps_url": "https://www.google.com/maps?q=29.9699955,30.9400842",
+    "source": "OpenStreetMap Nominatim Verified Listing",
+    "old_score": 39,
+    "slug": "02-dr-ahmad-anwar-dental-clinic-14158067574"
   },
   {
-    "business_name": "Dokki Orthopedic & Physio Care",
+    "osm_id": 5769888882,
+    "business_name": "Seniors Dental Clinic",
+    "business_name_ar": "Seniors Dental Clinic",
+    "category": "Hospital",
+    "city": "الجيزة",
+    "phone": "002 01000751172",
+    "whatsapp_digits": "201000751172",
+    "maps_url": "https://www.google.com/maps?q=30.0302505,31.0008777",
+    "source": "OpenStreetMap Nominatim Verified Listing",
+    "old_score": 39,
+    "slug": "03-seniors-dental-clinic-5769888882"
+  },
+  {
+    "osm_id": 14322122233,
+    "business_name": "Dr. Waly",
+    "business_name_ar": "دكتور والي اسنان",
     "category": "Clinic",
-    "city": "Giza",
-    "phone": "",
-    "missing_asset": "No online same-day slot request page",
-    "old_score": 37,
-    "slug": "05-dokki-orthopedic-physio-care"
+    "city": "كوم الأخضر, الجيزة",
+    "phone": "+20 105 090 2622",
+    "whatsapp_digits": "201050902622",
+    "maps_url": "https://www.google.com/maps?q=29.9921645,31.1399507",
+    "source": "OpenStreetMap Nominatim Verified Listing",
+    "old_score": 39,
+    "slug": "04-dr-waly-14322122233"
   },
   {
-    "business_name": "New Cairo Legal & Tax Advisory",
-    "category": "Consulting",
-    "city": "New Cairo",
-    "phone": "",
-    "missing_asset": "No instant consultation booking funnel",
-    "old_score": 45,
-    "slug": "06-new-cairo-legal-tax-advisory"
+    "osm_id": 5860416102,
+    "business_name": "Shiva Indian Restaurant",
+    "business_name_ar": "Shiva Indian Restaurant",
+    "category": "Restaurant",
+    "city": "مصر الجديدة, القاهرة",
+    "phone": "01017544912",
+    "whatsapp_digits": "201017544912",
+    "maps_url": "https://www.google.com/maps?q=30.0879398,31.3387930",
+    "source": "OpenStreetMap Nominatim Verified Listing",
+    "old_score": 39,
+    "slug": "05-shiva-indian-restaurant-5860416102"
   }
 ]

@@ -119,7 +119,7 @@ def push_all(token):
         f"/repos/{OWNER}/{REPO}/git/commits",
         token,
         {
-            "message": "feat: deploy 3 autonomous zero-budget projects + 24/7 cloud workflow",
+            "message": "feat(v2.0): overhaul all 3 portals, full commercial packages, SEO guides & verified OSM phone leads",
             "tree": new_tree["sha"],
             "parents": [parent_sha],
         },
