@@ -1,23 +1,23 @@
 {
-  "updated_utc": "2026-12-10 21:54:18 UTC",
+  "updated_utc": "2026-12-10 21:56:24 UTC",
   "guides": [
     {
       "title": "How to Stop Claude Code & Google Antigravity From Losing Context (Default-FAIL JSON Harness Guide)",
       "summary": "Step-by-step engineering pattern using AGENTS.md, CLAUDE.md, and Default-FAIL feature_list.json verification gates.",
       "url": "guides/anthropic-default-fail-agent-memory-harness.html",
-      "updated": "2026-12-10 21:54:18 UTC"
+      "updated": "2026-12-10 21:56:24 UTC"
     },
     {
       "title": "Running 24/7 Serverless AI Agent Loops on GitHub Actions for $0/Month",
       "summary": "How to execute recurring 4-hour Python automation pipelines while your local laptop is completely powered off.",
       "url": "guides/run-24x7-autonomous-ai-agents-github-actions-free.html",
-      "updated": "2026-12-10 21:54:18 UTC"
+      "updated": "2026-12-10 21:56:24 UTC"
     },
     {
       "title": "Why 75% of Resumes Fail ATS Filters (Compound Keywords & Clean Single-Column Parsing)",
       "summary": "How modern Applicant Tracking Systems score multi-word technical competencies and reject multi-column graphics.",
       "url": "guides/how-to-pass-ats-resume-filters-compound-keywords.html",
-      "updated": "2026-12-10 21:54:18 UTC"
+      "updated": "2026-12-10 21:56:24 UTC"
     }
   ]
 }

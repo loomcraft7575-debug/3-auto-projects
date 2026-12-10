@@ -303,15 +303,22 @@ def run_project_1_b2b(pay_cfg):
     demos_dir = os.path.join(ROOT, "docs", "b2b-studio", "demos")
     os.makedirs(demos_dir, exist_ok=True)
 
-    # Remove old v1 mock demo files if real OSM leads were found
-    if leads:
-        for old_fn in os.listdir(demos_dir):
-            if old_fn.endswith(".html"):
-                os.remove(os.path.join(demos_dir, old_fn))
+    # Remove only legacy v1 mock demo files (never delete real OSM prospect demos so sent WhatsApp URLs stay live forever!)
+    v1_mocks = {
+        "01-nile-smile-dental-center.html",
+        "02-maadi-specialty-medical-clinic.html",
+        "03-zamalek-artisan-roastery-cafe.html",
+        "04-heliopolis-prime-realty-office.html",
+        "05-dokki-orthopedic-physio-care.html",
+        "06-new-cairo-legal-tax-advisory.html",
+    }
+    for old_fn in list(os.listdir(demos_dir)):
+        if old_fn in v1_mocks or re.match(r"^0[1-9]-.*-\d{6,}\.html$", old_fn):
+            os.remove(os.path.join(demos_dir, old_fn))
 
     manifest = []
     for idx, lead in enumerate(leads, 1):
-        slug = f"{idx:02d}-{slugify(lead['business_name'])}-{lead.get('osm_id', idx)}"
+        slug = f"{slugify(lead['business_name'])}-{lead.get('osm_id', idx)}"
         lead["slug"] = slug
         html = render_luxury_bilingual_demo(lead, buy_url)
         with open(os.path.join(demos_dir, f"{slug}.html"), "w", encoding="utf-8") as f:

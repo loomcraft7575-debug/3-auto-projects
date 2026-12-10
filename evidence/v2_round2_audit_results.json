@@ -1,0 +1,159 @@
+{
+  "audit_timestamp_utc": "2026-12-10 21:55:17 UTC",
+  "zip_audits": [
+    {
+      "label": "P1 ($20) SpeedLead_B2B_Onboarding_Kit.zip",
+      "passed": true,
+      "file_count": 7,
+      "compressed_bytes": 12770,
+      "uncompressed_bytes": 24285,
+      "smallest_file_bytes": 954,
+      "crc_ok": true
+    },
+    {
+      "label": "P2 ($9) AgentHarness_Pro_Pack_v1.zip",
+      "passed": true,
+      "file_count": 64,
+      "compressed_bytes": 55532,
+      "uncompressed_bytes": 68604,
+      "smallest_file_bytes": 773,
+      "crc_ok": true
+    },
+    {
+      "label": "P3 ($7) Career_And_Freelancer_Pro_Bundle_v1.zip",
+      "passed": true,
+      "file_count": 12,
+      "compressed_bytes": 17881,
+      "uncompressed_bytes": 35669,
+      "smallest_file_bytes": 688,
+      "crc_ok": true
+    },
+    {
+      "label": "P4 ($0) CareerPulse_Free_ATS_Starter_Kit.zip",
+      "passed": true,
+      "file_count": 2,
+      "compressed_bytes": 3728,
+      "uncompressed_bytes": 6781,
+      "smallest_file_bytes": 3231,
+      "crc_ok": true
+    }
+  ],
+  "live_endpoint_audits": [
+    {
+      "name": "Master Hub /",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/",
+      "http_status": 200,
+      "bytes": 15187,
+      "missing_expected_markers": [],
+      "passed": true
+    },
+    {
+      "name": "Cover Asset PNG",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/assets/cover_p1_b2b.png",
+      "http_status": 200,
+      "bytes": 456223,
+      "missing_expected_markers": [],
+      "passed": true
+    },
+    {
+      "name": "P1 SpeedLead B2B Studio",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/",
+      "http_status": 200,
+      "bytes": 25431,
+      "missing_expected_markers": [],
+      "passed": true
+    },
+    {
+      "name": "P1 Real Clinic Spec Demo",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/demos/01-paramount-dental-clinic-14124237715.html",
+      "http_status": 200,
+      "bytes": 5721,
+      "missing_expected_markers": [],
+      "passed": true
+    },
+    {
+      "name": "P2 AgentHarness Studio",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/agent-harness/",
+      "http_status": 200,
+      "bytes": 18838,
+      "missing_expected_markers": [],
+      "passed": true
+    },
+    {
+      "name": "P3 CareerPulse ATS & Invoice",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/career-engine/",
+      "http_status": 200,
+      "bytes": 25033,
+      "missing_expected_markers": [],
+      "passed": true
+    },
+    {
+      "name": "SEO Guide HTML #1",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/guides/anthropic-default-fail-agent-memory-harness.html",
+      "http_status": 200,
+      "bytes": 3436,
+      "missing_expected_markers": [],
+      "passed": true
+    },
+    {
+      "name": "XML Sitemap",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/sitemap.xml",
+      "http_status": 200,
+      "bytes": 1291,
+      "missing_expected_markers": [],
+      "passed": true
+    },
+    {
+      "name": "Robots.txt",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/robots.txt",
+      "http_status": 200,
+      "bytes": 98,
+      "missing_expected_markers": [],
+      "passed": true
+    }
+  ],
+  "ats_torture_tests": {
+    "dom_has_exact_word_boundary_fn": true,
+    "dom_has_printable_pdf_invoice_tab": true,
+    "dom_has_direct_0usd_payhip_link": true,
+    "word_305_process_optimization_trailing_dot_extracted": true,
+    "no_false_positive_ai_in_daily_or_email": true,
+    "no_false_positive_go_in_good": true,
+    "true_positive_python_matched": true
+  },
+  "bilingual_dom_checks": {},
+  "lead_quality_audit": {
+    "total_leads": 5,
+    "verified_phone_and_gps_leads": 5,
+    "all_have_real_phones": true,
+    "cookie_first_msg1_zero_paylinks": true,
+    "sample_businesses": [
+      {
+        "name": "Paramount Dental Clinic | عيادة د.أحمد مجدي للأسنان",
+        "phone": "+201060027799",
+        "slug": "01-paramount-dental-clinic-14124237715"
+      },
+      {
+        "name": "Dr Ahmad Anwar Dental Clinic",
+        "phone": "+201032210345",
+        "slug": "02-dr-ahmad-anwar-dental-clinic-14158067574"
+      },
+      {
+        "name": "Seniors Dental Clinic",
+        "phone": "002 01000751172",
+        "slug": "03-seniors-dental-clinic-5769888882"
+      },
+      {
+        "name": "Dr. Waly",
+        "phone": "+20 105 090 2622",
+        "slug": "04-dr-waly-14322122233"
+      },
+      {
+        "name": "Shiva Indian Restaurant",
+        "phone": "01017544912",
+        "slug": "05-shiva-indian-restaurant-5860416102"
+      }
+    ]
+  },
+  "remaining_honest_findings": []
+}
