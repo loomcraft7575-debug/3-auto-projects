@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: autonomous-24x7-cloud-loop
+  cancel-in-progress: false
+
 jobs:
   autonomous-business-tick:
     runs-on: ubuntu-latest
@@ -36,5 +40,6 @@ jobs:
             echo "No state delta to commit."
           else
             git commit -m "chore(autonomous-24x7): cloud business tick [skip ci]"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi

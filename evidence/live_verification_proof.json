@@ -1,0 +1,66 @@
+﻿{
+    "live_http_checks":  [
+                             {
+                                 "url":  "https://loomcraft7575-debug.github.io/3-auto-projects/",
+                                 "status":  200,
+                                 "key":  "00_master_hub",
+                                 "bytes":  6330
+                             },
+                             {
+                                 "url":  "https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/demos/01-nile-smile-dental-center.html",
+                                 "status":  200,
+                                 "key":  "01_b2b_demo_01",
+                                 "bytes":  2278
+                             },
+                             {
+                                 "url":  "https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/",
+                                 "status":  200,
+                                 "key":  "01_b2b_studio",
+                                 "bytes":  14063
+                             },
+                             {
+                                 "url":  "https://loomcraft7575-debug.github.io/3-auto-projects/agent-harness/",
+                                 "status":  200,
+                                 "key":  "02_agent_harness",
+                                 "bytes":  11437
+                             },
+                             {
+                                 "url":  "https://loomcraft7575-debug.github.io/3-auto-projects/career-engine/",
+                                 "status":  200,
+                                 "key":  "03_career_engine",
+                                 "bytes":  8142
+                             }
+                         ],
+    "github_repo":  "https://github.com/loomcraft7575-debug/3-auto-projects",
+    "verified_at":  "2026-12-10T13:18:36.5659183+02:00",
+    "cloud_workflow_runs":  [
+                                {
+                                    "id":  48533856640,
+                                    "name":  "pages build and deployment",
+                                    "status":  "completed",
+                                    "conclusion":  "success",
+                                    "html_url":  "https://github.com/loomcraft7575-debug/3-auto-projects/actions/runs/48533856640"
+                                },
+                                {
+                                    "id":  48533828115,
+                                    "name":  "Autonomous 24x7 Cloud Business Engine",
+                                    "status":  "completed",
+                                    "conclusion":  "failure",
+                                    "html_url":  "https://github.com/loomcraft7575-debug/3-auto-projects/actions/runs/48533828115"
+                                },
+                                {
+                                    "id":  48533826830,
+                                    "name":  "Autonomous 24x7 Cloud Business Engine",
+                                    "status":  "completed",
+                                    "conclusion":  "success",
+                                    "html_url":  "https://github.com/loomcraft7575-debug/3-auto-projects/actions/runs/48533826830"
+                                },
+                                {
+                                    "id":  48533821132,
+                                    "name":  "pages build and deployment",
+                                    "status":  "completed",
+                                    "conclusion":  "cancelled",
+                                    "html_url":  "https://github.com/loomcraft7575-debug/3-auto-projects/actions/runs/48533821132"
+                                }
+                            ]
+}
