@@ -7,6 +7,8 @@ Uses `gh auth token` (repo + workflow scopes) to:
 3. Trigger `autonomous_24x7.yml` cloud workflow and verify active cloud run ID!
 """
 import base64
+import concurrent.futures
+import hashlib
 import json
 import os
 import subprocess
@@ -53,8 +55,13 @@ def api(method, path, token, payload=None):
             return e.code, {"raw": raw}
 
 
+def git_blob_sha1(raw_bytes):
+    header = f"blob {len(raw_bytes)}\0".encode("ascii")
+    return hashlib.sha1(header + raw_bytes).hexdigest()
+
+
 def collect_files():
-    skip_dirs = {".git", "__pycache__", "node_modules"}
+    skip_dirs = {".git", "__pycache__", "node_modules", "kit_src_v2", "bundle_src_v2", "15_production_harnesses"}
     result = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in skip_dirs]
@@ -68,18 +75,11 @@ def collect_files():
 
 
 def push_all(token):
-    # Check if main ref exists; if empty repo, bootstrap via Contents API
     st, ref = api("GET", f"/repos/{OWNER}/{REPO}/git/ref/heads/main", token)
-    if st == 404 or st == 409:
-        print("Bootstrapping empty repository via Contents API...")
+    if st in (404, 409):
+        print("Bootstrapping empty repository via Contents API...", flush=True)
         b64 = base64.b64encode("# 3 Auto Projects - 24/7 Autonomous Revenue System\n".encode("utf-8")).decode("ascii")
-        st_init, _ = api(
-            "PUT",
-            f"/repos/{OWNER}/{REPO}/contents/README.md",
-            token,
-            {"message": "chore: bootstrap main branch", "content": b64, "branch": "main"},
-        )
-        print("Bootstrap status:", st_init)
+        api("PUT", f"/repos/{OWNER}/{REPO}/contents/README.md", token, {"message": "chore: bootstrap main branch", "content": b64, "branch": "main"})
         time.sleep(1.5)
         st, ref = api("GET", f"/repos/{OWNER}/{REPO}/git/ref/heads/main", token)
 
@@ -87,28 +87,42 @@ def push_all(token):
         raise RuntimeError(f"Failed to get main ref: {st} {ref}")
 
     parent_sha = ref["object"]["sha"]
-    files = collect_files()
-    print(f"Uploading {len(files)} workspace files to GitHub main...")
+    _, commit_obj = api("GET", f"/repos/{OWNER}/{REPO}/git/commits/{parent_sha}", token)
+    remote_shas = set()
+    if commit_obj.get("tree", {}).get("sha"):
+        _, tree_obj = api("GET", f"/repos/{OWNER}/{REPO}/git/trees/{commit_obj['tree']['sha']}?recursive=1", token)
+        for entry in tree_obj.get("tree", []):
+            if entry.get("type") == "blob" and entry.get("sha"):
+                remote_shas.add(entry["sha"])
 
+    files = collect_files()
+    to_upload = []
     tree_items = []
+    reused = 0
     for rel, full in files:
         with open(full, "rb") as f:
             raw_bytes = f.read()
+        local_sha = git_blob_sha1(raw_bytes)
+        if local_sha in remote_shas:
+            reused += 1
+            tree_items.append({"path": rel, "mode": "100644", "type": "blob", "sha": local_sha})
+        else:
+            to_upload.append((rel, raw_bytes))
+
+    print(f"Delta sync: {reused} unchanged blobs reused, uploading {len(to_upload)} new/changed blobs in parallel...", flush=True)
+
+    def upload_one(item):
+        rel, raw_bytes = item
         b64_content = base64.b64encode(raw_bytes).decode("ascii")
-        bst, blob = api(
-            "POST",
-            f"/repos/{OWNER}/{REPO}/git/blobs",
-            token,
-            {"content": b64_content, "encoding": "base64"},
-        )
+        bst, blob = api("POST", f"/repos/{OWNER}/{REPO}/git/blobs", token, {"content": b64_content, "encoding": "base64"})
         if bst != 201:
             raise RuntimeError(f"Blob upload failed for {rel}: {bst} {blob}")
-        tree_items.append({
-            "path": rel,
-            "mode": "100644",
-            "type": "blob",
-            "sha": blob["sha"],
-        })
+        return {"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]}
+
+    if to_upload:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+            for res in pool.map(upload_one, to_upload):
+                tree_items.append(res)
 
     tst, new_tree = api("POST", f"/repos/{OWNER}/{REPO}/git/trees", token, {"tree": tree_items})
     if tst != 201:
