@@ -1,20 +1,20 @@
 {
-  "updated_utc": "2026-12-10 20:40:17 UTC",
+  "updated_utc": "2026-12-10 20:41:48 UTC",
   "guides": [
     {
       "title": "Anthropic Default-FAIL JSON Ledgers vs Markdown Lists",
       "summary": "Why structured feature_list.json eliminates 90% of premature completion hallucinations.",
-      "updated": "2026-12-10 20:40:17 UTC"
+      "updated": "2026-12-10 20:41:48 UTC"
     },
     {
       "title": "Running 24/7 AI Business Loops on GitHub Actions ($0/mo)",
       "summary": "How to persist memory safely across ephemeral Ubuntu cron runners while your PC is off.",
-      "updated": "2026-12-10 20:40:17 UTC"
+      "updated": "2026-12-10 20:41:48 UTC"
     },
     {
       "title": "Cross-Booting Claude Code & Google Antigravity Workspaces",
       "summary": "Mirroring CLAUDE.md and AGENTS.md with atomic evidence locks.",
-      "updated": "2026-12-10 20:40:17 UTC"
+      "updated": "2026-12-10 20:41:48 UTC"
     }
   ]
 }
