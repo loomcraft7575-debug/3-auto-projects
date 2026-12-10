@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgentHarness Studio — Never Lose Context in Claude Code, Antigravity, Cursor & Codex</title>
+<style>
+  :root {
+    --bg: #090d16;
+    --panel: #111827;
+    --border: #1e293b;
+    --primary: #818cf8;
+    --cyan: #38bdf8;
+    --green: #34d399;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 24px 20px 64px; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 30px; flex-wrap: wrap; gap: 10px; }
+  .logo { font-weight: 800; font-size: 1.2rem; color: #fff; }
+  .tag { background: rgba(129,140,248,0.16); color: #a5b4fc; border: 1px solid rgba(129,140,248,0.35); padding: 3px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+  h1 { font-size: 2.3rem; line-height: 1.2; margin-bottom: 12px; }
+  .grad { background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .lead { color: var(--muted); font-size: 1.05rem; max-width: 780px; margin-bottom: 26px; }
+  .grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 22px; margin-bottom: 32px; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+  label { display: block; font-size: 0.83rem; color: var(--muted); margin-bottom: 5px; font-weight: 600; }
+  input, select, textarea {
+    width: 100%; background: #0b1120; border: 1px solid #334155; color: #fff;
+    padding: 10px 12px; border-radius: 8px; margin-bottom: 13px; font-size: 0.92rem;
+  }
+  pre {
+    background: #060911; border: 1px solid #1e293b; border-radius: 10px; padding: 14px;
+    overflow-x: auto; font-family: Consolas, monospace; font-size: 0.83rem; color: #e2e8f0;
+    max-height: 360px; overflow-y: auto; white-space: pre-wrap;
+  }
+  .tabs { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+  .tab {
+    background: #0b1120; color: var(--muted); border: 1px solid #334155;
+    padding: 6px 12px; border-radius: 7px; font-size: 0.82rem; cursor: pointer; font-weight: 600;
+  }
+  .tab.active { background: #312e81; color: #fff; border-color: #818cf8; }
+  .btn-row { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+  .btn {
+    padding: 11px 16px; border-radius: 9px; font-weight: 700; font-size: 0.93rem;
+    cursor: pointer; border: none; text-decoration: none; display: inline-block; text-align: center;
+  }
+  .btn-dl { background: #2563eb; color: #fff; flex: 1; }
+  .btn-pro { background: linear-gradient(135deg, #7c3aed, #4f46e5); color: #fff; width: 100%; padding: 14px; font-size: 1rem; margin-top: 12px; }
+  .pro-box {
+    background: linear-gradient(135deg, rgba(79,70,229,0.16), rgba(14,165,233,0.12));
+    border: 1.5px solid #6366f1; border-radius: 16px; padding: 24px; margin-top: 16px;
+  }
+  .pro-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 14px 0; font-size: 0.9rem; }
+  .pro-feat { background: rgba(15,23,42,0.75); border: 1px solid #334155; padding: 11px 13px; border-radius: 9px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="logo">🧠 AgentHarness Studio <span class="tag">Anthropic Long-Running Harness Standard</span></div>
+    <a href="../" style="color:var(--muted); text-decoration:none; font-size:0.9rem;">← All 3 Projects</a>
+  </nav>
+
+  <h1>Stop Losing Agent Context Across Compactions. <span class="grad">Generate a Default-FAIL Memory Harness</span> in 10 Seconds.</h1>
+  <p class="lead">Built for solo founders & vibe-coders running <strong>Claude Code, Google Antigravity, Cursor, OpenCode, and Codex</strong>. Generate a free cross-tool memory harness right here, or grab the complete 15-template Pro Autonomous Pack.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3 style="margin-bottom:12px;">⚙️ Configure Your Project Harness (Free Generator)</h3>
+      <label>Project Name</label>
+      <input type="text" id="pName" value="MicroSaaS Invoice Automator" oninput="updatePreview()">
+
+      <label>AI Coding Agents Used</label>
+      <select id="pAgent" onchange="updatePreview()">
+        <option value="all">Cross-Compatible (Antigravity + Claude Code + Cursor + Codex)</option>
+        <option value="antigravity">Google Antigravity (agy + sidecars)</option>
+        <option value="claude">Claude Code CLI (CLAUDE.md + feature_list.json)</option>
+        <option value="opencode">OpenCode + GitHub Actions 24/7 Cloud Loop</option>
+      </select>
+
+      <label>Tech Stack</label>
+      <input type="text" id="pStack" value="Next.js / Static HTML + Supabase Free + Cloudflare Pages" oninput="updatePreview()">
+
+      <label>Core Features (1 per line — compiled into Default-FAIL JSON ledger)</label>
+      <textarea id="pFeats" rows="4" oninput="updatePreview()">User authentication & magic link flow
+Dashboard CRUD with zero console errors
+Webhook checkout verification & receipt export</textarea>
+
+      <div class="btn-row">
+        <button class="btn btn-dl" onclick="downloadActiveFile()">⬇️ Download Active File</button>
+        <button class="btn" style="background:#0f172a; color:#38bdf8; border:1px solid #334155;" onclick="copyCode()">📋 Copy File</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="tabs">
+        <button class="tab active" onclick="switchTab('agents', this)">AGENTS.md / CLAUDE.md</button>
+        <button class="tab" onclick="switchTab('ledger', this)">feature_list.json</button>
+        <button class="tab" onclick="switchTab('cron', this)">.github/workflows/agent_cron.yml</button>
+      </div>
+      <pre id="codeOut"></pre>
+    </div>
+  </div>
+
+  <div class="pro-box">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+      <h2>🚀 Upgrade to AgentHarness Pro Multi-Agent Pack (v1.0)</h2>
+      <span class="tag" style="background:#065f46; color:#6ee7b7; border-color:#10b981; font-size:0.95rem;">One-Time $9 USD • Instant ZIP Download</span>
+    </div>
+    <p style="color:#cbd5e1; margin-top:6px;">Skip weeks of broken agent loops, overwritten files, and premature "Done!" hallucinations. Everything you need to run 24/7 autonomous coding & micro-SaaS operations at $0 server cost:</p>
+    <div class="pro-grid">
+      <div class="pro-feat">✅ <strong>15 Production Harness Templates</strong> (SaaS, Chrome Ext, Python Scraper, B2B Lead Bot, Docs Site)</div>
+      <div class="pro-feat">✅ <strong>Git Worktree Multi-Agent Lock System</strong> (Run 3–5 parallel agents with zero merge collisions)</div>
+      <div class="pro-feat">✅ <strong>24/7 GitHub Actions Serverless Loops</strong> (Sense → Think → Act → Commit state while PC is off)</div>
+      <div class="pro-feat">✅ <strong>Automated Default-FAIL Verifier CLI</strong> (Blocks completion claims unless HTTP/test evidence exists)</div>
+    </div>
+    <a id="proBuyBtn" href="https://github.com/loomcraft7575-debug/3-auto-projects/issues/new?title=Order%3A+AgentHarness+Pro+Pack+%28%249%29" target="_blank" class="btn btn-pro">⚡ Get AgentHarness Pro Pack Now — $9 (Commercial License Included)</a>
+  </div>
+
+  <div class="card" style="margin-top:22px;">
+    <h3 style="margin-bottom:8px;">📚 Latest Autonomous Engineering Guides (Updated 24/7 by Cloud Agent)</h3>
+    <div id="guidesFeed" style="color:var(--muted); font-size:0.9rem;">Loading latest verified harness guides...</div>
+  </div>
+</div>
+
+<script>
+let currentTab = 'agents';
+let generated = {};
+
+function buildFiles() {
+  const name = document.getElementById('pName').value.trim() || 'Autonomous Project';
+  const stack = document.getElementById('pStack').value.trim();
+  const feats = document.getElementById('pFeats').value.split('\n').map(s => s.trim()).filter(Boolean);
+
+  generated.agents = `# ${name} — Unified Autonomous Agent Harness
+
+## Stack & Constraints
+- **Architecture:** ${stack}
+- **Compatibility:** Claude Code (\`CLAUDE.md\`), Google Antigravity (\`AGENTS.md\`), Cursor, OpenCode, Codex.
+
+## Mandatory Session Protocol
+1. **Boot:** Read \`harness/feature_list.json\` and \`git log -n 5\` before editing any file.
+2. **Default-FAIL Rule:** Every feature starts as \`"passed": false\`. Never flip a feature to \`true\` without saving test/screenshot proof inside \`evidence/\`.
+3. **Handoff:** Commit atomic changes and update \`harness/progress_ledger.json\` before ending your turn.`;
+
+  generated.ledger = JSON.stringify({
+    project: name,
+    updated_at: new Date().toISOString(),
+    default_contract: "FAIL_UNTIL_EVIDENCE_VERIFIED",
+    features: feats.map((f, idx) => ({
+      id: `FEAT-0${idx + 1}`,
+      description: f,
+      passed: false,
+      verified_at: null,
+      evidence_path: null
+    }))
+  }, null, 2);
+
+  generated.cron = `name: 24x7 Serverless Agent Heartbeat
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  autonomous-tick:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Execute Autonomous Verification & State Tick
+        run: python scripts/autonomous_tick.py
+      - name: Persist Updated Memory Ledger
+        run: |
+          git config user.name "Autonomous Harness Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add harness/ evidence/
+          git commit -m "chore(harness): automated cloud state tick" || exit 0
+          git push`;
+}
+
+function updatePreview() {
+  buildFiles();
+  document.getElementById('codeOut').textContent = generated[currentTab];
+}
+
+function switchTab(tab, el) {
+  currentTab = tab;
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  updatePreview();
+}
+
+function copyCode() {
+  navigator.clipboard.writeText(generated[currentTab] || '');
+}
+
+function downloadActiveFile() {
+  const names = { agents: 'AGENTS.md', ledger: 'feature_list.json', cron: 'agent_cron.yml' };
+  const blob = new Blob([generated[currentTab]], { type: 'text/plain;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = names[currentTab];
+  a.click();
+}
+
+fetch('../data/payment_links.json').then(r => r.ok ? r.json() : null).then(cfg => {
+  if (cfg && cfg.checkout_links && cfg.checkout_links.agent_harness_pro_9usd) {
+    document.getElementById('proBuyBtn').href = cfg.checkout_links.agent_harness_pro_9usd;
+  }
+}).catch(() => {});
+
+fetch('../data/harness_guides.json').then(r => r.ok ? r.json() : null).then(data => {
+  if (data && data.guides) {
+    document.getElementById('guidesFeed').innerHTML = data.guides.map(g =>
+      `<div style="padding:8px 0; border-bottom:1px solid #1e293b;"><strong>${g.title}</strong> — <span>${g.summary}</span> <span style="color:#38bdf8; font-size:0.8rem;">(${g.updated})</span></div>`
+    ).join('');
+  }
+}).catch(() => {});
+
+updatePreview();
+</script>
+</body>
+</html>

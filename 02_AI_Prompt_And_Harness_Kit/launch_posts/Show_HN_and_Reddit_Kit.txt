@@ -1,0 +1,9 @@
+=== READY-TO-POST ORGANIC DISTRIBUTION KIT (PROJECT 2: $9 PRO PACK) ===
+
+[1] Reddit (r/ClaudeAI, r/Cursor, r/SideProject, r/ChatGPTCoding) / Hacker News (Show HN):
+Title: Show HN: Free browser generator for Anthropic-style Default-FAIL agent memory harnesses (AGENTS.md + feature_list.json + 24/7 GitHub Actions loop)
+Body:
+I kept hitting context loss when switching between Google Antigravity, Claude Code, and OpenCode across long sessions — or having agents claim "all done!" without verifying endpoints.
+So I built a free client-side generator based on Anthropic's "Effective harnesses for long-running agents" pattern:
+Live Free Tool: https://loomcraft7575-debug.github.io/3-auto-projects/agent-harness/
+It compiles a unified AGENTS.md/CLAUDE.md, a Default-FAIL feature_list.json ledger, and a $0 serverless GitHub Actions cron loop that keeps updating state even while your laptop is shut down. Feedback welcome!

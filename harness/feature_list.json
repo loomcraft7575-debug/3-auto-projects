@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "project_name": "3 Auto Projects — 10-Day $20 Autonomous Sprint",
+  "created_at": "2026-12-10T12:52:00+02:00",
+  "target_revenue_usd": 20.0,
+  "budget_usd": 0.0,
+  "features": [
+    {
+      "id": "CORE-01",
+      "category": "Memory & Persistence",
+      "description": "Anthropic-style persistent memory harness (AGENTS.md, feature_list.json, progress_ledger.json) + D: drive backup mirror script",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "P1-01",
+      "category": "Project 1: B2B Audit Studio",
+      "description": "Interactive bilingual B2B SpeedLead & Website Audit live web studio (docs/b2b-studio/index.html) + real business lead generator & bespoke live HTML demos",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "P2-01",
+      "category": "Project 2: AgentHarness Studio",
+      "description": "Interactive in-browser AI Agent Memory Harness generator web app (docs/agent-harness/index.html) + packaged commercial AgentHarness_Pro_Pack_v1.zip & community launch posts",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "P3-01",
+      "category": "Project 3: Career & Freelancer Engine",
+      "description": "Interactive bilingual ATS Resume Scorer & Freelancer Invoice/Proposal generator web app (docs/career-engine/index.html) + packaged Career_And_Freelancer_Pro_Bundle_v1.zip & CLI generator",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "CLOUD-01",
+      "category": "24/7 Cloud Autonomy (Laptop-Off Execution)",
+      "description": "GitHub repository + live HTTPS GitHub Pages portal + scheduled GitHub Actions workflow (.github/workflows/autonomous_24x7.yml) verified running in cloud",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    },
+    {
+      "id": "EVID-01",
+      "category": "End-to-End Proof & Visual Verification",
+      "description": "HTTP 200 live URL verification + headless Chrome screenshots of all deployed web portals saved in evidence/",
+      "passed": false,
+      "verified_at": null,
+      "evidence_path": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+=== READY-TO-POST MICRO-SERVICE & BUNDLE POSTS (PROJECT 3: $7-$10) ===
+
+[1] Facebook / LinkedIn / Reddit (r/forhire, r/resumes, Local Career & Freelancer Groups - Arabic & English):
+Arabic Offer:
+"فحص مجاني لسيرتك الذاتية على نظام فرز الشركات (ATS) بدون تسجيل:
+https://loomcraft7575-debug.github.io/3-auto-projects/career-engine/
+لو نسبتك أقل من 60%، أقدر أعيد صياغة الـ CV بالكامل بصيغة ATS المعتمدة + ملف LinkedIn + خطاب التقديم جاهز للطباعة PDF خلال ساعتين مقابل 7$ فقط (أو ما يعادلها محلياً)."
+
+English Offer:
+"Built a free browser-only ATS Resume Keyword Scanner (100% client-side, zero data uploaded):
+https://loomcraft7575-debug.github.io/3-auto-projects/career-engine/
+Test your CV against any job description in 5 seconds. Full 12-template ATS & Freelancer Proposal/Invoice Kit also available for $7."

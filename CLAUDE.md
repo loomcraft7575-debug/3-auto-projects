@@ -1,0 +1,1 @@
+See `AGENTS.md` in this directory for the unified single-source-of-truth instructions, Default-FAIL feature ledger rules (`harness/feature_list.json`), session handoff state (`harness/progress_ledger.json`), and 24/7 GitHub Actions cloud execution architecture.

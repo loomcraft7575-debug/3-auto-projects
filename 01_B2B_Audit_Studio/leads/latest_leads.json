@@ -1,0 +1,56 @@
+[
+  {
+    "business_name": "Nile Smile Dental Center",
+    "category": "Dentist",
+    "city": "Cairo",
+    "phone": "",
+    "missing_asset": "Missing 1-tap WhatsApp booking landing page",
+    "old_score": 41,
+    "slug": "01-nile-smile-dental-center"
+  },
+  {
+    "business_name": "Maadi Specialty Medical Clinic",
+    "category": "Clinic",
+    "city": "Cairo",
+    "phone": "",
+    "missing_asset": "Slow mobile contact flow",
+    "old_score": 44,
+    "slug": "02-maadi-specialty-medical-clinic"
+  },
+  {
+    "business_name": "Zamalek Artisan Roastery & Cafe",
+    "category": "Cafe",
+    "city": "Cairo",
+    "phone": "",
+    "missing_asset": "No direct QR digital menu without app fees",
+    "old_score": 39,
+    "slug": "03-zamalek-artisan-roastery-cafe"
+  },
+  {
+    "business_name": "Heliopolis Prime Realty Office",
+    "category": "Real Estate",
+    "city": "Cairo",
+    "phone": "",
+    "missing_asset": "No instant WhatsApp brochure funnel",
+    "old_score": 42,
+    "slug": "04-heliopolis-prime-realty-office"
+  },
+  {
+    "business_name": "Dokki Orthopedic & Physio Care",
+    "category": "Clinic",
+    "city": "Giza",
+    "phone": "",
+    "missing_asset": "No online same-day slot request page",
+    "old_score": 37,
+    "slug": "05-dokki-orthopedic-physio-care"
+  },
+  {
+    "business_name": "New Cairo Legal & Tax Advisory",
+    "category": "Consulting",
+    "city": "New Cairo",
+    "phone": "",
+    "missing_asset": "No instant consultation booking funnel",
+    "old_score": 45,
+    "slug": "06-new-cairo-legal-tax-advisory"
+  }
+]
