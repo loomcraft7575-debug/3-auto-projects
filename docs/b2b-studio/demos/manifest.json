@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11 08:23:33 UTC",
+  "updated_utc": "2026-12-11 08:25:22 UTC",
   "demos": [
     {
       "osm_id": 14124237715,
@@ -15,19 +15,6 @@
       "slug": "paramount-dental-clinic-14124237715"
     },
     {
-      "osm_id": 14158067574,
-      "business_name": "Dr Ahmad Anwar Dental Clinic",
-      "business_name_ar": "Dr Ahmad Anwar Dental Clinic",
-      "category": "Dentist",
-      "city": "الحى الثالث, السادس من أكتوبر",
-      "phone": "+201032210345",
-      "whatsapp_digits": "201032210345",
-      "maps_url": "https://www.google.com/maps?q=29.9699955,30.9400842",
-      "source": "OpenStreetMap Nominatim Verified Listing",
-      "old_score": 39,
-      "slug": "dr-ahmad-anwar-dental-clinic-14158067574"
-    },
-    {
       "osm_id": 5769888882,
       "business_name": "Seniors Dental Clinic",
       "business_name_ar": "Seniors Dental Clinic",
@@ -39,6 +26,19 @@
       "source": "OpenStreetMap Nominatim Verified Listing",
       "old_score": 39,
       "slug": "seniors-dental-clinic-5769888882"
+    },
+    {
+      "osm_id": 14158067574,
+      "business_name": "Dr Ahmad Anwar Dental Clinic",
+      "business_name_ar": "Dr Ahmad Anwar Dental Clinic",
+      "category": "Dentist",
+      "city": "الحى الثالث, السادس من أكتوبر",
+      "phone": "+201032210345",
+      "whatsapp_digits": "201032210345",
+      "maps_url": "https://www.google.com/maps?q=29.9699955,30.9400842",
+      "source": "OpenStreetMap Nominatim Verified Listing",
+      "old_score": 39,
+      "slug": "dr-ahmad-anwar-dental-clinic-14158067574"
     },
     {
       "osm_id": 14322122233,
