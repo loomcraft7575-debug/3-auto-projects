@@ -1,5 +1,5 @@
 {
-  "audit_timestamp_utc": "2026-12-10 21:55:17 UTC",
+  "audit_timestamp_utc": "2026-12-10 21:57:51 UTC",
   "zip_audits": [
     {
       "label": "P1 ($20) SpeedLead_B2B_Onboarding_Kit.zip",
@@ -65,9 +65,9 @@
     },
     {
       "name": "P1 Real Clinic Spec Demo",
-      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/demos/01-paramount-dental-clinic-14124237715.html",
+      "url": "https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/demos/paramount-dental-clinic-14124237715.html",
       "http_status": 200,
-      "bytes": 5721,
+      "bytes": 5718,
       "missing_expected_markers": [],
       "passed": true
     },
@@ -131,27 +131,27 @@
       {
         "name": "Paramount Dental Clinic | عيادة د.أحمد مجدي للأسنان",
         "phone": "+201060027799",
-        "slug": "01-paramount-dental-clinic-14124237715"
+        "slug": "paramount-dental-clinic-14124237715"
       },
       {
         "name": "Dr Ahmad Anwar Dental Clinic",
         "phone": "+201032210345",
-        "slug": "02-dr-ahmad-anwar-dental-clinic-14158067574"
+        "slug": "dr-ahmad-anwar-dental-clinic-14158067574"
       },
       {
         "name": "Seniors Dental Clinic",
         "phone": "002 01000751172",
-        "slug": "03-seniors-dental-clinic-5769888882"
+        "slug": "seniors-dental-clinic-5769888882"
       },
       {
         "name": "Dr. Waly",
         "phone": "+20 105 090 2622",
-        "slug": "04-dr-waly-14322122233"
+        "slug": "dr-waly-14322122233"
       },
       {
         "name": "Shiva Indian Restaurant",
         "phone": "01017544912",
-        "slug": "05-shiva-indian-restaurant-5860416102"
+        "slug": "shiva-indian-restaurant-5860416102"
       }
     ]
   },

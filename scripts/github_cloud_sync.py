@@ -156,6 +156,8 @@ def pull_latest_from_cloud(token):
         "harness/progress_ledger.json",
         "evidence/cloud_ticks_log.json",
         "docs/data/cloud_status.json",
+        "docs/data/agents_hq_feed.json",
+        "agents_hq/state/team_board.json",
         "docs/data/live_market_feed.json",
         "docs/data/harness_guides.json",
         "docs/b2b-studio/demos/manifest.json",
@@ -187,11 +189,11 @@ def enable_pages_and_dispatch(token):
     time.sleep(2)
     dst, dbody = api(
         "POST",
-        f"/repos/{OWNER}/{REPO}/actions/workflows/autonomous_24x7.yml/dispatches",
+        f"/repos/{OWNER}/{REPO}/actions/workflows/five_agents_24x7.yml/dispatches",
         token,
         {"ref": "main"},
     )
-    print(f"WORKFLOW_DISPATCH: status={dst} {dbody}")
+    print(f"FIVE_AGENTS_WORKFLOW_DISPATCH: status={dst} {dbody}", flush=True)
 
     time.sleep(5)
     rst, rbody = api("GET", f"/repos/{OWNER}/{REPO}/actions/runs?per_page=3", token)

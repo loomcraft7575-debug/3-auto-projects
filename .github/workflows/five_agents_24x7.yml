@@ -1,0 +1,58 @@
+name: 5-Agent 24x7 Autonomous Team & Instant Chat
+
+on:
+  schedule:
+    - cron: '5 * * * *'   # Runs EVERY HOUR 24/7 non-stop even when laptop is completely OFF!
+  workflow_dispatch:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  models: read            # Grants $0 free GitHub Models LLM reasoning (openai/gpt-4o-mini) in the cloud!
+
+concurrency:
+  group: five-agents-24x7-hq
+  cancel-in-progress: false
+
+jobs:
+  run-five-agents-hq:
+    if: ${{ github.event_name != 'issue_comment' || !endsWith(github.actor, '[bot]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Latest Main Tip
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Sync To Live Remote Tip Before Agent Reasoning
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Execute 5-Agent 24/7 Reasoning, Self-Audit & Issue Chat Reply
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/five_agents_24x7_engine.py
+
+      - name: Commit & Push Updated 5-Agent Thinking Logs & State
+        run: |
+          git config user.name "5-Agent Autonomous HQ"
+          git config user.email "loomcraft7575-debug@users.noreply.github.com"
+          git add -A docs/ harness/ evidence/ agents_hq/ 01_B2B_Audit_Studio/
+          if git diff --cached --quiet; then
+            echo "No state delta to commit."
+          else
+            git commit -m "chore(5-agents-hq): hourly 24/7 reasoning & self-audit cycle [skip ci]"
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
+          fi

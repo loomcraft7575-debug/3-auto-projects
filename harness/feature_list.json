@@ -1,57 +1,66 @@
 {
-  "schema_version": "1.0.0",
-  "project_name": "3 Auto Projects — 10-Day $20 Autonomous Sprint",
+  "schema_version": "2.0.0",
+  "project_name": "3 Auto Projects — v2.0 Post-Audit Overhaul & 24/7 Cloud System",
   "created_at": "2026-12-10T12:52:00+02:00",
+  "updated_at": "2026-12-10T23:58:00+02:00",
   "target_revenue_usd": 20.0,
   "budget_usd": 0.0,
   "features": [
     {
       "id": "CORE-01",
       "category": "Memory & Persistence",
-      "description": "Anthropic-style persistent memory harness (AGENTS.md, feature_list.json, progress_ledger.json) + D: drive backup mirror script",
+      "description": "Anthropic-style persistent memory harness (AGENTS.md, feature_list.json, progress_ledger.json) + D: drive backup mirror",
       "passed": true,
-      "verified_at": "2026-12-10T13:20:00+02:00",
+      "verified_at": "2026-12-10T23:55:00+02:00",
       "evidence_path": "harness/progress_ledger.json"
     },
     {
-      "id": "P1-01",
-      "category": "Project 1: B2B Audit Studio",
-      "description": "Interactive bilingual B2B SpeedLead & Website Audit live web studio (docs/b2b-studio/index.html) + real business lead generator & bespoke live HTML demos",
+      "id": "V2-ZIPS",
+      "category": "Commercial Deliverable Depth (Flaw #1 Closed)",
+      "description": "Full-depth commercial ZIPs verified CRC-clean: P1 (7 files, 12.8KB), P2 (64 files, 55.5KB), P3 (12 files, 17.9KB), P4 Free Starter (2 files, 3.7KB)",
       "passed": true,
-      "verified_at": "2026-12-10T13:20:00+02:00",
-      "evidence_path": "evidence/screenshots/01_b2b_studio.png"
+      "verified_at": "2026-12-10T23:57:51+02:00",
+      "evidence_path": "02_AI_Prompt_And_Harness_Kit/dist/AgentHarness_Pro_Pack_v1.zip"
     },
     {
-      "id": "P2-01",
-      "category": "Project 2: AgentHarness Studio",
-      "description": "Interactive in-browser AI Agent Memory Harness generator web app (docs/agent-harness/index.html) + packaged commercial AgentHarness_Pro_Pack_v1.zip & community launch posts",
+      "id": "V2-PAYHIP",
+      "category": "Payhip Store Covers & Free Lead Magnet (Flaws #2 & #7 Closed)",
+      "description": "All 4 Payhip products live with 1200x1200 studio covers, upgraded v2.0 ZIPs, and $0.00 Free Starter Kit at https://payhip.com/b/6E3dC",
       "passed": true,
-      "verified_at": "2026-12-10T13:20:00+02:00",
-      "evidence_path": "evidence/screenshots/02_agent_harness.png"
+      "verified_at": "2026-12-10T23:45:20+02:00",
+      "evidence_path": "evidence/screenshots/05_payhip_v2_covers_verified.png"
     },
     {
-      "id": "P3-01",
-      "category": "Project 3: Career & Freelancer Engine",
-      "description": "Interactive bilingual ATS Resume Scorer & Freelancer Invoice/Proposal generator web app (docs/career-engine/index.html) + packaged Career_And_Freelancer_Pro_Bundle_v1.zip & CLI generator",
+      "id": "V2-P1-B2B",
+      "category": "Project 1: SpeedLead B2B Studio v2.0 (Flaws #3, #4, #6, #10 Closed)",
+      "description": "100% RTL Arabic parity, real phone-verified OpenStreetMap Cairo/Giza businesses with permanent demo slugs, live QR + WhatsApp booking, Cookie-First outreach, Dual PayPal + InstaPay CTA",
       "passed": true,
-      "verified_at": "2026-12-10T13:20:00+02:00",
-      "evidence_path": "evidence/screenshots/03_career_engine.png"
+      "verified_at": "2026-12-10T23:57:51+02:00",
+      "evidence_path": "evidence/screenshots/v2_01_b2b_studio_ar.png"
     },
     {
-      "id": "CLOUD-01",
-      "category": "24/7 Cloud Autonomy (Laptop-Off Execution)",
-      "description": "GitHub repository + live HTTPS GitHub Pages portal + scheduled GitHub Actions workflow (.github/workflows/autonomous_24x7.yml) verified running in cloud",
+      "id": "V2-P2-HARNESS",
+      "category": "Project 2: AgentHarness Studio v2.0 (Flaws #8 & #9 Closed)",
+      "description": "Interactive 64-file Pro Pack file-tree explorer with unlocked verify_harness.py preview, Copy toast feedback, 3 standalone SEO HTML articles, sitemap.xml & robots.txt",
       "passed": true,
-      "verified_at": "2026-12-10T13:20:00+02:00",
-      "evidence_path": "evidence/cloud_ticks_log.json"
+      "verified_at": "2026-12-10T23:57:51+02:00",
+      "evidence_path": "evidence/screenshots/v2_02_agent_harness.png"
     },
     {
-      "id": "EVID-01",
-      "category": "End-to-End Proof & Visual Verification",
-      "description": "HTTP 200 live URL verification + headless Chrome screenshots of all deployed web portals saved in evidence/",
+      "id": "V2-P3-CAREER",
+      "category": "Project 3: CareerPulse ATS & Invoice Engine v2.0 (Flaws #5 & #7 Closed)",
+      "description": "Full-text punctuation-clean & word-boundary compound-skill ATS analyzer + personalized bullet rewrite preview + built-in printable A4 PDF Freelancer Invoice Generator",
       "passed": true,
-      "verified_at": "2026-12-10T13:20:00+02:00",
-      "evidence_path": "evidence/live_verification_proof.json"
+      "verified_at": "2026-12-10T23:57:51+02:00",
+      "evidence_path": "evidence/screenshots/v2_03_career_engine.png"
+    },
+    {
+      "id": "V2-ROUND2-AUDIT",
+      "category": "Round-2 Merciless Red-Team Verification",
+      "description": "All 9 live HTTPS endpoints HTTP 200, conflict-immune GitHub Actions run green (48656974584), ATS torture tests passed, ZIP CRC checks passed",
+      "passed": true,
+      "verified_at": "2026-12-10T23:57:51+02:00",
+      "evidence_path": "evidence/v2_round2_audit_results.json"
     }
   ]
 }
