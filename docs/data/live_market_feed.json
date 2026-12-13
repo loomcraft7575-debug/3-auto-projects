@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13 08:40:28 UTC",
+  "updated_utc": "2026-12-13 23:44:24 UTC",
   "jobs_analyzed": 12,
   "top_skills": [
     {
@@ -7,19 +7,15 @@
       "count": 10
     },
     {
-      "skill": "Git",
-      "count": 6
-    },
-    {
       "skill": "Excel",
-      "count": 6
+      "count": 7
     },
     {
-      "skill": "React",
-      "count": 3
+      "skill": "Git",
+      "count": 7
     },
     {
-      "skill": "CRM",
+      "skill": "SQL",
       "count": 2
     },
     {
@@ -27,27 +23,23 @@
       "count": 2
     },
     {
+      "skill": "CRM",
+      "count": 2
+    },
+    {
+      "skill": "React",
+      "count": 2
+    },
+    {
       "skill": "TypeScript",
-      "count": 2
-    },
-    {
-      "skill": "Automation",
-      "count": 2
-    },
-    {
-      "skill": "AWS",
-      "count": 2
-    },
-    {
-      "skill": "SQL",
-      "count": 2
-    },
-    {
-      "skill": "Python",
       "count": 1
     },
     {
-      "skill": "Project Management",
+      "skill": "Automation",
+      "count": 1
+    },
+    {
+      "skill": "AWS",
       "count": 1
     }
   ]
