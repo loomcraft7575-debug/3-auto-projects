@@ -3,164 +3,332 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>غرفة قيادة الوكلاء الـ 5 (24/7 Live AI Agents HQ) — مراقبة الأرباح، الزيارات الحقيقية والإرسال الفوري</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+<title>غرفة العمليات والتوزيع المباشر — متابعة المبيعات والوكلاء وقناة اليوتيوب</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23141413%22 stroke-width=%222%22><rect x=%223%22 y=%223%22 width=%2218%22 height=%2218%22 rx=%222%22/><line x1=%223%22 y1=%229%22 x2=%2221%22 y2=%229%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg:#060a12; --panel:#0f172a; --card:#111c33; --border:#1e293b;
-    --cyan:#38bdf8; --emerald:#10b981; --rose:#f43f5e; --purple:#a855f7; --amber:#f59e0b;
-    --text:#f8fafc; --muted:#94a3b8;
+    --paper: #F7F6F2;
+    --sheet: #FFFFFF;
+    --recess: #EFECE6;
+    --ink: #141413;
+    --text: #262522;
+    --muted: #57554F;
+    --rule: rgba(20, 20, 19, 0.14);
+    --patina: #0F5C4D;
+    --patina-bg: #E6F2EF;
+    --vermilion: #B4341D;
+    --vermilion-bg: #FCECE8;
   }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:'Segoe UI',Tahoma,system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
-  .wrap { max-width:1260px; margin:0 auto; padding:24px 18px 70px; }
-  .topbar {
-    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
-    background:var(--panel); border:1px solid var(--border); padding:14px 20px; border-radius:16px; margin-bottom:22px;
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  ::selection { background: #141413; color: #F7F6F2; }
+  body {
+    font-family: 'IBM Plex Sans Arabic', -apple-system, sans-serif;
+    background: var(--paper);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
   }
-  .live-dot {
-    display:inline-flex; align-items:center; gap:8px; background:rgba(16,185,129,0.16);
-    color:#34d399; border:1px solid rgba(52,211,153,0.4); padding:5px 14px; border-radius:999px; font-size:0.84rem; font-weight:800;
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px 72px; }
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 32px;
   }
-  h1 { font-size:2.05rem; margin-bottom:8px; line-height:1.25; }
-  .sub { color:var(--muted); font-size:0.98rem; max-width:940px; margin-bottom:22px; }
-  .kpi-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:13px; margin-bottom:24px; }
-  .kpi { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:14px 16px; }
-  .kpi span { display:block; font-size:0.8rem; color:var(--muted); }
-  .kpi strong { font-size:1.28rem; color:var(--cyan); }
-  .agents-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(350px,1fr)); gap:18px; margin-bottom:28px; }
-  .ag-card {
-    background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:20px;
-    display:flex; flex-direction:column; justify-content:space-between;
+  .brand { font-weight: 700; font-size: 1.05rem; color: var(--ink); text-decoration: none; }
+  .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; font-size: 0.9rem; }
+  .nav-links a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+
+  h1 {
+    font-size: 2.05rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.25;
+    margin-bottom: 10px;
   }
-  .ag-head { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:12px; }
-  .ag-badge { font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:999px; background:#1e293b; color:#e2e8f0; white-space:nowrap; }
-  .thought-box {
-    background:#080d19; border:1px solid #1e293b; border-right:4px solid var(--cyan);
-    border-radius:11px; padding:13px; margin-bottom:11px; font-size:0.89rem; color:#e2e8f0;
+  .sub { color: var(--muted); font-size: 0.98rem; max-width: 72ch; margin-bottom: 28px; }
+
+  .ledger-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    margin-bottom: 36px;
   }
-  .crit-box {
-    background:rgba(244,63,94,0.08); border:1px solid rgba(244,63,94,0.3);
-    border-radius:10px; padding:10px 12px; margin-bottom:10px; font-size:0.85rem; color:#fecdd3;
+  .stat-cell {
+    padding: 16px 18px;
+    border-left: 1px solid var(--rule);
   }
-  .act-box {
-    background:rgba(16,185,129,0.09); border:1px solid rgba(16,185,129,0.3);
-    border-radius:10px; padding:10px 12px; margin-bottom:14px; font-size:0.85rem; color:#a7f3d0;
+  .stat-cell:last-child { border-left: none; }
+  .stat-cell span { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+  .stat-cell strong {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.15rem;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
   }
-  .chat-form { display:flex; gap:8px; margin-top:6px; }
+
+  .section-block {
+    margin-bottom: 44px;
+    padding-top: 28px;
+    border-top: 1px solid var(--ink);
+  }
+  .section-block h2 { font-size: 1.3rem; color: var(--ink); margin-bottom: 6px; }
+  .section-desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
+
+  .filter-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .segmented {
+    display: inline-flex;
+    background: var(--recess);
+    padding: 4px;
+    border-radius: 6px;
+    border: 1px solid var(--rule);
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .f-pill {
+    background: transparent;
+    color: var(--muted);
+    border: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .f-pill.active {
+    background: var(--sheet);
+    color: var(--ink);
+    box-shadow: 0 1px 2px rgba(20,20,19,0.08);
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    font-size: 0.87rem;
+  }
+  .data-table th {
+    background: var(--paper);
+    color: var(--ink);
+    padding: 11px 12px;
+    text-align: right;
+    border-bottom: 1px solid var(--ink);
+    font-weight: 700;
+    font-size: 0.82rem;
+  }
+  .data-table td {
+    padding: 11px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: middle;
+  }
+  .row-sent { opacity: 0.55; background: var(--paper); }
+  .btn-wa {
+    background: var(--patina);
+    color: #FFFFFF;
+    padding: 7px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+    display: inline-block;
+    white-space: nowrap;
+  }
+  .btn-mail {
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.76rem;
+    display: inline-block;
+    margin-top: 5px;
+  }
+  .btn-copy2 {
+    background: var(--sheet);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    padding: 7px 11px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .btn-copy2:hover { background: var(--recess); }
+
+  .agent-row {
+    display: grid;
+    grid-template-columns: 230px 1fr 290px;
+    gap: 24px;
+    padding: 22px;
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    margin-bottom: 14px;
+    align-items: start;
+  }
+  @media (max-width: 920px) { .agent-row { grid-template-columns: 1fr; } }
+  .ag-title { font-size: 1.02rem; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+  .ag-role { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: var(--muted); }
+  .ag-log { font-size: 0.88rem; color: var(--text); }
+  .ag-crit {
+    margin-top: 8px;
+    padding: 8px 12px;
+    background: var(--vermilion-bg);
+    color: var(--vermilion);
+    border-radius: 4px;
+    font-size: 0.83rem;
+  }
+  .ag-act {
+    margin-top: 8px;
+    padding: 8px 12px;
+    background: var(--patina-bg);
+    color: var(--patina);
+    border-radius: 4px;
+    font-size: 0.83rem;
+  }
+  .chat-form { display: flex; gap: 6px; margin-top: 8px; }
   .chat-form input {
-    flex:1; background:#060a12; border:1px solid #334155; color:#fff;
-    padding:9px 12px; border-radius:9px; font-size:0.87rem;
+    flex: 1;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    color: var(--ink);
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.84rem;
   }
-  .btn {
-    display:inline-block; padding:9px 14px; border-radius:9px; font-weight:700;
-    font-size:0.86rem; cursor:pointer; border:none; text-decoration:none; text-align:center;
+  .btn-ink-sm {
+    background: var(--ink);
+    color: #FAF9F6;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.82rem;
+    cursor: pointer;
+    white-space: nowrap;
   }
-  .btn-chat { background:linear-gradient(135deg,#0284c7,#4f46e5); color:#fff; white-space:nowrap; }
-  .section-box { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:22px; margin-bottom:24px; }
-  .filter-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin:12px 0; }
-  .f-pills { display:flex; gap:8px; flex-wrap:wrap; }
-  .f-pill { background:#080d19; color:var(--muted); border:1px solid #334155; padding:6px 13px; border-radius:999px; font-size:0.82rem; font-weight:700; cursor:pointer; }
-  .f-pill.active { background:#0284c7; color:#fff; border-color:#38bdf8; }
-  .lead-table { width:100%; border-collapse:collapse; margin-top:10px; font-size:0.86rem; }
-  .lead-table th { background:#080d19; color:#38bdf8; padding:10px; text-align:right; border-bottom:1px solid #1e293b; }
-  .lead-table td { padding:10px; border-bottom:1px solid #1e293b; vertical-align:middle; }
-  .row-sent { opacity:0.55; background:rgba(16,185,129,0.05); }
-  .btn-wa { background:#16a34a; color:#fff; padding:7px 12px; border-radius:8px; text-decoration:none; font-weight:800; font-size:0.82rem; display:inline-block; white-space:nowrap; }
-  .btn-mail { background:#0284c7; color:#fff; padding:6px 10px; border-radius:8px; text-decoration:none; font-weight:700; font-size:0.78rem; display:inline-block; margin-top:4px; }
-  .btn-copy2 { background:#1e293b; color:#7dd3fc; border:1px solid #38bdf8; padding:6px 11px; border-radius:8px; cursor:pointer; font-weight:700; font-size:0.8rem; white-space:nowrap; }
-  .repo-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:14px; margin-top:12px; }
-  .repo-card { background:#080d19; border:1px solid #1e293b; border-radius:12px; padding:15px; }
-  .topic-pill { display:inline-block; background:#1e1b4b; color:#c4b5fd; padding:2px 8px; border-radius:999px; font-size:0.74rem; margin:2px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="topbar">
-    <div style="font-weight:900; font-size:1.18rem;">🤖 غرفة قيادة الوكلاء الـ 5 (Grokbot-Style 24/7 Autonomous Revenue HQ)</div>
-    <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
-      <span class="live-dot">● 5 وكلاء نشطون 24/7 بلا توقف (سحابياً ومحلياً)</span>
-      <a href="https://payhip.com/SimpleWorkTools" target="_blank" style="color:#34d399; text-decoration:none; font-weight:800; font-size:0.88rem;">💰 متجر Payhip الحي ↗</a>
-      <a href="../" style="color:var(--cyan); text-decoration:none; font-weight:700; font-size:0.9rem;">← البوابة الرئيسية للمشاريع</a>
-    </div>
+  <header class="masthead">
+    <a href="../" class="brand">غرفة العمليات والتوزيع المباشر (Simple Work Tools)</a>
+    <nav class="nav-links">
+      <a href="https://www.youtube.com/channel/UC4Q0FTn-ZfQ4mgU0md0C3cw" target="_blank" rel="noopener">قناة اليوتيوب الرسمية</a>
+      <a href="https://payhip.com/SimpleWorkTools" target="_blank" rel="noopener">متجر Payhip</a>
+      <a href="../">فهرس الأدوات الرئيسي</a>
+    </nav>
+  </header>
+
+  <h1>لوحة التوزيع الفعلي، عملاء الشركات، وحلقات اليوتيوب</h1>
+  <p class="sub">تركز هذه اللوحة فقط على القنوات التي تجلب بشراً ومبيعات حقيقية بدون إعلانات: التواصل المباشر مع الشركات التي لا تملك مواقع إلكترونية (20$ للصفحة)، وحلقات يوتيوب شورتس المربوطة بمتجر Payhip، ومستودعات البحث المفتوحة.</p>
+
+  <div class="ledger-strip">
+    <div class="stat-cell"><span>هدف المبيعات الأول</span><strong id="kRev">$0.00 / $20+</strong></div>
+    <div class="stat-cell"><span>مشاهدات واستنساخ GitHub</span><strong id="kViews">--</strong></div>
+    <div class="stat-cell"><span>شركات موثقة بلا موقع</span><strong id="kLeads">22</strong></div>
+    <div class="stat-cell"><span>حلقات اليوتيوب الجاهزة</span><strong id="kYt">3 حلقات</strong></div>
+    <div class="stat-cell"><span>تقييم الجودة والوصول</span><strong id="kScore">--</strong></div>
+    <div class="stat-cell"><span>آخر تحديث سحابي</span><strong id="kTime" style="font-size:0.82rem;">--</strong></div>
   </div>
 
-  <h1>راقب هدف الـ 20$+، الزيارات الفعلية، وتفكير الوكلاء الـ 5 لحظياً</h1>
-  <p class="sub">يعمل الوكلاء الخمسة على مدار الساعة لفحص الجودة، اصطياد عيادات وشركات حقيقية بأرقام موبايل/واتساب نشطة بدون مواقع إلكترونية (في الخليج ومصر)، فهرسة أدلة SEO عبر IndexNow، ومراقبة المشاهدات الفعلية عبر GitHub Traffic API.</p>
-
-  <div class="kpi-row">
-    <div class="kpi"><span>🎯 هدف الربح الأول (PayPal)</span><strong id="kRev" style="color:#fbbf24;">$0.00 / $20+</strong></div>
-    <div class="kpi"><span>👁️ المشاهدات والاستنساخ (14d)</span><strong id="kViews" style="color:#c084fc;">--</strong></div>
-    <div class="kpi"><span>🔄 دورة العمل السحابية (24/7)</span><strong id="kCycle">--</strong></div>
-    <div class="kpi"><span>🛡️ درجة المفتش (Agent-02)</span><strong id="kScore" style="color:#34d399;">-- / 100</strong></div>
-    <div class="kpi"><span>🏢 شركات موثقة بالموبايل (Agent-03)</span><strong id="kLeads">--</strong></div>
-    <div class="kpi"><span>🌐 قنوات الجلب وSEO (Agent-04)</span><strong id="kRepos">--</strong></div>
-    <div class="kpi"><span>⏱️ آخر نبضة تفكير (UTC)</span><strong id="kTime" style="font-size:0.9rem;">--</strong></div>
-  </div>
-
-  <!-- 5 AGENTS CARDS -->
-  <div class="agents-grid" id="agentsContainer"></div>
-
-  <!-- AGENT 3: 1-CLICK WHATSAPP GIFT LAUNCHPAD -->
-  <div class="section-box">
-    <h2 style="font-size:1.3rem; margin-bottom:6px;">🚀 منصة الإرسال بضغطة واحدة لعملاء الشركات (بإدارة الوكيل 3 — عميل واحد = 20$ = 100% من الهدف!)</h2>
-    <p style="color:var(--muted); font-size:0.9rem;">جميع الأرقام بالأسفل مفحوصة كأرقام <strong>موبايل/واتساب حقيقية</strong> لشركات بلا موقع إلكتروني، مع صفحة حجز وكود QR مخصص باسم كل شركة. اضغط الزر الأخضر لإرسال <strong>"الهدية المجانية أولاً بدون رابط دفع"</strong>، وعلّم مربع (تم ✓) لمتابعة تقدمك:</p>
+  <section class="section-block">
+    <h2>1. جدول الإرسال المباشر للشركات والعيادات (عميل واحد = 20$)</h2>
+    <p class="section-desc">قائمة حقيقية لشركات وعيادات بدون موقع إلكتروني في أسواق الدولار/PayPal (أمريكا، بريطانيا، الإمارات، السعودية) ومصر، مع صفحة معاينة جاهزة باسم كل شركة. أرسل المعاينة المجانية أولاً بضغطة زر:</p>
 
     <div class="filter-bar">
-      <div class="f-pills">
-        <button class="f-pill active" onclick="setFilter('all', this)">الكل</button>
-        <button class="f-pill" onclick="setFilter('gulf', this)">🌍 الخليج والدولي (دفع بطاقة/PayPal $20 فوري)</button>
-        <button class="f-pill" onclick="setFilter('eg', this)">🇪🇬 مصر (PayPal / InstaPay)</button>
-        <button class="f-pill" onclick="setFilter('unsent', this)">⏳ لم يُرسل بعد</button>
+      <div class="segmented">
+        <button class="f-pill active" onclick="setFilter('all', this)">جميع الشركات</button>
+        <button class="f-pill" onclick="setFilter('gulf', this)">أسواق الدولار والخليج (PayPal / بطاقة)</button>
+        <button class="f-pill" onclick="setFilter('eg', this)">مصر (PayPal / InstaPay)</button>
+        <button class="f-pill" onclick="setFilter('unsent', this)">لم يُرسل بعد</button>
       </div>
-      <div id="sentCounter" style="font-size:0.86rem; font-weight:800; color:#34d399;">تم إرسال: 0</div>
+      <div id="sentCounter" style="font-family:'JetBrains Mono',monospace; font-size:0.84rem; font-weight:600; color:var(--patina);">0 / 22</div>
     </div>
 
     <div style="overflow-x:auto;">
-      <table class="lead-table">
+      <table class="data-table">
         <thead>
           <tr>
-            <th>تم ✓</th>
-            <th>اسم العيادة / الشركة</th>
-            <th>السوق والمنطقة</th>
-            <th>موبايل واتساب موثق</th>
-            <th>المعاينة المخصصة</th>
-            <th>الخطوة 1: إرسال الهدية مجاناً</th>
-            <th>الخطوة 2: نسخ عرض التفعيل 20$</th>
+            <th>تم</th>
+            <th>الشركة / العيادة</th>
+            <th>السوق والمدينة</th>
+            <th>الهاتف والخريطة</th>
+            <th>صفحة المعاينة</th>
+            <th>الخطوة 1: إرسال المعاينة المجانية</th>
+            <th>الخطوة 2: نسخ رابط التفعيل (20$)</th>
           </tr>
         </thead>
         <tbody id="launchpadBody"></tbody>
       </table>
     </div>
-  </div>
+  </section>
 
-  <!-- PROJECT 4: YOUTUBE FLYWHEEL STUDIO -->
-  <div class="section-box">
-    <h2 style="font-size:1.3rem; margin-bottom:6px;">🎬 المشروع الرابع في العجلة: استوديو قناة اليوتيوب العربية والدبلجة العالمية (صفر عبرية)</h2>
-    <p style="color:var(--muted); font-size:0.9rem;">كل حلقة (Shorts + طويلة + دبلجة عالمية + ثمنيل A/B عالي النقر) مصممة لضخ المشاهدين مباشرة إلى القالب المجاني (0$) وعروض الترقية التلقائية على Payhip:</p>
-    <div class="repo-grid" id="ytContainer"></div>
-  </div>
-
-  <!-- AGENT 4 & 5: DISCOVERY REPOS & LIVE MARKET RADAR -->
-  <div class="section-box">
-    <h2 style="font-size:1.3rem; margin-bottom:6px;">🌐 قنوات جلب الزيارات المجانية، أدلة SEO، وإشارات السوق الحية (الوكيل 4 والوكيل 5)</h2>
-    <p style="color:var(--muted); font-size:0.9rem;">مستودعات الاكتشاف المفتوحة المصدر المهيأة بـ 20 وسم بحث (GitHub Topics) وزر التمويل/الشراء المباشر (`.github/FUNDING.yml`) نحو متجر Payhip:</p>
-    <div class="repo-grid" id="reposContainer"></div>
-    <div id="guidesSummary" style="margin-top:16px; padding-top:14px; border-top:1px solid #1e293b; font-size:0.87rem;"></div>
-    <div id="hnContainer" style="margin-top:14px; padding-top:14px; border-top:1px solid #1e293b; font-size:0.88rem;"></div>
-  </div>
-
-  <!-- RECENT CLOUD AGENT CHATS -->
-  <div class="section-box">
-    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-      <div>
-        <h2 style="font-size:1.25rem;">💬 سجل الحوارات السحابية المباشرة مع الوكلاء الخمسة</h2>
-        <p style="color:var(--muted); font-size:0.88rem;">عند إرسال أي سؤال لوكيل من البطاقات بالأعلى، يستيقظ الوكيل في السحابة خلال ~20 ثانية ويرد عليك مباشرة:</p>
-      </div>
-      <a href="https://github.com/loomcraft7575-debug/3-auto-projects/issues" target="_blank" class="btn btn-chat">فتح صندوق محادثات الوكلاء الكامل ↗</a>
+  <section class="section-block">
+    <h2>2. استوديو قناة اليوتيوب العربية والدبلجة العالمية (0% عبرية)</h2>
+    <p class="section-desc">القناة المربوطة: <a href="https://www.youtube.com/channel/UC4Q0FTn-ZfQ4mgU0md0C3cw" target="_blank" rel="noopener" style="color:var(--ink);font-weight:700;">youtube.com/channel/UC4Q0FTn-ZfQ4mgU0md0C3cw</a> — كل حلقة مصممة بصور مصغرة تحريرية عالية التباين وتقود المشاهد نحو القالب المجاني (0$) وعرض الترقية التلقائي على Payhip:</p>
+    <div style="overflow-x:auto;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>الحلقة</th>
+            <th>ملفات الفيديو</th>
+            <th>الصور المصغرة (1280×720)</th>
+            <th>مسارات الدبلجة</th>
+            <th>منتج التحويل المستهدف</th>
+          </tr>
+        </thead>
+        <tbody id="ytContainer"></tbody>
+      </table>
     </div>
-    <div id="chatsContainer" style="margin-top:12px; font-size:0.88rem; color:var(--muted);">لا توجد محادثات خارجية مسجلة بعد — جرّب إرسال سؤال لأي وكيل من البطاقات بالأعلى!</div>
-  </div>
+  </section>
+
+  <section class="section-block">
+    <h2>3. سجل التدقيق والمحاسبة للوكلاء الخمسة</h2>
+    <p class="section-desc">يعمل الفريق في السحابة كل 6 ساعات لتحديث بيانات الوظائف وفحص الروابط، ويستيقظ فوراً خلال 20 ثانية عند إرسال أي سؤال مباشر:</p>
+    <div id="agentsContainer"></div>
+  </section>
+
+  <section class="section-block">
+    <h2>4. مستودعات البحث المفتوحة على GitHub</h2>
+    <div style="overflow-x:auto;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>المستودع</th>
+            <th>المشاهدات والاستنساخ (14 يوماً)</th>
+            <th>وسوم البحث (Topics)</th>
+          </tr>
+        </thead>
+        <tbody id="reposContainer"></tbody>
+      </table>
+    </div>
+  </section>
 </div>
 
 <script>
@@ -202,39 +370,36 @@ function isGulfLead(ld) {
   return isWesternEnglishLead(ld) || w.startsWith('971') || w.startsWith('966') || w.startsWith('974') || w.startsWith('965') || w.startsWith('973') || w.startsWith('968') || (ld.country_code && ld.country_code !== 'EG');
 }
 
-function countryBadge(ld) {
+function countryLabel(ld) {
   const w = String(ld.whatsapp_digits || '');
-  if (w.startsWith('44')) return '🇬🇧 بريطانيا (USD/GBP)';
-  if (w.startsWith('1') && w.length >= 10) return '🇺🇸 أمريكا/كندا (USD)';
-  if (w.startsWith('971')) return '🇦🇪 الإمارات (PayPal/Card)';
-  if (w.startsWith('966')) return '🇸🇦 السعودية (PayPal/Card)';
-  if (w.startsWith('974')) return '🇶🇦 قطر';
-  if (w.startsWith('965')) return '🇰🇼 الكويت';
-  return '🇪🇬 مصر';
+  if (w.startsWith('44')) return 'بريطانيا (GBP/USD)';
+  if (w.startsWith('1') && w.length >= 10) return 'أمريكا (USD)';
+  if (w.startsWith('971')) return 'الإمارات (PayPal)';
+  if (w.startsWith('966')) return 'السعودية (PayPal)';
+  return 'مصر';
 }
 
 function chatWithAgent(agentId, agentName, inputId) {
-  const txt = document.getElementById(inputId).value.trim() || "ما أهم عيب أو فرصة تركز عليها الآن لتحقيق أول 20$+؟";
+  const txt = document.getElementById(inputId).value.trim() || "ما الخطوة الأهم الآن لجلب أول عميل فعلي؟";
   const title = `[${agentId}] رسالة إلى ${agentName}`;
-  const body = `مرحباً **${agentName}**،\n\n${txt}\n\n---\n*(بمجرد ضغط Submit new issue، يستيقظ هذا الوكيل تلقائياً في السحابة عبر GitHub Actions ويرد بتفكيره الكامل في تعليق خلال 20 ثانية!)*`;
-  const url = `${ISSUE_BASE}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
-  window.open(url, '_blank');
+  const body = `مرحباً **${agentName}**،\n\n${txt}`;
+  window.open(`${ISSUE_BASE}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, '_blank');
 }
 
 function copyMsg2(bizName, gulf, btn) {
   const msg2 = gulf
-    ? `يسعدني جداً أن نموذج ${bizName} نال إعجابكم! يمكنني تفعيله لكم رسمياً خلال 24 ساعة بجميع خدماتكم وأسعاركم وموقعكم على الخرائط مع تصميم كود QR عالي الدقة جاهز للطباعة واستضافة مجانية مدى الحياة (0$ شهرياً بدون أي اشتراكات) مقابل رسوم تأسيس رمزية لمرة واحدة فقط (20$ USD عبر البطاقة البنكية أو PayPal مع ضمان استرداد كامل لمدة 14 يوماً): https://payhip.com/b/oNG7X`
-    : `يسعدني جداً أن نموذج ${bizName} أعجبكم! أقدر أفعّله لكم رسمياً خلال 24 ساعة مع تعديل أي أسعار أو مواعيد وكود QR جاهز للطباعة واستضافة مجانية مدى الحياة (0$ شهرياً) بتكلفة تأسيس رمزية مرة واحدة (20$ عبر البطاقة/PayPal: https://payhip.com/b/oNG7X أو تحويل محلي فوري عبر InstaPay — وأي تعديل مستقبلي ترسلونه على واتساب أنفذه فوراً).`;
+    ? `يسعدني أن نموذج ${bizName} نال إعجابكم. يمكنني تفعيله رسمياً خلال 24 ساعة بكافة خدماتكم وأسعاركم وكود QR جاهز للطباعة واستضافة مجانية مدى الحياة (0$ شهرياً) مقابل 20$ لمرة واحدة عبر البطاقة أو PayPal: https://payhip.com/b/oNG7X`
+    : `يسعدني أن نموذج ${bizName} أعجبكم. أقدر أفعّله رسمياً خلال 24 ساعة بجميع خدماتكم وكود QR للطباعة واستضافة مجانية مدى الحياة بتكلفة 20$ مرة واحدة عبر Payhip (https://payhip.com/b/oNG7X) أو تحويل InstaPay محلي.`;
   navigator.clipboard.writeText(msg2);
   const old = btn.textContent;
-  btn.textContent = "✅ تم نسخ الرسالة 2!";
-  setTimeout(() => btn.textContent = old, 2200);
+  btn.textContent = "تم النسخ";
+  setTimeout(() => btn.textContent = old, 2000);
 }
 
 function renderLeadsTable() {
   const sentMap = getSentMap();
   const sentCount = allLeads.filter(l => sentMap[l.slug]).length;
-  document.getElementById('sentCounter').textContent = `📊 تم إرسال: ${sentCount} من ${allLeads.length} معاينة مجانية`;
+  document.getElementById('sentCounter').textContent = `تم إرسال: ${sentCount} / ${allLeads.length}`;
 
   const filtered = allLeads.filter(ld => {
     if (activeFilter === 'gulf') return isGulfLead(ld);
@@ -249,23 +414,23 @@ function renderLeadsTable() {
     const enLead = isWesternEnglishLead(ld);
     const dispName = ld.business_name_ar || ld.business_name;
     const msg1 = enLead
-      ? `Hi ${ld.business_name} team! I noticed on the map that your listing (${ld.phone}) doesn't have a fast mobile appointment/order link attached, so I built a quick custom mobile preview + reception QR code with your details to test for free:\n${demoUrl}\nTake a 10-second look on your phone and let me know what you think!`
-      : `أهلاً بفريق ${dispName} الكرام، كنت أستعرض الخريطة ولفت انتباهي نشاطكم المميز، ولاحظت عدم وجود صفحة حجز موبايل سريعة مربوطة برقمكم (${ld.phone}).\nصممت لكم هذا النموذج السريع ببياناتكم وكود QR لتجربته مجاناً كهدية بدون أي التزام:\n${demoUrl}\nخذوا نظرة سريعة عليه من الموبايل وأخبروني برأيكم!`;
+      ? `Hi ${ld.business_name} team — I noticed your map listing (${ld.phone}) doesn't link to a mobile booking page yet, so I put together a clean custom mobile preview + reception QR code with your details to test for free:\n${demoUrl}\nLet me know if you'd like any service prices adjusted.`
+      : `أهلاً بفريق ${dispName}، لاحظت على الخريطة عدم وجود صفحة حجز موبايل سريعة مربوطة برقمكم (${ld.phone})، فصممت لكم هذا النموذج المخصص ببياناتكم وكود QR لتجربته مجاناً:\n${demoUrl}\nأخبروني برأيكم إذا رغبتم في تعديل أي خدمات أو مواعيد.`;
     const waHref = `https://wa.me/${ld.whatsapp_digits}?text=${encodeURIComponent(msg1)}`;
     const safeName = dispName.replace(/'/g, "").replace(/"/g, "");
     const isSent = !!sentMap[ld.slug];
     const mailBtn = ld.email
-      ? `<br><a href="mailto:${ld.email}?subject=${encodeURIComponent('نموذج حجز موبايل مجاني مخصص لـ ' + dispName)}&body=${encodeURIComponent(msg1)}" class="btn-mail" onclick="markSentAuto('${ld.slug}')">✉️ إرسال إيميل أيضاً</a>`
+      ? `<br><a href="mailto:${ld.email}?subject=${encodeURIComponent('Custom mobile booking preview for ' + dispName)}&body=${encodeURIComponent(msg1)}" class="btn-mail" onclick="markSentAuto('${ld.slug}')">إرسال إيميل مباشر</a>`
       : '';
     return `
       <tr class="${isSent ? 'row-sent' : ''}">
-        <td><input type="checkbox" ${isSent ? 'checked' : ''} onchange="toggleSent('${ld.slug}', this.checked)" style="width:18px;height:18px;cursor:pointer;"></td>
-        <td><strong>${dispName}</strong><br><span style="font-size:0.77rem;color:var(--muted);">${ld.category}</span></td>
-        <td><span style="font-weight:700;color:#fcd34d;">${countryBadge(ld)}</span><br><span style="font-size:0.8rem;color:var(--muted);">${ld.city}</span></td>
-        <td dir="ltr">${ld.phone}<br><a href="${ld.maps_url}" target="_blank" style="color:#94a3b8;font-size:0.75rem;">📍 الخريطة ↗</a></td>
-        <td><a href="${demoUrl}" target="_blank" style="color:#38bdf8;font-weight:700;text-decoration:none;">معاينة الصفحة ↗</a></td>
-        <td><a href="${waHref}" target="_blank" class="btn-wa" onclick="markSentAuto('${ld.slug}')">💬 إرسال الهدية واتساب ↗</a>${mailBtn}</td>
-        <td><button class="btn-copy2" onclick="copyMsg2('${safeName}', ${gulf}, this)">📋 نسخ عرض الـ 20$</button></td>
+        <td><input type="checkbox" ${isSent ? 'checked' : ''} onchange="toggleSent('${ld.slug}', this.checked)" style="width:16px;height:16px;cursor:pointer;"></td>
+        <td><strong>${dispName}</strong><br><span style="font-size:0.78rem;color:var(--muted);">${ld.category}</span></td>
+        <td><strong>${countryLabel(ld)}</strong><br><span style="font-size:0.8rem;color:var(--muted);">${ld.city}</span></td>
+        <td dir="ltr" style="font-family:'JetBrains Mono',monospace;font-size:0.79rem;">${ld.phone}<br><a href="${ld.maps_url}" target="_blank" rel="noopener" style="color:var(--muted);">Map Link</a></td>
+        <td><a href="${demoUrl}" target="_blank" rel="noopener" style="color:var(--ink);font-weight:600;">معاينة الصفحة</a></td>
+        <td><a href="${waHref}" target="_blank" rel="noopener" class="btn-wa" onclick="markSentAuto('${ld.slug}')">إرسال واتساب</a>${mailBtn}</td>
+        <td><button class="btn-copy2" onclick="copyMsg2('${safeName}', ${gulf}, this)">نسخ عرض 20$</button></td>
       </tr>
     `;
   }).join('');
@@ -275,98 +440,56 @@ fetch('../data/agents_hq_feed.json?cb=' + Date.now()).then(r => r.json()).then(f
   const rev = Number(feed.revenue_usd || 0).toFixed(2);
   document.getElementById('kRev').textContent = `$${rev} / $20+`;
   const gt = feed.github_traffic || {};
-  document.getElementById('kViews').textContent = `${gt.total_views || 0} مشاهدة • ${gt.total_clones || 0} Clone`;
-  document.getElementById('kCycle').textContent = '#' + feed.cycle_number;
-  document.getElementById('kScore').textContent = feed.technical_score ? (`تقني ${feed.technical_score}% • وصول ${feed.distribution_score}%`) : (feed.audit_score + ' / 100');
+  document.getElementById('kViews').textContent = `${gt.total_views || 0} / ${gt.total_clones || 0}`;
+  document.getElementById('kScore').textContent = feed.technical_score ? (`${feed.technical_score}% تقني · ${feed.distribution_score}% وصول`) : (`${feed.audit_score}/100`);
+  document.getElementById('kTime').textContent = feed.updated_utc || '--';
 
   if (feed.youtube_episodes && feed.youtube_episodes.length) {
+    document.getElementById('kYt').textContent = feed.youtube_episodes.length + ' حلقات';
     document.getElementById('ytContainer').innerHTML = feed.youtube_episodes.map(ep => `
-      <div class="repo-card" style="border-right:4px solid #f59e0b;">
-        <div style="font-weight:800; color:#fde047; margin-bottom:5px;">🎥 ${ep.episode_id}</div>
-        <div style="font-size:0.84rem; color:#e2e8f0; margin-bottom:4px;">• الفيديوهات المنتجة: <strong>${ep.mp4_files.length} MP4</strong> | الصور المصغرة: <strong>${ep.thumbnails_count} (1280×720)</strong></div>
-        <div style="font-size:0.84rem; color:#a7f3d0; margin-bottom:4px;">• مسارات الدبلجة العالمية: <strong>${ep.dubbed_languages_count} لغات</strong> (خلو من العبرية: ✓)</div>
-        <div style="font-size:0.82rem; color:#7dd3fc;">🎯 قمع التحويل: <a href="${ep.target_checkout_url}" target="_blank" style="color:#38bdf8;font-weight:700;">${ep.target_project_funnel} ↗</a></div>
-      </div>
+      <tr>
+        <td><strong style="font-family:'JetBrains Mono',monospace;">${ep.episode_id}</strong></td>
+        <td>${ep.mp4_files.length} ملفات MP4</td>
+        <td>${ep.thumbnails_count} صور (1280×720)</td>
+        <td>${ep.dubbed_languages_count} لغات عالمية (صفر عبرية)</td>
+        <td><a href="${ep.target_checkout_url}" target="_blank" rel="noopener" style="color:var(--ink);font-weight:600;">${ep.target_project_funnel}</a></td>
+      </tr>
     `).join('');
   }
+
   allLeads = feed.verified_b2b_leads || [];
-  document.getElementById('kLeads').textContent = allLeads.length + ' شركة موثقة';
-  const seoCount = feed.seo_guides_count || 12;
-  document.getElementById('kRepos').textContent = `${(feed.discovery_repos || []).length} مستودعات • ${seoCount} مقال`;
-  document.getElementById('kTime').textContent = feed.updated_utc;
+  document.getElementById('kLeads').textContent = allLeads.length;
+  renderLeadsTable();
 
   document.getElementById('agentsContainer').innerHTML = (feed.agents || []).map((ag, idx) => `
-    <div class="ag-card" style="border-top:4px solid ${ag.color};">
+    <div class="agent-row">
       <div>
-        <div class="ag-head">
-          <div>
-            <h3 style="font-size:1.08rem; color:#fff; margin-bottom:3px;">${ag.name_ar}</h3>
-            <div style="font-size:0.8rem; color:var(--muted);">المسؤولية: ${ag.project_owned}</div>
-          </div>
-          <span class="ag-badge" style="border:1px solid ${ag.color}; color:${ag.color};">${ag.role_badge}</span>
-        </div>
-
-        <div class="thought-box" style="border-right-color:${ag.color};">
-          <div style="font-weight:800; color:${ag.color}; margin-bottom:4px; font-size:0.83rem;">
-            🧠 التفكير الداخلي للوكيل ${ag.llm_live ? '(نموذج ذكاء حي openai/gpt-4o-mini)' : '(تحليل البيانات الحية)'}:
-          </div>
-          <div style="white-space:pre-line;">${ag.thinking_trace}</div>
-        </div>
-
-        <div class="crit-box">
-          <strong>⚠️ المحاسبة والنقد الذاتي للمشروع:</strong><br>${ag.self_critique}
-        </div>
-
-        <div class="act-box">
-          <strong>⚡ الإجراء التنفيذي في هذه الدورة:</strong><br>${ag.action_executed}
-        </div>
+        <div class="ag-title">${ag.name_ar}</div>
+        <div class="ag-role">${ag.role_badge} &middot; ${ag.project_owned}</div>
       </div>
-
+      <div class="ag-log">
+        <div style="white-space:pre-line;">${ag.thinking_trace}</div>
+        <div class="ag-crit"><strong>النقد الذاتي:</strong> ${ag.self_critique}</div>
+        <div class="ag-act"><strong>الإجراء المنفذ:</strong> ${ag.action_executed}</div>
+      </div>
       <div>
-        <div style="font-size:0.8rem; color:var(--muted); margin-bottom:5px;">💬 أرسل سؤالاً أو أمراً مباشراً لهذا الوكيل (يرد خلال ~20 ثانية):</div>
+        <div style="font-size:0.8rem; color:var(--muted); margin-bottom:4px;">اسأل هذا الوكيل مباشرة:</div>
         <div class="chat-form">
-          <input type="text" id="inp_${idx}" placeholder="اكتب رسالتك أو سؤالك لهذا الوكيل...">
-          <button class="btn btn-chat" onclick="chatWithAgent('${ag.id}', '${ag.name_ar}', 'inp_${idx}')">إرسال ↗</button>
+          <input type="text" id="inp_${idx}" placeholder="اكتب سؤالك أو توجيهك...">
+          <button class="btn-ink-sm" onclick="chatWithAgent('${ag.id}', '${ag.name_ar}', 'inp_${idx}')">إرسال</button>
         </div>
       </div>
     </div>
   `).join('');
 
-  renderLeadsTable();
-
   if (feed.discovery_repos && feed.discovery_repos.length) {
     document.getElementById('reposContainer').innerHTML = feed.discovery_repos.map(rp => `
-      <div class="repo-card">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-          <a href="${rp.url}" target="_blank" style="color:#38bdf8; font-weight:800; text-decoration:none; font-size:0.96rem;">📦 ${rp.repo} ↗</a>
-          <span style="font-size:0.8rem; color:#fcd34d;">👁️ ${rp.views_14d || 0} • 📥 ${rp.clones_14d || 0} • ⭐ ${rp.stars}</span>
-        </div>
-        <div style="font-size:0.81rem; color:var(--muted); margin-bottom:6px;">وسوم البحث النشطة (${rp.topics_count} Topics):</div>
-        <div>${(rp.topics || []).map(t => `<span class="topic-pill">#${t}</span>`).join('')}</div>
-      </div>
+      <tr>
+        <td><a href="${rp.url}" target="_blank" rel="noopener" style="color:var(--ink);font-family:'JetBrains Mono',monospace;font-weight:600;">${rp.repo}</a></td>
+        <td style="font-family:'JetBrains Mono',monospace;">${rp.views_14d || 0} views &middot; ${rp.clones_14d || 0} clones</td>
+        <td style="font-size:0.78rem;color:var(--muted);">${(rp.topics || []).slice(0, 8).join(', ')}</td>
+      </tr>
     `).join('');
-  }
-
-  if (feed.hn_live_signals && feed.hn_live_signals.length) {
-    document.getElementById('hnContainer').innerHTML = '<strong>📡 أحدث نقاشات المطورين والعملاء المرصودة حياً (Hacker News Radar):</strong><ul style="margin-top:6px; padding-right:18px;">' +
-      feed.hn_live_signals.map(s => `<li><a href="${s.url}" target="_blank" style="color:#7dd3fc;">${s.title}</a> <span style="color:var(--muted);">(${s.created_at})</span></li>`).join('') + '</ul>';
-  }
-
-  if (feed.recent_chats && feed.recent_chats.length) {
-    document.getElementById('chatsContainer').innerHTML = feed.recent_chats.map(c => `
-      <div style="background:#080d19; border:1px solid #1e293b; border-radius:10px; padding:12px; margin-bottom:8px;">
-        <div style="color:#38bdf8; font-weight:800;">${c.agent_name} • <span style="font-size:0.78rem; color:var(--muted);">${c.timestamp_utc}</span></div>
-        <div style="color:#cbd5e1; margin:4px 0;"><strong>سؤالك:</strong> ${c.user_message}</div>
-        <div style="color:#a7f3d0; white-space:pre-line;">${c.agent_reply}</div>
-      </div>
-    `).join('');
-  }
-}).catch(() => {});
-
-fetch('../data/harness_guides.json?cb=' + Date.now()).then(r => r.json()).then(gd => {
-  if (gd && gd.guides) {
-    document.getElementById('guidesSummary').innerHTML = `<strong>📚 صفحات الهبوط ومقالات SEO المفهرسة عبر IndexNow (${gd.guides.length} صفحة):</strong><div style="margin-top:6px; display:flex; flex-wrap:wrap; gap:8px;">` +
-      gd.guides.map(g => `<a href="../${g.url}" target="_blank" style="background:#080d19;border:1px solid #1e293b;color:#38bdf8;padding:4px 10px;border-radius:8px;text-decoration:none;font-size:0.8rem;">${g.title} ↗</a>`).join('') + '</div>';
   }
 }).catch(() => {});
 </script>

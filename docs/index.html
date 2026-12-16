@@ -3,114 +3,433 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Simple Work Tools — Practical B2B Funnels, AI Developer Harnesses & ATS Career Systems</title>
-<meta name="description" content="Production-ready B2B WhatsApp booking pages, Anthropic-pattern AI agent memory harnesses, and client-side ATS resume & freelancer invoice tools.">
-<meta property="og:title" content="Simple Work Tools — 3 Practical Digital Studios & Free Browser Utilities">
-<meta property="og:description" content="Try our free interactive ATS Resume Scanner, AI Agent Memory Generator, and SpeedLead Mobile Booking Previewer.">
+<title>Simple Work Tools — Browser Utilities & Production Templates</title>
+<meta name="description" content="Browser-native utilities and downloadable production templates for WhatsApp business booking pages, AI coding agent memory harnesses, and ATS resumes.">
+<meta property="og:title" content="Simple Work Tools — Browser Utilities & Production Templates">
+<meta property="og:description" content="Use every utility free in your browser with no account required, or download complete production template packs.">
 <meta property="og:image" content="https://loomcraft7575-debug.github.io/3-auto-projects/assets/cover_p2_harness.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23141413%22 stroke-width=%222%22><rect x=%223%22 y=%223%22 width=%2218%22 height=%2218%22 rx=%222%22/><path d=%22M3 9h18M9 21V9%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #070b14; --card: #111827; --border: #1e293b;
-    --cyan: #38bdf8; --purple: #818cf8; --teal: #2dd4bf;
-    --text: #f8fafc; --muted: #94a3b8;
+    --paper: #F7F6F2;
+    --sheet: #FFFFFF;
+    --recess: #EFECE6;
+    --ink: #141413;
+    --text: #262522;
+    --muted: #57554F;
+    --rule: rgba(20, 20, 19, 0.13);
+    --patina: #0F5C4D;
+    --patina-bg: #E6F2EF;
+    --vermilion: #B4341D;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-  .wrap { max-width: 1140px; margin: 0 auto; padding: 28px 20px 64px; }
-  .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 32px; }
-  .pulse { display: inline-flex; align-items: center; gap: 8px; background: rgba(16,185,129,0.14); color: #34d399; border: 1px solid rgba(52,211,153,0.35); padding: 5px 13px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; }
-  .lang-btn { background: var(--card); color: var(--cyan); border: 1px solid var(--border); padding: 6px 14px; border-radius: 8px; cursor: pointer; font-weight: 700; }
-  h1 { font-size: 2.45rem; line-height: 1.18; margin-bottom: 12px; }
-  .sub { color: var(--muted); font-size: 1.06rem; max-width: 800px; margin-bottom: 30px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; margin-bottom: 32px; }
-  .p-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
-  .thumb { width: 100%; height: 210px; object-fit: cover; border-radius: 11px; margin-bottom: 14px; border: 1px solid #1e293b; }
-  .domain-tag { display: inline-block; font-size: 0.75rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; text-transform: uppercase; }
-  .p-card h2 { font-size: 1.3rem; margin-bottom: 8px; }
-  .p-card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
-  .price-line { font-size: 0.88rem; color: #e2e8f0; margin-bottom: 14px; padding-top: 12px; border-top: 1px solid #1e293b; }
-  .btn { display: block; text-align: center; padding: 12px 16px; border-radius: 10px; font-weight: 700; text-decoration: none; color: #fff; }
-  .telemetry { background: #0d1424; border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 24px; }
-  .tel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 12px; }
-  .tel-box { background: #111827; border: 1px solid #1f2937; padding: 12px 14px; border-radius: 10px; }
-  .tel-box span { display: block; font-size: 0.8rem; color: var(--muted); }
-  .tel-box strong { font-size: 1.18rem; color: #38bdf8; }
-  .trust-bar { background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 0.88rem; color: var(--muted); }
+  ::selection { background: #141413; color: #F7F6F2; }
+  body {
+    font-family: 'IBM Plex Sans', 'IBM Plex Sans Arabic', -apple-system, sans-serif;
+    background: var(--paper);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  html[dir="rtl"] body {
+    font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px 72px; }
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--ink);
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 2px;
+  }
+  .nav-links a:hover { border-bottom-color: var(--ink); }
+  .lang-btn {
+    background: var(--sheet);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    padding: 6px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+    font-size: 0.875rem;
+    font-weight: 600;
+    box-shadow: 0 1px 2px rgba(20, 20, 19, 0.05);
+  }
+  .lang-btn:hover { background: var(--recess); }
+
+  .intro {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 48px;
+    align-items: start;
+    padding: 52px 0 48px;
+    border-bottom: 1px solid var(--ink);
+  }
+  @media (max-width: 860px) {
+    .intro { grid-template-columns: 1fr; gap: 28px; padding: 36px 0; }
+  }
+  h1 {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 2.75rem;
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin-bottom: 18px;
+    text-wrap: balance;
+  }
+  html[dir="rtl"] h1 {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    font-size: 2.3rem;
+    font-weight: 700;
+    line-height: 1.24;
+    letter-spacing: 0;
+  }
+  .lead {
+    color: var(--muted);
+    font-size: 1.05rem;
+    max-width: 62ch;
+    line-height: 1.65;
+  }
+  .ledger-panel {
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 22px 24px;
+    box-shadow: 0 2px 6px rgba(20, 20, 19, 0.04);
+  }
+  .ledger-panel h2 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .ledger-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.875rem;
+  }
+  .ledger-row:last-of-type { border-bottom: none; }
+  .ledger-key { color: var(--muted); }
+  .ledger-val {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .free-cta {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+    background: var(--recess);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    padding: 10px 14px;
+    border-radius: 5px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .free-cta:hover { background: #E5E1D8; }
+
+  .catalog-row {
+    display: grid;
+    grid-template-columns: 220px 1fr 250px;
+    gap: 36px;
+    padding: 40px 0;
+    border-bottom: 1px solid var(--rule);
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .catalog-row { grid-template-columns: 1fr; gap: 18px; padding: 30px 0; }
+  }
+  .cat-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .cat-price {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .cat-spec-list {
+    margin-top: 12px;
+    list-style: none;
+    font-family: 'IBM Plex Sans', 'IBM Plex Sans Arabic', sans-serif;
+    font-size: 0.83rem;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+  .cat-body h2 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+    margin-bottom: 10px;
+  }
+  .cat-body p {
+    color: var(--text);
+    font-size: 0.98rem;
+    max-width: 64ch;
+    margin-bottom: 14px;
+  }
+  .inline-specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .spec-chip {
+    background: var(--recess);
+    color: var(--text);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.76rem;
+  }
+  .cat-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btn-ink {
+    display: block;
+    text-align: center;
+    background: var(--ink);
+    color: #FAF9F6;
+    padding: 12px 16px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    box-shadow: 0 1px 2px rgba(20, 20, 19, 0.14);
+  }
+  .btn-ink:hover { background: #2B2A27; }
+  .btn-sheet {
+    display: block;
+    text-align: center;
+    background: var(--sheet);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 0.86rem;
+    text-decoration: none;
+  }
+  .btn-sheet:hover { background: var(--recess); }
+
+  .status-strip {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid var(--ink);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+  .mono-stat {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .guides-index {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .guides-index a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    margin-right: 16px;
+    display: inline-block;
+    margin-bottom: 6px;
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="top-bar">
-    <div style="font-weight:800; font-size:1.22rem;">⚡ Simple Work Tools Studio</div>
-    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
-      <span class="pulse" id="bPulse">● 24/7 Cloud Verified • Instant Delivery</span>
-      <a href="agents-hq/" style="background:#1e1b4b; color:#c4b5fd; border:1px solid #6366f1; padding:5px 12px; border-radius:8px; text-decoration:none; font-weight:800; font-size:0.86rem;" id="hqLnk">🤖 Live 5-Agents HQ (24/7)</a>
-      <a href="https://payhip.com/SimpleWorkTools" target="_blank" style="color:#38bdf8; text-decoration:none; font-weight:700; font-size:0.9rem;" id="storeLnk">Official Store ↗</a>
+  <header class="masthead">
+    <a href="./" class="brand">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+      <span id="brandTxt">Simple Work Tools</span>
+    </a>
+    <nav class="nav-links">
+      <a href="career-engine/" id="navCareer">ATS &amp; Invoice Tool</a>
+      <a href="agent-harness/" id="navHarness">Agent Memory Compiler</a>
+      <a href="b2b-studio/" id="navB2b">WhatsApp Booking Builder</a>
+      <a href="agents-hq/" id="hqLnk">Operations Desk</a>
+      <a href="https://www.youtube.com/channel/UC4Q0FTn-ZfQ4mgU0md0C3cw" target="_blank" rel="noopener" id="ytLnk">YouTube Channel</a>
+      <a href="https://payhip.com/SimpleWorkTools" target="_blank" rel="noopener" id="storeLnk">Payhip Store</a>
       <button class="lang-btn" onclick="toggleLang()" id="langBtn">العربية</button>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <div>
+      <h1 id="hMain">Browser-native utilities for local bookings, AI agent memory, and ATS resumes.</h1>
+      <p class="lead" id="hSub">Test every instrument directly in your browser with zero account registration. Download the free starter sample at $0, or purchase the complete editable production files once with automated ZIP delivery and a 14-day refund guarantee.</p>
     </div>
-  </div>
-
-  <h1 id="hMain">Three Practical Digital Utilities. <span style="color:#38bdf8;">Free Tools + Instant Pro Kits.</span></h1>
-  <p class="sub" id="hSub">Test every tool free directly in your browser with zero sign-up walls. Upgrade anytime for complete production templates, automated Payhip ZIP delivery, and a 14-day satisfaction guarantee.</p>
-
-  <div class="grid">
-    <div class="p-card" style="border-top: 4px solid #38bdf8;">
-      <div>
-        <img class="thumb" src="assets/cover_p1_b2b.png" alt="SpeedLead B2B Kit">
-        <span class="domain-tag" style="background:rgba(56,189,248,0.15); color:#38bdf8;" id="d1Tag">Domain 1 • B2B Local & SMB Pages</span>
-        <h2 id="d1Title">⚡ SpeedLead B2B Studio</h2>
-        <p id="d1Desc">Interactive mobile booking previewer + 5 bilingual HTML landing page templates (Clinics, Real Estate, QR Menus, Retail, Legal) & Done-For-You 24h setup.</p>
+    <aside class="ledger-panel">
+      <h2 id="ledHead">Storefront &amp; Delivery Terms</h2>
+      <div class="ledger-row">
+        <span class="ledger-key" id="lk1">Browser Utilities</span>
+        <span class="ledger-val" id="lv1">$0.00 / No Login</span>
       </div>
-      <div>
-        <div class="price-line" id="d1Price">Free Live Previewer + <strong>$20 Complete Kit & Setup</strong></div>
-        <a class="btn" style="background:#0284c7;" href="b2b-studio/" id="d1Btn">Open SpeedLead B2B Studio →</a>
+      <div class="ledger-row">
+        <span class="ledger-key" id="lk2">Reader Discount Code</span>
+        <span class="ledger-val" style="color:var(--patina);">LAUNCH20 (-20%)</span>
       </div>
+      <div class="ledger-row">
+        <span class="ledger-key" id="lk3">Fulfillment</span>
+        <span class="ledger-val" id="lv3">Instant Payhip ZIP</span>
+      </div>
+      <div class="ledger-row">
+        <span class="ledger-key" id="lk4">Refund Policy</span>
+        <span class="ledger-val" id="lv4">14 Days, Full Refund</span>
+      </div>
+      <a class="free-cta" href="https://payhip.com/b/6E3dC" target="_blank" rel="noopener" id="tbFree">Download Free $0 Starter Sample Pack</a>
+    </aside>
+  </section>
+
+  <main>
+    <article class="catalog-row">
+      <div class="cat-meta">
+        <span class="cat-price" id="d3Price">$0 / $7</span>
+        <span id="d3Meta">One-time purchase</span>
+        <ul class="cat-spec-list" id="d3Specs">
+          <li>Client-side full-text scan</li>
+          <li>Printable A4 PDF invoice</li>
+          <li>12 editable CV &amp; contract files</li>
+        </ul>
+      </div>
+      <div class="cat-body">
+        <h2 id="d3Title">CareerPulse ATS &amp; Freelancer Invoice Engine</h2>
+        <p id="d3Desc">Compare your resume against 100% of any English or Arabic job posting right in your browser to uncover missing compound keywords, print clean A4 freelancer invoices without watermarks, or download the 12-file executive CV, proposal, and service contract bundle.</p>
+        <div class="inline-specs">
+          <span class="spec-chip">EN + AR RTL Resumes</span>
+          <span class="spec-chip">Zero Server Upload</span>
+          <span class="spec-chip">18 KB Master ZIP</span>
+        </div>
+      </div>
+      <div class="cat-actions">
+        <a class="btn-ink" href="career-engine/" id="d3Btn">Open Free ATS &amp; Invoice Tool</a>
+        <a class="btn-sheet" href="https://payhip.com/b/NSgyG" target="_blank" rel="noopener" id="d3Buy">Get 12-File Bundle ($7)</a>
+      </div>
+    </article>
+
+    <article class="catalog-row">
+      <div class="cat-meta">
+        <span class="cat-price" id="d2Price">$9</span>
+        <span id="d2Meta">One-time purchase</span>
+        <ul class="cat-spec-list" id="d2Specs">
+          <li>Free 3-file browser compiler</li>
+          <li>64 production files in ZIP</li>
+          <li>15 pre-wired tech stacks</li>
+        </ul>
+      </div>
+      <div class="cat-body">
+        <h2 id="d2Title">AgentHarness Default-FAIL Memory Pack</h2>
+        <p id="d2Desc">Prevent context loss across long coding sessions in Claude Code, Google Antigravity, Cursor, OpenCode, and Codex. Compile a free starter ledger in your browser, or download the 64-file production repository with physical evidence verification gates and Git worktree file locks.</p>
+        <div class="inline-specs">
+          <span class="spec-chip">AGENTS.md + CLAUDE.md</span>
+          <span class="spec-chip">verify_harness.py</span>
+          <span class="spec-chip">worktree_swarm_lock.py</span>
+        </div>
+      </div>
+      <div class="cat-actions">
+        <a class="btn-ink" href="agent-harness/" id="d2Btn">Open Free Harness Compiler</a>
+        <a class="btn-sheet" href="https://payhip.com/b/FHYM2" target="_blank" rel="noopener" id="d2Buy">Get 64-File Pro Pack ($9)</a>
+      </div>
+    </article>
+
+    <article class="catalog-row">
+      <div class="cat-meta">
+        <span class="cat-price" id="d1Price">$20</span>
+        <span id="d1Meta">Templates + 24h setup</span>
+        <ul class="cat-spec-list" id="d1Specs">
+          <li>0.3s mobile first-paint</li>
+          <li>5 bilingual HTML templates</li>
+          <li>$0/month static hosting</li>
+        </ul>
+      </div>
+      <div class="cat-body">
+        <h2 id="d1Title">SpeedLead Mobile WhatsApp &amp; QR Booking Studio</h2>
+        <p id="d1Desc">Replace slow link-in-bio pages with instant mobile appointment and order funnels that pre-fill WhatsApp bookings in one tap. Test your business name and reception QR code live, download all 5 industry HTML templates immediately, and receive Done-For-You 24-hour setup.</p>
+        <div class="inline-specs">
+          <span class="spec-chip">Clinics &amp; Dental</span>
+          <span class="spec-chip">Restaurants QR Menu</span>
+          <span class="spec-chip">Real Estate &amp; Legal</span>
+        </div>
+      </div>
+      <div class="cat-actions">
+        <a class="btn-ink" href="b2b-studio/" id="d1Btn">Open Live Mobile Previewer</a>
+        <a class="btn-sheet" href="https://payhip.com/b/oNG7X" target="_blank" rel="noopener" id="d1Buy">Get 5 Templates + Setup ($20)</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="status-strip">
+    <div>
+      <span id="tbLeft">14-day full refund guarantee on every digital package. Direct support:</span>
+      <a href="mailto:loomcraft7575@gmail.com" style="color:var(--ink); font-weight:600;">loomcraft7575@gmail.com</a>
     </div>
-
-    <div class="p-card" style="border-top: 4px solid #818cf8;">
-      <div>
-        <img class="thumb" src="assets/cover_p2_harness.png" alt="AgentHarness Pro">
-        <span class="domain-tag" style="background:rgba(129,140,248,0.16); color:#a5b4fc;" id="d2Tag">Domain 2 • AI Coding Architecture</span>
-        <h2 id="d2Title">🧠 AgentHarness Studio</h2>
-        <p id="d2Desc">Free Anthropic-style Default-FAIL memory harness generator + 64-file Pro Pack covering 15 tech stacks, Git worktree locks, and 24/7 GitHub Actions loops.</p>
-      </div>
-      <div>
-        <div class="price-line" id="d2Price">Free Generator + <strong>$9 Pro 15-Stack Pack (64 Files)</strong></div>
-        <a class="btn" style="background:#4f46e5;" href="agent-harness/" id="d2Btn">Open AgentHarness Studio →</a>
-      </div>
+    <div class="mono-stat">
+      <span id="tl2">Spec Demos:</span> <strong id="tDemos">22</strong> &middot;
+      <span id="tl3">Indexed Roles:</span> <strong id="tJobs">--</strong> &middot;
+      <span id="tl4">Updated:</span> <strong id="tTime">--</strong>
     </div>
+  </footer>
 
-    <div class="p-card" style="border-top: 4px solid #2dd4bf;">
-      <div>
-        <img class="thumb" src="assets/cover_p3_career.png" alt="CareerPulse ATS Bundle">
-        <span class="domain-tag" style="background:rgba(45,212,191,0.15); color:#5eead4;" id="d3Tag">Domain 3 • Career & Freelancer OS</span>
-        <h2 id="d3Title">📈 CareerPulse ATS & Invoice Engine</h2>
-        <p id="d3Desc">Full-text ATS resume keyword analyzer, built-in printable A4 PDF freelancer invoice maker, and our 12-template Executive CV & Contract Master Bundle.</p>
-      </div>
-      <div>
-        <div class="price-line" id="d3Price">Free Scanner & Invoice Maker + <strong>$7 Master Bundle</strong></div>
-        <a class="btn" style="background:#0d9488;" href="career-engine/" id="d3Btn">Open CareerPulse Engine →</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="telemetry">
-    <h3 id="telHead">📡 Live 24/7 Cloud Telemetry & Engineering Guides</h3>
-    <div class="tel-grid">
-      <div class="tel-box"><span id="tl1">Cloud Autonomous Cycles</span><strong id="tTicks">--</strong></div>
-      <div class="tel-box"><span id="tl2">Verified B2B Spec Demos</span><strong id="tDemos">--</strong></div>
-      <div class="tel-box"><span id="tl3">Live Remote Roles Indexed</span><strong id="tJobs">--</strong></div>
-      <div class="tel-box"><span id="tl4">Last Cloud Update (UTC)</span><strong id="tTime" style="font-size:0.92rem;">--</strong></div>
-    </div>
-    <div id="seoGuidesLinks" style="margin-top:14px; padding-top:12px; border-top:1px solid #1e293b; font-size:0.88rem;"></div>
-  </div>
-
-  <div class="trust-bar" id="trustBar">
-    <span id="tbLeft">🛡️ <strong>14-Day 100% Satisfaction Guarantee:</strong> Full refund if any pro package doesn't save you hours.</span>
-    <span>🎁 <a href="https://payhip.com/b/6E3dC" target="_blank" style="color:#34d399; font-weight:700;" id="tbFree">Free $0 Starter Kit on Payhip ↗</a> &nbsp;|&nbsp; 📩 <a href="mailto:loomcraft7575@gmail.com" style="color:#38bdf8;">loomcraft7575@gmail.com</a></span>
-  </div>
+  <div class="guides-index" id="seoGuidesLinks"></div>
 </div>
 
 <script>
@@ -120,50 +439,64 @@ function toggleLang() {
   document.documentElement.dir = ar ? 'rtl' : 'ltr';
   document.documentElement.lang = ar ? 'ar' : 'en';
   document.getElementById('langBtn').textContent = ar ? 'English' : 'العربية';
-  document.getElementById('bPulse').textContent = ar ? '● يعمل سحابياً 24/7 • تسليم فوري' : '● 24/7 Cloud Verified • Instant Delivery';
-  document.getElementById('storeLnk').textContent = ar ? 'المتجر الرسمي ↗' : 'Official Store ↗';
-  document.getElementById('hMain').innerHTML = ar
-    ? 'ثلاث أدوات رقمية عملية. <span style="color:#38bdf8;">أدوات مجانية + حزم احترافية فورية.</span>'
-    : 'Three Practical Digital Utilities. <span style="color:#38bdf8;">Free Tools + Instant Pro Kits.</span>';
+  document.getElementById('brandTxt').textContent = ar ? 'استوديو أدوات العمل البسيطة' : 'Simple Work Tools';
+  document.getElementById('navCareer').textContent = ar ? 'فاحص ATS والفواتير' : 'ATS & Invoice Tool';
+  document.getElementById('navHarness').textContent = ar ? 'ذاكرة وكلاء البرمجة' : 'Agent Memory Compiler';
+  document.getElementById('navB2b').textContent = ar ? 'صفحات حجز واتساب' : 'WhatsApp Booking Builder';
+  document.getElementById('hqLnk').textContent = ar ? 'غرفة العمليات' : 'Operations Desk';
+  document.getElementById('ytLnk').textContent = ar ? 'قناة اليوتيوب' : 'YouTube Channel';
+  document.getElementById('storeLnk').textContent = ar ? 'متجر Payhip' : 'Payhip Store';
+  document.getElementById('hMain').textContent = ar
+    ? 'أدوات متصفح فورية لصفحات الحجز عبر واتساب، وذاكرة وكلاء البرمجة، وفحص السير الذاتية.'
+    : 'Browser-native utilities for local bookings, AI agent memory, and ATS resumes.';
   document.getElementById('hSub').textContent = ar
-    ? 'جرّب جميع الأدوات مجاناً داخل متصفحك بدون تسجيل، واحصل على القوالب الكاملة بتسليم فوري عبر Payhip مع ضمان استرداد كامل لمدة 14 يوماً.'
-    : 'Test every tool free directly in your browser with zero sign-up walls. Upgrade anytime for complete production templates, automated Payhip ZIP delivery, and a 14-day satisfaction guarantee.';
-  document.getElementById('d1Tag').textContent = ar ? 'المجال 1 • صفحات حجز للشركات والعيادات' : 'Domain 1 • B2B Local & SMB Pages';
-  document.getElementById('d1Title').textContent = ar ? '⚡ استوديو SpeedLead لصفحات الشركات' : '⚡ SpeedLead B2B Studio';
-  document.getElementById('d1Desc').textContent = ar ? 'معاينة فورية لصفحات الحجز السريعة عبر واتساب + 5 قوالب كاملة (عيادات، عقارات، منيو مطاعم QR، متاجر، مكاتب استشارية) مع إعداد كامل.' : 'Interactive mobile booking previewer + 5 bilingual HTML landing page templates & Done-For-You 24h setup.';
-  document.getElementById('d1Price').innerHTML = ar ? 'معاينة حية مجانية + <strong>20$ الحزمة الكاملة والإعداد</strong>' : 'Free Live Previewer + <strong>$20 Complete Kit & Setup</strong>';
-  document.getElementById('d1Btn').textContent = ar ? 'افتح استوديو الشركات ←' : 'Open SpeedLead B2B Studio →';
-  document.getElementById('d2Tag').textContent = ar ? 'المجال 2 • هندسة ذاكرة وكلاء البرمجة' : 'Domain 2 • AI Coding Architecture';
-  document.getElementById('d2Title').textContent = ar ? '🧠 استوديو ذاكرة وكلاء البرمجة AgentHarness' : '🧠 AgentHarness Studio';
-  document.getElementById('d2Desc').textContent = ar ? 'مولد مجاني لملفات الذاكرة الدائمة لـ Claude Code وAntigravity وCursor + حزمة 64 ملفاً لـ 15 إطار عمل.' : 'Free Anthropic-style Default-FAIL memory harness generator + 64-file Pro Pack covering 15 tech stacks.';
-  document.getElementById('d2Price').innerHTML = ar ? 'مولد مجاني + <strong>9$ حزمة المحترفين (64 ملفاً)</strong>' : 'Free Generator + <strong>$9 Pro 15-Stack Pack (64 Files)</strong>';
-  document.getElementById('d2Btn').textContent = ar ? 'افتح استوديو المطورين ←' : 'Open AgentHarness Studio →';
-  document.getElementById('d3Tag').textContent = ar ? 'المجال 3 • السير الذاتية ونظام المستقلين' : 'Domain 3 • Career & Freelancer OS';
-  document.getElementById('d3Title').textContent = ar ? '📈 محرك السير الذاتية ATS والفواتير CareerPulse' : '📈 CareerPulse ATS & Invoice Engine';
-  document.getElementById('d3Desc').textContent = ar ? 'فاحص توافق السيرة الذاتية مع أنظمة الفرز الآلي + مولد فواتير PDF مجاني للمستقلين + حزمة الـ 12 قالباً الكاملة.' : 'Full-text ATS resume keyword analyzer, built-in printable A4 PDF freelancer invoice maker, and 12-template Master Bundle.';
-  document.getElementById('d3Price').innerHTML = ar ? 'فاحص ومولد فواتير مجاني + <strong>7$ الحزمة الشاملة</strong>' : 'Free Scanner & Invoice Maker + <strong>$7 Master Bundle</strong>';
-  document.getElementById('d3Btn').textContent = ar ? 'افتح محرك التوظيف والفواتير ←' : 'Open CareerPulse Engine →';
-  document.getElementById('telHead').textContent = ar ? '📡 مؤشرات المحرك السحابي 24/7 والأدلة الهندسية' : '📡 Live 24/7 Cloud Telemetry & Engineering Guides';
-  document.getElementById('tl1').textContent = ar ? 'دورات التشغيل السحابي المكتملة' : 'Cloud Autonomous Cycles';
-  document.getElementById('tl2').textContent = ar ? 'نماذج الشركات الحقيقية المولدة' : 'Verified B2B Spec Demos';
-  document.getElementById('tl3').textContent = ar ? 'الوظائف العالمية المفحوصة حياً' : 'Live Remote Roles Indexed';
-  document.getElementById('tl4').textContent = ar ? 'آخر تحديث سحابي (UTC)' : 'Last Cloud Update (UTC)';
-  document.getElementById('tbLeft').innerHTML = ar ? '🛡️ <strong>ضمان رضا واسترداد كامل 100% لمدة 14 يوماً:</strong> استرداد فوري إذا لم توفر الحزمة ساعات من وقتك.' : '🛡️ <strong>14-Day 100% Satisfaction Guarantee:</strong> Full refund if any pro package doesn\'t save you hours.';
-  document.getElementById('tbFree').textContent = ar ? 'حزمة البداية المجانية (0$) على Payhip ↗' : 'Free $0 Starter Kit on Payhip ↗';
+    ? 'جرّب كل أداة مباشرة داخل متصفحك بدون تسجيل حساب. حمّل الحزمة التمهيدية مجاناً بسعر 0$، أو امتلك ملفات الإنتاج الكاملة القابلة للتعديل بدفعة واحدة عبر Payhip مع ضمان استرداد لمدة 14 يوماً.'
+    : 'Test every instrument directly in your browser with zero account registration. Download the free starter sample at $0, or purchase the complete editable production files once with automated ZIP delivery and a 14-day refund guarantee.';
+  document.getElementById('ledHead').textContent = ar ? 'شروط المتجر والتسليم الفوري' : 'Storefront & Delivery Terms';
+  document.getElementById('lk1').textContent = ar ? 'أدوات المتصفح التفاعلية' : 'Browser Utilities';
+  document.getElementById('lv1').textContent = ar ? '0.00$ / بدون حساب' : '$0.00 / No Login';
+  document.getElementById('lk2').textContent = ar ? 'كود خصم القراء' : 'Reader Discount Code';
+  document.getElementById('lk3').textContent = ar ? 'طريقة التسليم' : 'Fulfillment';
+  document.getElementById('lv3').textContent = ar ? 'ملف ZIP فوري عبر Payhip' : 'Instant Payhip ZIP';
+  document.getElementById('lk4').textContent = ar ? 'سياسة الاسترجاع' : 'Refund Policy';
+  document.getElementById('lv4').textContent = ar ? 'استرداد كامل خلال 14 يوماً' : '14 Days, Full Refund';
+  document.getElementById('tbFree').textContent = ar ? 'تحميل الحزمة التمهيدية المجانية (0$)' : 'Download Free $0 Starter Sample Pack';
+
+  document.getElementById('d3Title').textContent = ar ? 'محرك CareerPulse لفحص السير الذاتية (ATS) وفواتير المستقلين' : 'CareerPulse ATS & Freelancer Invoice Engine';
+  document.getElementById('d3Desc').textContent = ar
+    ? 'قارن سيرتك الذاتية بكامل نص الوظيفة (بالعربية أو الإنجليزية) داخل متصفحك لاكتشاف المهارات المركبة الناقصة، واطبع فواتير PDF نظيفة بمقاس A4 مجاناً، أو احصل على حزمة الـ 12 ملفاً للسير الذاتية والعقود.'
+    : 'Compare your resume against 100% of any English or Arabic job posting right in your browser to uncover missing compound keywords, print clean A4 freelancer invoices without watermarks, or download the 12-file executive CV, proposal, and service contract bundle.';
+  document.getElementById('d3Btn').textContent = ar ? 'افتح فاحص السيرة ومولد الفواتير مجاناً' : 'Open Free ATS & Invoice Tool';
+  document.getElementById('d3Buy').textContent = ar ? 'امتلك حزمة الـ 12 ملفاً (7$)' : 'Get 12-File Bundle ($7)';
+
+  document.getElementById('d2Title').textContent = ar ? 'حقيبة AgentHarness لذاكرة وكلاء البرمجة المستمرة' : 'AgentHarness Default-FAIL Memory Pack';
+  document.getElementById('d2Desc').textContent = ar
+    ? 'تخلص من نسيان السياق في جلسات Claude Code وGoogle Antigravity وCursor وOpenCode وCodex. ولّد ملفات البداية مجاناً في المتصفح، أو حمّل الحزمة الكاملة (64 ملفاً لـ 15 إطار عمل) مع بوابات التحقق المادي.'
+    : 'Prevent context loss across long coding sessions in Claude Code, Google Antigravity, Cursor, OpenCode, and Codex. Compile a free starter ledger in your browser, or download the 64-file production repository with physical evidence verification gates and Git worktree file locks.';
+  document.getElementById('d2Btn').textContent = ar ? 'افتح مولد ملفات الذاكرة مجاناً' : 'Open Free Harness Compiler';
+  document.getElementById('d2Buy').textContent = ar ? 'امتلك الحزمة الاحترافية 64 ملفاً (9$)' : 'Get 64-File Pro Pack ($9)';
+
+  document.getElementById('d1Title').textContent = ar ? 'استوديو SpeedLead لصفحات الحجز الفوري عبر واتساب وQR' : 'SpeedLead Mobile WhatsApp & QR Booking Studio';
+  document.getElementById('d1Desc').textContent = ar
+    ? 'استبدل الصفحات البطيئة بصفحة حجز موبايل تفتح في 0.3 ثانية وتجهز رسالة الحجز على واتساب بضغطة واحدة. عاين صفحة نشاطك التجاري وكود QR مباشرة، واستلم القوالب الـ 5 مع إعداد كامل خلال 24 ساعة.'
+    : 'Replace slow link-in-bio pages with instant mobile appointment and order funnels that pre-fill WhatsApp bookings in one tap. Test your business name and reception QR code live, download all 5 industry HTML templates immediately, and receive Done-For-You 24-hour setup.';
+  document.getElementById('d1Btn').textContent = ar ? 'افتح معاينة الموبايل التفاعلية' : 'Open Live Mobile Previewer';
+  document.getElementById('d1Buy').textContent = ar ? 'القوالب الـ 5 + الإعداد الكامل (20$)' : 'Get 5 Templates + Setup ($20)';
+  document.getElementById('tbLeft').textContent = ar ? 'ضمان استرداد كامل لمدة 14 يوماً على جميع الحزم الرقمية. التواصل المباشر:' : '14-day full refund guarantee on every digital package. Direct support:';
 }
 
-fetch('data/cloud_status.json').then(r => r.ok ? r.json() : null).then(st => {
-  if (!st) return;
-  document.getElementById('tTicks').textContent = st.cloud_ticks_completed;
-  document.getElementById('tDemos').textContent = st.b2b_demos_built;
-  document.getElementById('tJobs').textContent = st.remote_jobs_analyzed;
-  document.getElementById('tTime').textContent = st.last_tick_utc;
+fetch('data/cloud_status.json').then(r => r.ok ? r.json() : null).then(d => {
+  if (!d) return;
+  if (d.b2b_spec_demos_built) document.getElementById('tDemos').textContent = d.b2b_spec_demos_built;
+  if (d.remote_jobs_indexed) document.getElementById('tJobs').textContent = d.remote_jobs_indexed;
+  if (d.last_updated_utc) document.getElementById('tTime').textContent = d.last_updated_utc;
 }).catch(() => {});
 
-fetch('data/harness_guides.json').then(r => r.ok ? r.json() : null).then(d => {
-  if (d && d.guides) {
-    document.getElementById('seoGuidesLinks').innerHTML = '<strong>📚 Free Technical Guides: </strong>' +
-      d.guides.map(g => `<a href="${g.url || 'agent-harness/'}" style="color:#38bdf8; margin-right:14px;">${g.title}</a>`).join(' • ');
+fetch('data/harness_guides.json').then(r => r.ok ? r.json() : null).then(gd => {
+  if (gd && gd.guides && gd.guides.length) {
+    const box = document.getElementById('seoGuidesLinks');
+    box.innerHTML = '<strong style="color:var(--ink); display:block; margin-bottom:6px;">Technical Documentation &amp; Reference Notes:</strong>' +
+      gd.guides.slice(0, 6).map(g => `<a href="${g.url}">${g.title}</a>`).join('');
   }
 }).catch(() => {});
 </script>

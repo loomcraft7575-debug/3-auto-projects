@@ -1,9 +1,7 @@
 name: Autonomous 24x7 Cloud Business Engine
 
 on:
-  schedule:
-    - cron: '15 */4 * * *' # Runs automatically every 4 hours in the cloud even when laptop is OFF
-  workflow_dispatch:       # Can also be triggered on-demand
+  workflow_dispatch:       # Consolidated into five_agents_24x7.yml to eliminate duplicate cron runs
   push:
     branches: [ main ]
     paths:

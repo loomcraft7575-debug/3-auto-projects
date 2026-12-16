@@ -2,7 +2,7 @@ name: 5-Agent 24x7 Autonomous Team & Instant Chat
 
 on:
   schedule:
-    - cron: '5 * * * *'   # Runs EVERY HOUR 24/7 non-stop even when laptop is completely OFF!
+    - cron: '15 */6 * * *'  # Lean 6-hour real-telemetry & distribution cycle (eliminates empty hourly busy-work)
   workflow_dispatch:
   issues:
     types: [opened]

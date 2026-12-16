@@ -66,7 +66,7 @@ def git_blob_sha1(raw_bytes):
 
 
 def collect_files():
-    skip_dirs = {".git", "__pycache__", "node_modules", "kit_src_v2", "bundle_src_v2", "15_production_harnesses", "slides"}
+    skip_dirs = {".git", "__pycache__", "node_modules", "kit_src_v2", "bundle_src_v2", "15_production_harnesses", "slides", "impeccable"}
     result = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in skip_dirs]
