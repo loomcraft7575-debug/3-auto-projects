@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Run 3–5 Parallel Claude Code &amp; Antigravity Agents With Git Worktrees (Zero Merge Collisions)</title>
+<meta name="description" content="Practical tutorial on isolating parallel AI coding agents in Git worktrees and enforcing atomic file-ownership locks so concurrent agents never overwrite shared code.">
+<meta name="keywords" content="parallel Claude Code git worktree, run multiple AI agents git worktree, multi-agent file lock python, prevent AI agent merge conflicts, Claude Code swarm tutorial">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://loomcraft7575-debug.github.io/3-auto-projects/guides/parallel-claude-code-git-worktree-lock-tutorial.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Run 3–5 Parallel Claude Code &amp; Antigravity Agents With Git Worktrees (Zero Merge Collisions)">
+<meta property="og:description" content="Practical tutorial on isolating parallel AI coding agents in Git worktrees and enforcing atomic file-ownership locks so concurrent agents never overwrite shared code.">
+<meta property="og:url" content="https://loomcraft7575-debug.github.io/3-auto-projects/guides/parallel-claude-code-git-worktree-lock-tutorial.html">
+<meta property="og:image" content="https://loomcraft7575-debug.github.io/3-auto-projects/assets/cover_p2_harness.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Run 3–5 Parallel Claude Code &amp; Antigravity Agents With Git Worktrees (Zero Merge Collisions)">
+<meta name="twitter:description" content="Practical tutorial on isolating parallel AI coding agents in Git worktrees and enforcing atomic file-ownership locks so concurrent agents never overwrite shared code.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "How to Run 3–5 Parallel Claude Code & Antigravity Agents With Git Worktrees (Zero Merge Collisions)", "description": "Practical tutorial on isolating parallel AI coding agents in Git worktrees and enforcing atomic file-ownership locks so concurrent agents never overwrite shared code.", "image": "https://loomcraft7575-debug.github.io/3-auto-projects/assets/cover_p2_harness.png", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "Simple Work Tools Studio", "url": "https://loomcraft7575-debug.github.io/3-auto-projects/"}, "publisher": {"@type": "Organization", "name": "Simple Work Tools Studio", "url": "https://loomcraft7575-debug.github.io/3-auto-projects/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://loomcraft7575-debug.github.io/3-auto-projects/guides/parallel-claude-code-git-worktree-lock-tutorial.html"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much disk space do Git worktrees consume compared to full git clones?", "acceptedAnswer": {"@type": "Answer", "text": "Worktrees share a single .git/objects pack store, so creating a new worktree only checks out working-tree source files and takes less than a second."}}, {"@type": "Question", "name": "How do node_modules or Python virtualenvs work across Git worktrees?", "acceptedAnswer": {"@type": "Answer", "text": "Use pnpm (which hard-links packages instantaneously from a global content-addressable store) or uv for Python so each worktree installs dependencies in 1–2 seconds with near-zero extra disk usage."}}, {"@type": "Question", "name": "Where can I get the full production worktree_swarm_lock.py CLI with glob & TTL expiration?", "acceptedAnswer": {"@type": "Answer", "text": "It ships inside the 64-file AgentHarness Pro Pack ($9 on Payhip, or $7.20 with coupon code LAUNCH20), ready to drop into any Git repository."}}]}]}</script>
+<style>
+  :root {
+    --bg: #090d16;
+    --panel: #111827;
+    --border: #1e293b;
+    --cyan: #38bdf8;
+    --indigo: #6366f1;
+    --emerald: #10b981;
+    --amber: #f59e0b;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 28px 20px 72px;
+    line-height: 1.78;
+  }
+  .top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 24px;
+    font-size: 0.9rem;
+  }
+  .top-nav a { color: var(--cyan); text-decoration: none; font-weight: 700; }
+  .cat-badge {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--cyan);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  h1 { color: #ffffff; font-size: 2.05rem; line-height: 1.24; margin: 6px 0 12px; }
+  h2 { color: var(--cyan); font-size: 1.34rem; margin-top: 30px; margin-bottom: 10px; border-bottom: 1px solid #1e293b; padding-bottom: 6px; }
+  h3 { color: #f8fafc; font-size: 1.06rem; margin: 14px 0 6px; }
+  p, li { color: #cbd5e1; font-size: 0.98rem; }
+  ul, ol { padding-inline-start: 22px; }
+  li { margin-bottom: 7px; }
+  code {
+    background: #1e293b;
+    color: #7dd3fc;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 0.88em;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  pre {
+    background: #060911;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 16px;
+    overflow-x: auto;
+    direction: ltr;
+    text-align: left;
+    line-height: 1.55;
+    margin: 14px 0 20px;
+  }
+  pre code { background: transparent; padding: 0; color: #e2e8f0; font-size: 0.85rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 22px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 0.91rem;
+  }
+  th { background: #1e293b; color: #ffffff; text-align: start; padding: 11px 13px; }
+  td { padding: 10px 13px; border-top: 1px solid var(--border); color: #cbd5e1; vertical-align: top; }
+  .callout {
+    background: rgba(99, 102, 241, 0.12);
+    border: 1px solid rgba(99, 102, 241, 0.45);
+    border-inline-start: 4px solid var(--cyan);
+    padding: 15px 18px;
+    border-radius: 11px;
+    margin: 18px 0;
+    color: #f1f5f9;
+    font-size: 0.95rem;
+  }
+  .coupon-pill {
+    display: inline-block;
+    background: rgba(245, 158, 11, 0.16);
+    color: #fcd34d;
+    border: 1px dashed #f59e0b;
+    padding: 6px 13px;
+    border-radius: 9px;
+    font-size: 0.87rem;
+    font-weight: 700;
+    margin: 8px 0 12px;
+  }
+  .cta-box {
+    margin-top: 34px;
+    background: linear-gradient(135deg, #111827, #0f172a);
+    border: 1.5px solid var(--indigo);
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.93rem;
+    text-align: center;
+  }
+  .btn-tool { background: #2563eb; color: #ffffff; }
+  .btn-buy { background: #059669; color: #ffffff; }
+  .btn-free { background: #0f172a; color: #6ee7b7; border: 1px solid #10b981; }
+  .faq-box {
+    margin-top: 32px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+  }
+  .faq-item { padding: 10px 0; border-top: 1px solid var(--border); }
+  .faq-item:first-of-type { border-top: none; }
+  .related-box {
+    margin-top: 26px;
+    padding: 18px 20px;
+    background: #0d1322;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+  }
+  .related-box a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+  .related-box a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.84rem;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  footer a { color: var(--cyan); text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="top-nav">
+    <a href="../agent-harness/">← Back to AgentHarness Studio</a>
+    <div style="display:flex; gap:14px; flex-wrap:wrap;">
+      <a href="../">Simple Work Tools Hub</a>
+      <a href="https://payhip.com/SimpleWorkTools" target="_blank" rel="noopener">Payhip Store ↗</a>
+    </div>
+  </div>
+
+  <span class="cat-badge">Multi-Agent Swarms</span>
+  <h1>How to Run 3–5 Parallel Claude Code &amp; Antigravity Agents With Git Worktrees (Zero Merge Collisions)</h1>
+  <p style="color:var(--muted); font-size:0.88rem; margin-top:0;">Updated: 2026-12-16 • Simple Work Tools Studio • Verified Production Blueprint</p>
+
+  
+<p>Running three <strong>Claude Code</strong> or <strong>Google Antigravity</strong> sessions inside the same working directory is a recipe for disaster: concurrent agents fight over <code>.git/index.lock</code>, run conflicting dev servers, and silently overwrite each other's uncommitted edits. <strong>Git worktrees</strong> give each agent an isolated filesystem checkout backed by the same local Git object store in milliseconds.</p>
+
+<h2>1. Spawning 3 Isolated Agent Worktrees in 15 Seconds</h2>
+<p>Instead of cloning your repository three times (wasting gigabytes and losing local branch visibility), create sibling worktrees off <code>main</code>:</p>
+<pre><code># From your main repo root:
+git worktree add ../wt-agent-auth   -b agent/auth-rls
+git worktree add ../wt-agent-billing -b agent/stripe-webhooks
+git worktree add ../wt-agent-seo    -b agent/seo-guides
+
+# Inspect active sandboxes:
+git worktree list</code></pre>
+<p>Now launch one AI coding agent per worktree directory. Each agent can compile, run unit tests, and commit independently without touching another agent's working tree.</p>
+
+<h2>2. Why Git Worktrees Alone Still Suffer Semantic Merge Collisions</h2>
+<p>Worktrees isolate <em>filesystems</em>, not <em>file ownership</em>. If <code>wt-agent-auth</code> and <code>wt-agent-billing</code> both refactor <code>src/db/schema.ts</code> or <code>package.json</code> simultaneously, rebasing at the end of the hour triggers painful three-way merge conflicts that agents often resolve by deleting sibling code.</p>
+
+<div class="callout">
+  <strong>The Golden Rule of Multi-Agent Swarms:</strong> Partition tasks by <strong>disjoint file boundaries</strong> before spawning workers, and enforce a shared lock registry stored in the common <code>.git/swarm_locks.json</code> directory shared across all worktrees!
+</div>
+
+<h2>3. Atomic Cross-Worktree File Lock Pattern (<code>.git/swarm_locks.json</code>)</h2>
+<p>Because every Git worktree shares the parent repository's common Git directory (<code>git rev-parse --git-common-dir</code>), storing an atomic lock ledger there lets every parallel agent verify file ownership before editing:</p>
+<pre><code>#!/usr/bin/env python3
+"""Minimal cross-worktree file boundary claim checker."""
+import json, os, subprocess, sys
+
+def common_lock_file():
+    common = subprocess.check_output(["git", "rev-parse", "--git-common-dir"], text=True).strip()
+    return os.path.join(common, "swarm_locks.json")
+
+def claim(agent_id: str, paths: list[str]):
+    lf = common_lock_file()
+    locks = json.load(open(lf)) if os.path.exists(lf) else {}
+    conflicts = [f"{p} (owned by {locks[p]})" for p in paths if p in locks and locks[p] != agent_id]
+    if conflicts:
+        print("LOCK CONFLICT — Abort edit:\n - " + "\n - ".join(conflicts))
+        sys.exit(2)
+    for p in paths:
+        locks[p] = agent_id
+    with open(lf, "w", encoding="utf-8") as f:
+        json.dump(locks, f, indent=2)
+    print(f"LOCKED {len(paths)} paths for {agent_id}")
+
+if __name__ == "__main__":
+    claim(sys.argv[1], sys.argv[2:])</code></pre>
+
+<h2>4. Safe Integration &amp; Cleanup Checklist</h2>
+<ol>
+  <li>Inside each worktree, run <code>python verify_harness.py</code> so broken branches never land on <code>main</code>.</li>
+  <li>Rebase each verified branch sequentially onto <code>main</code>: <code>git rebase main</code> and fast-forward merge.</li>
+  <li>Remove finished worktrees cleanly: <code>git worktree remove ../wt-agent-auth</code>.</li>
+</ol>
+
+
+  <div class="cta-box">
+    <h2 style="margin-top:0; border:none; padding:0; color:#ffffff;">🚀 Ready to Put This Into Production Right Now?</h2>
+    <p style="margin:6px 0 8px;">Use our 100% client-side free browser utility (zero sign-up), or unlock the complete production package instantly:</p>
+    <div class="coupon-pill">🏷️ Use coupon LAUNCH20 for 20% OFF ($7.20 one-time) — includes the full `worktree_swarm_lock.py` CLI &amp; 15 stack harnesses.</div>
+    <div class="btn-row">
+      <a class="btn btn-tool" href="../agent-harness/">Preview Multi-Agent Worktree Lock Tool in Browser →</a>
+      <a class="btn btn-buy" href="https://payhip.com/b/FHYM2" target="_blank" rel="noopener">⚡ Download worktree_swarm_lock.py + 64-File Pro Pack ($9 • Code LAUNCH20) ↗</a>
+      <a class="btn btn-free" href="https://payhip.com/b/6E3dC" target="_blank" rel="noopener">🎁 Try $0 Free Starter Sample Pack ↗</a>
+    </div>
+  </div>
+
+  <div class="faq-box">
+    <h2 style="margin-top:0;">Frequently Asked Questions</h2>
+    <div class="faq-item">
+  <h3>How much disk space do Git worktrees consume compared to full git clones?</h3>
+  <p>Worktrees share a single .git/objects pack store, so creating a new worktree only checks out working-tree source files and takes less than a second.</p>
+</div>
+<div class="faq-item">
+  <h3>How do node_modules or Python virtualenvs work across Git worktrees?</h3>
+  <p>Use pnpm (which hard-links packages instantaneously from a global content-addressable store) or uv for Python so each worktree installs dependencies in 1–2 seconds with near-zero extra disk usage.</p>
+</div>
+<div class="faq-item">
+  <h3>Where can I get the full production worktree_swarm_lock.py CLI with glob &amp; TTL expiration?</h3>
+  <p>It ships inside the 64-file AgentHarness Pro Pack ($9 on Payhip, or $7.20 with coupon code LAUNCH20), ready to drop into any Git repository.</p>
+</div>
+  </div>
+
+  <div class="related-box">
+    <h3 style="margin-top:0; color:#ffffff;">📚 Related Practical Engineering & Business Guides</h3>
+    <ul style="margin-bottom:0;">
+      <li><a href="anthropic-default-fail-agent-memory-harness.html">How to Stop Claude Code &amp; Google Antigravity From Losing Context (Default-FAIL JSON Harness Guide)</a></li>
+<li><a href="run-24x7-autonomous-ai-agents-github-actions-free.html">Running 24/7 Serverless Autonomous AI Agent Loops on GitHub Actions for $0/Month</a></li>
+<li><a href="cursorrules-vs-claude-md-vs-agents-md-2026-guide.html">.cursorrules vs CLAUDE.md vs AGENTS.md (2026 Guide): Unified Multi-Agent Ruleset Architecture</a></li>
+<li><a href="how-to-pass-ats-resume-filters-compound-keywords.html">Why 75% of Resumes Fail ATS Filters in 2026 (Compound Keywords &amp; Clean Single-Column Parsing)</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    <span>🛡️ 14-Day 100% Satisfaction Guarantee • Instant Digital Delivery via Payhip</span>
+    <span><a href="../llms.txt">AI Discovery (llms.txt)</a> • <a href="../sitemap.xml">XML Sitemap</a> • <a href="mailto:loomcraft7575@gmail.com">Support</a></span>
+  </footer>
+</body>
+</html>

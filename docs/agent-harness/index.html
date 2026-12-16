@@ -107,7 +107,13 @@ Zero console errors in headless browser smoke check</textarea>
       <pre id="proPreview" style="max-height:270px; margin:0;"></pre>
     </div>
 
+    <div style="margin-top:12px; background:#090d16; border:1px solid #334155; border-radius:10px; padding:11px 14px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:0.85rem;" id="ahCompareBox">
+      <span id="ahCmpL">💡 <strong>Why Devs Upgrade:</strong> Avoid <strong>$240–$480/yr</strong> SaaS agent memory wrappers &amp; save <strong>12+ hrs</strong> writing verification gates across 15 stacks.</span>
+      <strong style="color:#34d399;" id="ahCmpR">$9 Once • 0 Vendor Lock-In • Works 100% Offline</strong>
+    </div>
+
     <a id="proBuyBtn" href="https://payhip.com/b/FHYM2" target="_blank" class="btn btn-pro">⚡ Instant Download: AgentHarness Pro 64-File ZIP — $9 USD (PayPal / Card via Payhip)</a>
+    <a id="ahFreeBtn" href="https://payhip.com/b/6E3dC" target="_blank" class="btn" style="width:100%; margin-top:8px; background:#0f172a; color:#6ee7b7; border:1px solid #10b981; font-size:0.88rem;">🎁 Want to test our Payhip instant delivery first? Grab the $0 Free Starter Sample Pack ↗</a>
   </div>
 
   <div class="card" style="margin-top:22px;">
@@ -227,6 +233,11 @@ function toggleLang() {
   document.getElementById('proPriceTag').textContent = isAr ? '9$ مرة واحدة • تحميل فوري ZIP' : '$9 One-Time • Instant 55KB ZIP Delivery';
   document.getElementById('proSub').textContent = isAr ? 'اضغط على أي مجلد أو أداة بالأسفل لمعاينة الكود الفعلي الموجود داخل ملف الـ ZIP قبل الشراء:' : 'Click any folder/script inside the actual 64-file commercial ZIP below to preview what you get before buying:';
   document.getElementById('proBuyBtn').textContent = isAr ? '⚡ تحميل فوري: حزمة AgentHarness Pro الكاملة (64 ملفاً) — 9$ عبر Payhip' : '⚡ Instant Download: AgentHarness Pro 64-File ZIP — $9 USD (PayPal / Card via Payhip)';
+  document.getElementById('ahCmpL').innerHTML = isAr
+    ? '💡 <strong>لماذا يختار المطورون الحزمة؟</strong> بديل فوري لاشتراكات ذاكرة الوكلاء (<strong>240$–480$/سنة</strong>) ويوفر <strong>+12 ساعة هندسية</strong> لبناء بوابات الفحص لـ 15 إطار عمل.'
+    : '💡 <strong>Why Devs Upgrade:</strong> Avoid <strong>$240–$480/yr</strong> SaaS agent memory wrappers &amp; save <strong>12+ hrs</strong> writing verification gates across 15 stacks.';
+  document.getElementById('ahCmpR').textContent = isAr ? '9$ مرة واحدة • ملكية كاملة بدون اشتراك' : '$9 Once • 0 Vendor Lock-In • Works 100% Offline';
+  document.getElementById('ahFreeBtn').textContent = isAr ? '🎁 تريد تجربة التحميل الفوري من المتجر أولاً؟ حمّل الحزمة التمهيدية المجانية (0$) ↗' : '🎁 Want to test our Payhip instant delivery first? Grab the $0 Free Starter Sample Pack ↗';
 }
 </script>
 </body>

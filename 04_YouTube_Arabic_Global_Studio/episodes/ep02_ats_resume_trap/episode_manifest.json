@@ -1,0 +1,68 @@
+{
+  "episode_id": "EP02",
+  "slug": "ep02_ats_resume_trap",
+  "topic": "لماذا ترفض روبوتات الشركات 75% من السير الذاتية في 6 ثوانٍ؟ (وكيف تتخطى فلتر ATS مجاناً)",
+  "primary_language": "ar-SA",
+  "forbidden_languages_enforced": [
+    "he",
+    "he-il",
+    "iw"
+  ],
+  "arabic_short_mp4": "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep02_ats_resume_trap\\EP02_Arabic_Short_1080x1920.mp4",
+  "arabic_short_bytes": 6085137,
+  "arabic_short_duration_sec": 46.48,
+  "thumbnail_1280x720": "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep02_ats_resume_trap\\thumbnails\\EP02_Thumbnail_1280x720.png",
+  "thumbnail_bytes": 653490,
+  "upload_packet": "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep02_ats_resume_trap\\YOUTUBE_UPLOAD_PACKET.txt",
+  "dubbed_tracks_count": 6,
+  "dubbed_tracks": [
+    {
+      "language_code": "en-US",
+      "language_name": "English (US/Global High-RPM)",
+      "neural_voice": "en-US-AndrewMultilingualNeural",
+      "file": "EP02_Dub_en-US.mp3",
+      "bytes": 239472,
+      "duration_sec": 39.9
+    },
+    {
+      "language_code": "de-DE",
+      "language_name": "German / الألمانية (High-RPM)",
+      "neural_voice": "de-DE-ConradNeural",
+      "file": "EP02_Dub_de-DE.mp3",
+      "bytes": 207360,
+      "duration_sec": 34.6
+    },
+    {
+      "language_code": "fr-FR",
+      "language_name": "French / الفرنسية (High-RPM)",
+      "neural_voice": "fr-FR-HenriNeural",
+      "file": "EP02_Dub_fr-FR.mp3",
+      "bytes": 173088,
+      "duration_sec": 28.8
+    },
+    {
+      "language_code": "es-ES",
+      "language_name": "Spanish / الإسبانية (Global Reach)",
+      "neural_voice": "es-ES-AlvaroNeural",
+      "file": "EP02_Dub_es-ES.mp3",
+      "bytes": 204624,
+      "duration_sec": 34.1
+    },
+    {
+      "language_code": "ja-JP",
+      "language_name": "Japanese / اليابانية (Tier-1 RPM)",
+      "neural_voice": "ja-JP-KeitaNeural",
+      "file": "EP02_Dub_ja-JP.mp3",
+      "bytes": 215856,
+      "duration_sec": 36.0
+    },
+    {
+      "language_code": "pt-BR",
+      "language_name": "Portuguese / البرتغالية (Global Growth)",
+      "neural_voice": "pt-BR-AntonioNeural",
+      "file": "EP02_Dub_pt-BR.mp3",
+      "bytes": 204048,
+      "duration_sec": 34.0
+    }
+  ]
+}

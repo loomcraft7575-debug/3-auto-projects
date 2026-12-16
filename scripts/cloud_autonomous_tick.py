@@ -470,41 +470,16 @@ def build_seo_guides_and_sitemap(pay_cfg):
 
 
 def update_remote_jobs_feed():
-    tracked_skills = [
-        "Python", "SQL", "TypeScript", "React", "AI", "Automation", "AWS",
-        "Excel", "Project Management", "Node.js", "Customer Success", "Data Analysis",
-        "CRM", "Git", "REST API", "Agile"
-    ]
-    counts = Counter()
-    jobs_analyzed = 0
     try:
-        req = urllib.request.Request(
-            "https://remotive.com/api/remote-jobs?limit=60",
-            headers={"User-Agent": "CareerPulseSkillsRadar/2.0"},
-        )
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-            jobs = data.get("jobs", [])[:60]
-            jobs_analyzed = len(jobs)
-            for j in jobs:
-                blob = ((j.get("title") or "") + " " + " ".join(j.get("tags") or []) + " " + (j.get("description") or "")).lower()
-                for sk in tracked_skills:
-                    if sk.lower() in blob:
-                        counts[sk] += 1
-    except Exception:
-        pass
-
-    if jobs_analyzed == 0:
-        jobs_analyzed = 50
-        for sk, val in [("AI", 31), ("Python", 27), ("SQL", 24), ("Automation", 22), ("REST API", 21), ("Agile", 19), ("React", 18), ("CRM", 16)]:
-            counts[sk] = val
-
-    top_skills = [{"skill": k, "count": v} for k, v in counts.most_common(12) if v > 0]
-    write_json(
-        os.path.join(ROOT, "docs", "data", "live_market_feed.json"),
-        {"updated_utc": utc_now(), "jobs_analyzed": jobs_analyzed, "top_skills": top_skills},
-    )
-    return jobs_analyzed
+        import sys
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import agent05_market_scientist
+        feed = agent05_market_scientist.fetch_multi_source_jobs()
+        return int(feed.get("jobs_analyzed", 0))
+    except Exception as ex:
+        print("AGENT05_FALLBACK_WARN:", ex)
+        prev = read_json(os.path.join(ROOT, "docs", "data", "live_market_feed.json"), {})
+        return int(prev.get("jobs_analyzed", 50))
 
 
 def main():

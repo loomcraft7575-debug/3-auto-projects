@@ -1,0 +1,68 @@
+{
+  "episode_id": "EP03",
+  "slug": "ep03_whatsapp_clinic_funnel",
+  "topic": "لماذا تخسر العيادات والمطاعم 80% من عملاء الموبايل؟ (سر حجوزات الـ 15 ثانية بدون عمولات)",
+  "primary_language": "ar-SA",
+  "forbidden_languages_enforced": [
+    "he",
+    "he-il",
+    "iw"
+  ],
+  "arabic_short_mp4": "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep03_whatsapp_clinic_funnel\\EP03_Arabic_Short_1080x1920.mp4",
+  "arabic_short_bytes": 5442178,
+  "arabic_short_duration_sec": 42.69,
+  "thumbnail_1280x720": "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep03_whatsapp_clinic_funnel\\thumbnails\\EP03_Thumbnail_1280x720.png",
+  "thumbnail_bytes": 631926,
+  "upload_packet": "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep03_whatsapp_clinic_funnel\\YOUTUBE_UPLOAD_PACKET.txt",
+  "dubbed_tracks_count": 6,
+  "dubbed_tracks": [
+    {
+      "language_code": "en-US",
+      "language_name": "English (US/Global High-RPM)",
+      "neural_voice": "en-US-AndrewMultilingualNeural",
+      "file": "EP03_Dub_en-US.mp3",
+      "bytes": 253152,
+      "duration_sec": 42.2
+    },
+    {
+      "language_code": "de-DE",
+      "language_name": "German / الألمانية (High-RPM)",
+      "neural_voice": "de-DE-ConradNeural",
+      "file": "EP03_Dub_de-DE.mp3",
+      "bytes": 210816,
+      "duration_sec": 35.1
+    },
+    {
+      "language_code": "fr-FR",
+      "language_name": "French / الفرنسية (High-RPM)",
+      "neural_voice": "fr-FR-HenriNeural",
+      "file": "EP03_Dub_fr-FR.mp3",
+      "bytes": 192240,
+      "duration_sec": 32.0
+    },
+    {
+      "language_code": "es-ES",
+      "language_name": "Spanish / الإسبانية (Global Reach)",
+      "neural_voice": "es-ES-AlvaroNeural",
+      "file": "EP03_Dub_es-ES.mp3",
+      "bytes": 203904,
+      "duration_sec": 34.0
+    },
+    {
+      "language_code": "ja-JP",
+      "language_name": "Japanese / اليابانية (Tier-1 RPM)",
+      "neural_voice": "ja-JP-KeitaNeural",
+      "file": "EP03_Dub_ja-JP.mp3",
+      "bytes": 223920,
+      "duration_sec": 37.3
+    },
+    {
+      "language_code": "pt-BR",
+      "language_name": "Portuguese / البرتغالية (Global Growth)",
+      "neural_voice": "pt-BR-AntonioNeural",
+      "file": "EP03_Dub_pt-BR.mp3",
+      "bytes": 208224,
+      "duration_sec": 34.7
+    }
+  ]
+}

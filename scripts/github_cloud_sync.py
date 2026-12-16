@@ -43,16 +43,21 @@ def api(method, path, token, payload=None):
             "Content-Type": "application/json",
         },
     )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            raw = resp.read().decode("utf-8")
-            return resp.status, (json.loads(raw) if raw else {})
-    except urllib.error.HTTPError as e:
-        raw = e.read().decode("utf-8", errors="replace")
+    for attempt in range(3):
         try:
-            return e.code, json.loads(raw)
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                raw = resp.read().decode("utf-8")
+                return resp.status, (json.loads(raw) if raw else {})
+        except urllib.error.HTTPError as e:
+            raw = e.read().decode("utf-8", errors="replace")
+            try:
+                return e.code, json.loads(raw)
+            except Exception:
+                return e.code, {"raw": raw}
         except Exception:
-            return e.code, {"raw": raw}
+            if attempt == 2:
+                raise
+            time.sleep(2)
 
 
 def git_blob_sha1(raw_bytes):
@@ -61,12 +66,12 @@ def git_blob_sha1(raw_bytes):
 
 
 def collect_files():
-    skip_dirs = {".git", "__pycache__", "node_modules", "kit_src_v2", "bundle_src_v2", "15_production_harnesses"}
+    skip_dirs = {".git", "__pycache__", "node_modules", "kit_src_v2", "bundle_src_v2", "15_production_harnesses", "slides"}
     result = []
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in skip_dirs]
         for fn in filenames:
-            if fn.endswith(".pyc") or fn == "Thumbs.db":
+            if fn.endswith((".pyc", ".mp4", ".mp3")) or fn == "Thumbs.db":
                 continue
             full = os.path.join(dirpath, fn)
             rel = os.path.relpath(full, ROOT).replace("\\", "/")
@@ -120,7 +125,7 @@ def push_all(token):
         return {"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]}
 
     if to_upload:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
             for res in pool.map(upload_one, to_upload):
                 tree_items.append(res)
 

@@ -1,0 +1,105 @@
+{
+  "episode": "EP01 — Google Gemini Minis vs $0 Autonomous Agents",
+  "primary_language": "ar-SA (Arabic)",
+  "excluded_languages_enforced": [
+    "he (Hebrew)"
+  ],
+  "arabic_short_mp4": "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep01_gemini_minis_secret\\EP01_Arabic_Short_1080x1920.mp4",
+  "arabic_short_duration_sec": 79.2,
+  "arabic_widescreen_mp4": "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep01_gemini_minis_secret\\EP01_Arabic_LongForm_Intro_1920x1080.mp4",
+  "thumbnails_1280x720": [
+    "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep01_gemini_minis_secret\\thumbnails\\Thumbnail_A_PriceTrap_1280x720.png",
+    "C:\\Users\\Ahmed\\Downloads\\3 Auto_Porjects\\04_YouTube_Arabic_Global_Studio\\episodes\\ep01_gemini_minis_secret\\thumbnails\\Thumbnail_B_ZeroCostSecret_1280x720.png"
+  ],
+  "dubbed_audio_tracks_count": 11,
+  "dubbed_tracks": [
+    {
+      "language_code": "en-US",
+      "language_name": "English (US/Global High-RPM)",
+      "neural_voice": "en-US-AndrewMultilingualNeural",
+      "file": "EP01_Dub_en-US.mp3",
+      "bytes": 262944,
+      "duration_sec": 43.8
+    },
+    {
+      "language_code": "de-DE",
+      "language_name": "German / الألمانية (High-RPM)",
+      "neural_voice": "de-DE-ConradNeural",
+      "file": "EP01_Dub_de-DE.mp3",
+      "bytes": 177696,
+      "duration_sec": 29.6
+    },
+    {
+      "language_code": "fr-FR",
+      "language_name": "French / الفرنسية (High-RPM)",
+      "neural_voice": "fr-FR-HenriNeural",
+      "file": "EP01_Dub_fr-FR.mp3",
+      "bytes": 139104,
+      "duration_sec": 23.2
+    },
+    {
+      "language_code": "es-ES",
+      "language_name": "Spanish / الإسبانية (Global Reach)",
+      "neural_voice": "es-ES-AlvaroNeural",
+      "file": "EP01_Dub_es-ES.mp3",
+      "bytes": 162576,
+      "duration_sec": 27.1
+    },
+    {
+      "language_code": "pt-BR",
+      "language_name": "Portuguese / البرتغالية",
+      "neural_voice": "pt-BR-AntonioNeural",
+      "file": "EP01_Dub_pt-BR.mp3",
+      "bytes": 145584,
+      "duration_sec": 24.3
+    },
+    {
+      "language_code": "ja-JP",
+      "language_name": "Japanese / اليابانية (Tier-1 RPM)",
+      "neural_voice": "ja-JP-KeitaNeural",
+      "file": "EP01_Dub_ja-JP.mp3",
+      "bytes": 171216,
+      "duration_sec": 28.5
+    },
+    {
+      "language_code": "ko-KR",
+      "language_name": "Korean / الكورية (Tier-1 RPM)",
+      "neural_voice": "ko-KR-InJoonNeural",
+      "file": "EP01_Dub_ko-KR.mp3",
+      "bytes": 151056,
+      "duration_sec": 25.2
+    },
+    {
+      "language_code": "tr-TR",
+      "language_name": "Turkish / التركية",
+      "neural_voice": "tr-TR-AhmetNeural",
+      "file": "EP01_Dub_tr-TR.mp3",
+      "bytes": 141408,
+      "duration_sec": 23.6
+    },
+    {
+      "language_code": "id-ID",
+      "language_name": "Indonesian / الإندونيسية",
+      "neural_voice": "id-ID-ArdiNeural",
+      "file": "EP01_Dub_id-ID.mp3",
+      "bytes": 124128,
+      "duration_sec": 20.7
+    },
+    {
+      "language_code": "ru-RU",
+      "language_name": "Russian / الروسية",
+      "neural_voice": "ru-RU-DmitryNeural",
+      "file": "EP01_Dub_ru-RU.mp3",
+      "bytes": 127584,
+      "duration_sec": 21.3
+    },
+    {
+      "language_code": "hi-IN",
+      "language_name": "Hindi / الهندية",
+      "neural_voice": "hi-IN-MadhurNeural",
+      "file": "EP01_Dub_hi-IN.mp3",
+      "bytes": 177120,
+      "duration_sec": 29.5
+    }
+  ]
+}

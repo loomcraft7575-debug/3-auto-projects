@@ -1,3 +1,29 @@
+# Simple Work Tools Studio — Search & AI Discovery Policy
+# AI Manifest: https://loomcraft7575-debug.github.io/3-auto-projects/llms.txt
+# IndexNow Key: https://loomcraft7575-debug.github.io/3-auto-projects/8f4b2e9c1d7a4e6b8c3f5a2d9e1b7c4a.txt
+
 User-agent: *
 Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://loomcraft7575-debug.github.io/3-auto-projects/sitemap.xml

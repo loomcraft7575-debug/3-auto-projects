@@ -1,64 +1,57 @@
 {
-  "cycles_completed": 9,
+  "cycles_completed": 3,
   "chat_history": [],
-  "last_run_utc": "2026-12-16 05:52:48 UTC",
+  "last_run_utc": "2026-12-16 15:23:45 UTC",
   "engine_mode": "Analytical Telemetry Engine + Local Antigravity Sync",
   "audit_summary": {
+    "technical_score": 100,
+    "distribution_score": 100,
     "score": 100,
     "checks": [
       {
         "target": "P1 B2B Kit ($20)",
         "ok": true,
-        "files": 7,
-        "bytes": 12770
+        "files": 7
       },
       {
         "target": "P2 AgentHarness Pro ($9)",
         "ok": true,
-        "files": 64,
-        "bytes": 55532
+        "files": 64
       },
       {
         "target": "P3 CareerPulse Bundle ($7)",
         "ok": true,
-        "files": 12,
-        "bytes": 17881
+        "files": 12
       },
       {
         "target": "P4 Free Starter ($0)",
         "ok": true,
-        "files": 2,
-        "bytes": 3728
+        "files": 2
       },
       {
         "target": "Master Hub",
         "ok": true,
-        "http": 200,
-        "latency_ms": 65
+        "http": 200
       },
       {
-        "target": "SpeedLead B2B Studio",
+        "target": "SpeedLead B2B",
         "ok": true,
-        "http": 200,
-        "latency_ms": 70
+        "http": 200
       },
       {
-        "target": "AgentHarness Studio",
+        "target": "AgentHarness",
         "ok": true,
-        "http": 200,
-        "latency_ms": 51
+        "http": 200
       },
       {
-        "target": "CareerPulse Engine",
+        "target": "CareerPulse",
         "ok": true,
-        "http": 200,
-        "latency_ms": 44
+        "http": 200
       },
       {
-        "target": "XML Sitemap",
+        "target": "5-Agents HQ",
         "ok": true,
-        "http": 200,
-        "latency_ms": 35
+        "http": 200
       }
     ],
     "flaws": [],
@@ -68,6 +61,8 @@
         "url": "https://github.com/loomcraft7575-debug/claude-cursor-agent-harness",
         "stars": 0,
         "forks": 0,
+        "views_14d": 0,
+        "clones_14d": 54,
         "topics_count": 15,
         "topics": [
           "agentic-workflow",
@@ -79,7 +74,9 @@
           "cursor-ai",
           "cursorrules",
           "developer-tools",
-          "github-actions"
+          "github-actions",
+          "llm-memory",
+          "mcp"
         ]
       },
       {
@@ -87,6 +84,8 @@
         "url": "https://github.com/loomcraft7575-debug/free-ats-resume-invoice-scanner",
         "stars": 0,
         "forks": 0,
+        "views_14d": 0,
+        "clones_14d": 29,
         "topics_count": 13,
         "topics": [
           "applicant-tracking-system",
@@ -98,9 +97,46 @@
           "invoice-generator",
           "javascript",
           "job-search",
-          "open-source"
+          "open-source",
+          "pdf-invoice",
+          "resume-scanner"
+        ]
+      },
+      {
+        "repo": "whatsapp-qr-booking-landing-pages",
+        "url": "https://github.com/loomcraft7575-debug/whatsapp-qr-booking-landing-pages",
+        "stars": 0,
+        "forks": 0,
+        "views_14d": 0,
+        "clones_14d": 32,
+        "topics_count": 14,
+        "topics": [
+          "booking-system",
+          "clinic-management",
+          "freelancer",
+          "html-template",
+          "landing-page-template",
+          "lead-generation",
+          "micro-saas",
+          "qr-menu",
+          "restaurant-menu",
+          "rtl-arabic",
+          "small-business",
+          "static-site"
         ]
       }
-    ]
-  }
+    ],
+    "github_traffic": {
+      "total_views": 0,
+      "total_clones": 367
+    },
+    "intl_leads_count": 18,
+    "email_leads_count": 3
+  },
+  "indexnow_last_ping": {
+    "ok": true,
+    "http_status": 202,
+    "urls_submitted": 16
+  },
+  "youtube_episodes_ready": 3
 }

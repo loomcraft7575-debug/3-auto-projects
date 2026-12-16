@@ -98,6 +98,11 @@
 
         <div class="rewrite-box" id="sampleRewriteBox"></div>
 
+        <div style="background:#080e1a; border:1px solid #23304a; border-radius:9px; padding:9px 12px; margin:9px 0; font-size:0.82rem; color:#cbd5e1; display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;">
+          <span id="cpCmpL">🔒 <strong>100% Private Browser Scan</strong> (vs. Jobscan / Teal / Resume.io <strong>$49/mo = $588/yr</strong>)</span>
+          <strong style="color:#fcd34d;" id="cpCmpR">$7 Once • Save 98.8%</strong>
+        </div>
+
         <a id="cvBuyBtn" href="https://payhip.com/b/NSgyG" target="_blank" class="btn btn-gold">🔥 Unlock All 12 Editable ATS Resumes, Contracts & 25 Prompts — $7</a>
         <a id="freeKitBtn" href="https://payhip.com/b/6E3dC" target="_blank" class="btn btn-free">🎁 Or Download Free ATS Resume & Invoice Starter Sample ($0)</a>
       </div>
@@ -302,6 +307,10 @@ function toggleLang() {
   document.getElementById('lblHit').textContent = isAr ? '✅ المهارات والكلمات المطابقة في سيرتك:' : '✅ Matched Skills & Keywords Found:';
   document.getElementById('lblMiss').textContent = isAr ? '⚠️ المهارات الناقصة التي تمنع اجتياز الفرز الآلي:' : '⚠️ Missing High-Impact Keywords (Add These to Pass ATS):';
   document.getElementById('cvBuyBtn').textContent = isAr ? '🔥 احصل على الـ 12 قالباً الكاملة (4 سير ATS عربي/إنجليزي + عقود + 25 أمراً) — 7$' : '🔥 Unlock All 12 Editable ATS Resumes, Contracts & 25 Prompts — $7';
+  document.getElementById('cpCmpL').innerHTML = isAr
+    ? '🔒 <strong>فحص خاص 100% داخل متصفحك</strong> (بدل اشتراكات Jobscan وResume.io البالغة <strong>49$/شهر = 588$/سنة</strong>)'
+    : '🔒 <strong>100% Private Browser Scan</strong> (vs. Jobscan / Teal / Resume.io <strong>$49/mo = $588/yr</strong>)';
+  document.getElementById('cpCmpR').textContent = isAr ? '7$ مرة واحدة • توفير 98.8%' : '$7 Once • Save 98.8%';
   document.getElementById('freeKitBtn').textContent = isAr ? '🎁 أو حمّل القالب التمهيدي المجاني من المتجر (0$)' : '🎁 Or Download Free ATS Resume & Invoice Starter Sample ($0)';
   document.getElementById('insideHead').textContent = isAr ? '📂 معاينة المحتوى بالداخل: جميع الـ 12 ملفاً الكاملة في الحزمة الاحترافية (7$)' : '📂 Look Inside: All 12 Complete Files Included in the $7 Master Bundle (18KB ZIP)';
   document.getElementById('radarHead').textContent = isAr ? '🌍 رادار المهارات العالمية المطلوبة للعمل عن بُعد (يتحدث سحابياً كل 4 ساعات)' : '🌍 Live Global Remote-Job Skills Radar (Updated Every 4 Hours by Cloud Agent)';
@@ -319,9 +328,15 @@ fetch('../data/payment_links.json').then(r => r.ok ? r.json() : null).then(cfg =
 
 fetch('../data/live_market_feed.json').then(r => r.ok ? r.json() : null).then(feed => {
   if (feed && feed.top_skills) {
+    const srcTxt = feed.sources ? ` (Remotive: ${feed.sources.remotive || 0} + Arbeitnow: ${feed.sources.arbeitnow || 0})` : '';
+    const cmpHtml = (feed.compound_ats_phrases && feed.compound_ats_phrases.length)
+      ? `<div style="margin-top:8px;font-size:0.82rem;color:#94a3b8;"><strong>High-Impact Compound ATS Phrases:</strong> ` +
+        feed.compound_ats_phrases.slice(0, 6).map(c => `<span class="kw-pill" style="background:#1e293b;color:#38bdf8;border:1px solid #334155;">${c.phrase} (${c.count})</span>`).join('') + `</div>`
+      : '';
     document.getElementById('liveMarketFeed').innerHTML =
-      `<div style="margin-bottom:8px;"><strong>Last Cloud Scan:</strong> ${feed.updated_utc} • <strong>Live Roles Analyzed:</strong> ${feed.jobs_analyzed}</div>` +
-      feed.top_skills.map(s => `<span class="kw-pill kw-hit">${s.skill} (${s.count})</span>`).join('');
+      `<div style="margin-bottom:8px;"><strong>Last Cloud Scan:</strong> ${feed.updated_utc} • <strong>Live Roles Analyzed:</strong> ${feed.jobs_analyzed}${srcTxt} — <em>Click any skill pill to inject into CV & test boost:</em></div>` +
+      feed.top_skills.map(s => `<span class="kw-pill kw-hit" style="cursor:pointer;" title="Click to add ${s.skill} to CV test" onclick="const el=document.getElementById('cvText'); if(!el.value.toLowerCase().includes('${s.skill.toLowerCase()}')){el.value+=' ${s.skill}'; scoreATS();}">${s.skill} (${s.count}${s.demand_pct ? ' • ' + s.demand_pct + '%' : ''})</span>`).join('') +
+      cmpHtml;
   }
 }).catch(() => {});
 
