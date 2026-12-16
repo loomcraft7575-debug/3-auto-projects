@@ -1,0 +1,52 @@
+{
+  "release_tag": "cloud-youtube-v1",
+  "rendered_in_cloud_utc": "2026-12-16 21:02:51 UTC",
+  "local_internet_consumed_bytes": 0,
+  "youtube_channel_id": "UC4Q0FTn-ZfQ4mgU0md0C3cw",
+  "episodes": [
+    {
+      "episode_id": "EP01",
+      "title_ar": "لماذا حجبت جوجل Gemini Minis عن حسابات Gmail؟ وكيف تبني بديلها بـ 0$؟ #shorts",
+      "cloud_mp4_url": "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP01_Arabic_Short_1080x1920.mp4",
+      "cloud_thumbnail_url": "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP01_Editorial_Thumb_1280x720.png",
+      "dubbed_tracks_urls": [
+        "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP01_Dub_en-US.mp3",
+        "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP01_Dub_de-DE.mp3",
+        "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP01_Dub_fr-FR.mp3",
+        "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP01_Dub_es-ES.mp3"
+      ],
+      "hebrew_excluded": true,
+      "local_bandwidth_used_mb": 0.0,
+      "funnel_checkout_url": "https://payhip.com/b/FHYM2",
+      "free_tool_url": "https://loomcraft7575-debug.github.io/3-auto-projects/agent-harness/"
+    },
+    {
+      "episode_id": "EP02",
+      "title_ar": "لماذا ترفض أنظمة ATS أكثر من 75% من السير الذاتية آلياً؟ افحص سيرتك مجاناً #shorts",
+      "cloud_mp4_url": "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP02_Arabic_Short_1080x1920.mp4",
+      "cloud_thumbnail_url": "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP02_Editorial_Thumb_1280x720.png",
+      "dubbed_tracks_urls": [
+        "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP02_Dub_en-US.mp3",
+        "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP02_Dub_de-DE.mp3"
+      ],
+      "hebrew_excluded": true,
+      "local_bandwidth_used_mb": 0.0,
+      "funnel_checkout_url": "https://payhip.com/b/NSgyG",
+      "free_tool_url": "https://loomcraft7575-debug.github.io/3-auto-projects/career-engine/"
+    },
+    {
+      "episode_id": "EP03",
+      "title_ar": "لماذا تخسر العيادات والشركات 60% من عملائها بسبب بطء المواقع؟ حجز واتساب فوري #shorts",
+      "cloud_mp4_url": "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP03_Arabic_Short_1080x1920.mp4",
+      "cloud_thumbnail_url": "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP03_Editorial_Thumb_1280x720.png",
+      "dubbed_tracks_urls": [
+        "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP03_Dub_en-US.mp3",
+        "https://github.com/loomcraft7575-debug/3-auto-projects/releases/download/cloud-youtube-v1/EP03_Dub_es-ES.mp3"
+      ],
+      "hebrew_excluded": true,
+      "local_bandwidth_used_mb": 0.0,
+      "funnel_checkout_url": "https://payhip.com/b/oNG7X",
+      "free_tool_url": "https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/"
+    }
+  ]
+}
