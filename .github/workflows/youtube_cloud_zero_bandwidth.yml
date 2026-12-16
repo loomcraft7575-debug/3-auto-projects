@@ -1,0 +1,56 @@
+name: Zero-Bandwidth Cloud YouTube Renderer & Release Host
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cloud-youtube-zero-bandwidth
+  cancel-in-progress: false
+
+jobs:
+  render-and-host-in-cloud:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Latest Main Tip
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Python 3.11 & Audio/Video Cloud Dependencies
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install FFmpeg & Neural TTS in GitHub Cloud (0 MB Owner Internet)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          pip install -q edge-tts gTTS
+
+      - name: Render All 3 Arabic Shorts, Thumbnails & Global Dubs (0% Hebrew)
+        run: python 04_YouTube_Arabic_Global_Studio/cloud_zero_bandwidth_renderer.py
+
+      - name: Publish MP4s & Thumbnails Directly to Cloud Release URLs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="cloud-youtube-v1"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "Cloud YouTube Studio Assets (Zero Local Bandwidth)" --notes "Rendered 100% inside GitHub Actions cloud servers for direct Cloud-to-YouTube publishing."
+          fi
+          xargs -a /tmp/cloud_yt_build/ASSETS_LIST.txt gh release upload "$TAG" --clobber
+
+      - name: Commit Cloud Video URL Manifest to Docs
+        run: |
+          git config user.name "Zero-Bandwidth Cloud Studio"
+          git config user.email "loomcraft7575-debug@users.noreply.github.com"
+          git add docs/data/cloud_youtube_releases.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(youtube-cloud): update zero-bandwidth cloud MP4 release URLs [skip ci]"
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
+          fi
