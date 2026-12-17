@@ -1,119 +1,115 @@
 {
-  "updated_utc": "2026-12-17 01:32:44 UTC",
-  "jobs_analyzed": 167,
+  "updated_utc": "2026-12-16 16:12:20 UTC",
+  "jobs_analyzed": 164,
   "sources": {
     "remotive": 12,
-    "arbeitnow": 155
+    "arbeitnow": 152
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
       "count": 82,
-      "demand_pct": 49.1
+      "demand_pct": 50.0
     },
     {
       "skill": "Automation",
-      "count": 51,
-      "demand_pct": 30.5
-    },
-    {
-      "skill": "Data Analysis",
-      "count": 31,
-      "demand_pct": 18.6
-    },
-    {
-      "skill": "Python",
-      "count": 30,
-      "demand_pct": 18.0
+      "count": 41,
+      "demand_pct": 25.0
     },
     {
       "skill": "CRM",
-      "count": 28,
-      "demand_pct": 16.8
-    },
-    {
-      "skill": "SQL",
-      "count": 26,
-      "demand_pct": 15.6
-    },
-    {
-      "skill": "AWS",
-      "count": 26,
-      "demand_pct": 15.6
-    },
-    {
-      "skill": "Docker",
-      "count": 21,
-      "demand_pct": 12.6
+      "count": 27,
+      "demand_pct": 16.5
     },
     {
       "skill": "Git",
-      "count": 19,
-      "demand_pct": 11.4
+      "count": 23,
+      "demand_pct": 14.0
     },
     {
-      "skill": "Excel",
+      "skill": "Python",
       "count": 19,
-      "demand_pct": 11.4
+      "demand_pct": 11.6
     },
     {
-      "skill": "Agile",
-      "count": 19,
-      "demand_pct": 11.4
+      "skill": "Data Analysis",
+      "count": 18,
+      "demand_pct": 11.0
+    },
+    {
+      "skill": "SQL",
+      "count": 16,
+      "demand_pct": 9.8
+    },
+    {
+      "skill": "Docker",
+      "count": 12,
+      "demand_pct": 7.3
     },
     {
       "skill": "Customer Success",
-      "count": 13,
-      "demand_pct": 7.8
+      "count": 12,
+      "demand_pct": 7.3
     },
     {
-      "skill": "TypeScript",
+      "skill": "Agile",
+      "count": 12,
+      "demand_pct": 7.3
+    },
+    {
+      "skill": "AWS",
       "count": 11,
-      "demand_pct": 6.6
+      "demand_pct": 6.7
     },
     {
       "skill": "Project Management",
-      "count": 9,
-      "demand_pct": 5.4
+      "count": 8,
+      "demand_pct": 4.9
+    },
+    {
+      "skill": "Excel",
+      "count": 6,
+      "demand_pct": 3.7
+    },
+    {
+      "skill": "React",
+      "count": 5,
+      "demand_pct": 3.0
     }
   ],
   "compound_ats_phrases": [
     {
-      "phrase": "Cross-Functional",
-      "count": 20
+      "phrase": "CI/CD",
+      "count": 13
     },
     {
-      "phrase": "CI/CD",
-      "count": 18
+      "phrase": "Cross-Functional",
+      "count": 9
     },
     {
       "phrase": "Customer Success",
-      "count": 11
+      "count": 9
     },
     {
       "phrase": "Machine Learning",
-      "count": 11
-    },
-    {
-      "phrase": "Data Analysis",
-      "count": 7
+      "count": 8
     },
     {
       "phrase": "Project Management",
       "count": 7
     },
     {
-      "phrase": "Stakeholder Management",
+      "phrase": "Data Analysis",
       "count": 6
     },
     {
-      "phrase": "GitHub Actions",
-      "count": 4
+      "phrase": "Stakeholder Management",
+      "count": 3
     },
     {
-      "phrase": "Process Optimization",
-      "count": 1
+      "phrase": "GitHub Actions",
+      "count": 2
     },
     {
       "phrase": "REST API",
@@ -122,27 +118,27 @@
   ],
   "top_categories": [
     {
-      "category": "Sales",
-      "count": 12
+      "category": "Entwicklung",
+      "count": 18
     },
     {
       "category": "Remote",
-      "count": 8
+      "count": 16
     },
     {
-      "category": "Engineering",
-      "count": 7
+      "category": "Sales",
+      "count": 15
     },
     {
-      "category": "AI Engineering",
-      "count": 6
-    },
-    {
-      "category": "Software Development",
+      "category": "Marketing",
       "count": 5
     },
     {
-      "category": "Customer Service",
+      "category": "Social Media Manager",
+      "count": 5
+    },
+    {
+      "category": "Engineering",
       "count": 5
     }
   ]

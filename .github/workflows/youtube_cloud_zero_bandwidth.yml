@@ -2,6 +2,11 @@ name: Zero-Bandwidth Cloud YouTube Renderer & Release Host
 
 on:
   workflow_dispatch:
+    inputs:
+      batch:
+        description: 'Episode batch to render in cloud (batch1 = EP01-03, batch2 = EP04-06)'
+        required: false
+        default: 'batch2'
 
 permissions:
   contents: write
@@ -31,7 +36,9 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-core
           pip install -q edge-tts gTTS
 
-      - name: Render All 3 Arabic Shorts, Thumbnails & Global Dubs (0% Hebrew)
+      - name: Render Arabic Shorts, Thumbnails & Global Dubs in Cloud (0% Hebrew, 0 MB Owner Bandwidth)
+        env:
+          YT_BATCH: ${{ github.event.inputs.batch || 'batch2' }}
         run: python 04_YouTube_Arabic_Global_Studio/cloud_zero_bandwidth_renderer.py
 
       - name: Publish MP4s & Thumbnails Directly to Cloud Release URLs

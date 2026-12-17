@@ -137,6 +137,86 @@ EPISODES = [
     },
 ]
 
+BATCH2_EPISODES = [
+    {
+        "id": "EP04",
+        "mp4_name": "EP04_Arabic_Short_1080x1920.mp4",
+        "thumb_name": "EP04_Editorial_Thumb_1280x720.png",
+        "title_ar": "كيف تصدر فاتورة عمل حر PDF احترافية وسيرة ATS في 30 ثانية مجاناً؟ #shorts",
+        "funnel_url": "https://payhip.com/b/NSgyG",
+        "free_url": "https://loomcraft7575-debug.github.io/3-auto-projects/career-engine/",
+        "accent": "#0F5C4D",
+        "badge": "أدوات المستقلين",
+        "thumb_l1": "فاتورة PDF في ثوانٍ",
+        "thumb_l2": "بدون علامة مائية",
+        "thumb_sub": "أداة مجانية مباشرة في المتصفح",
+        "scenes": [
+            ("مشكلة المستقلين", "لماذا تضيع وقتك في قوالب الفواتير المعقدة؟", "$19 / شهر", "متوسط اشتراكات مواقع الفواتير",
+             "أغلب المستقلين يضيعون ساعات في تنسيق فواتير العملاء أو يصطدمون بمواقع تضع علامة مائية وتطلب اشتراكاً شهرياً."),
+            ("الحل الفوري", "ورقة فاتورة A4 جاهزة للطباعة مجاناً", "0% علامة", "تعديل وحساب تلقائي بضغطة واحدة",
+             "لذلك صممنا ورقة فاتورة احترافية بمقاس إيه فور داخل المتصفح تحسب الإجمالي تلقائياً وتحفظها كملف بي دي إف نظيف."),
+            ("ميزة مزدوجة", "مع فاحص كلمات السيرة الذاتية ATS", "عربي + EN", "يفحص كامل نص الوظيفة بدون تسجيل",
+             "وفي نفس الصفحة يمكنك فحص سيرتك الذاتية أمام أي إعلان وظيفي بالعربية أو الإنجليزية لاكتشاف المهارات الناقصة."),
+            ("الحزمة الكاملة", "12 ملفاً جاهزاً للسير وعقود العمل الحر", "LAUNCH20", "سير ذاتية + عقود تحميك من استغلال العملاء",
+             "وإذا أردت الحزمة الكاملة التي تضم أربع سير ذاتية وعقود عمل حر ثنائية اللغة ستجدها جاهزة في صندوق الوصف."),
+        ],
+        "dubs": [
+            ("en-US", "en-US-AndrewMultilingualNeural",
+             "Stop paying monthly subscriptions just to export a clean client invoice. Use our free browser-native A4 PDF invoice sheet and full-text ATS resume scanner linked in the description—zero sign-up and zero watermarks."),
+        ],
+    },
+    {
+        "id": "EP05",
+        "mp4_name": "EP05_Arabic_Short_1080x1920.mp4",
+        "thumb_name": "EP05_Editorial_Thumb_1280x720.png",
+        "title_ar": "لماذا ينسى الذكاء الاصطناعي كود مشروعك بعد ساعتين؟ حل الذاكرة الدائمة #shorts",
+        "funnel_url": "https://payhip.com/b/FHYM2",
+        "free_url": "https://loomcraft7575-debug.github.io/3-auto-projects/agent-harness/",
+        "accent": "#D9381E",
+        "badge": "هندسة الوكلاء",
+        "thumb_l1": "نسيان الكود والمهام",
+        "thumb_l2": "حل الذاكرة الدائمة",
+        "thumb_sub": "يعمل مع Claude Code وCursor وAntigravity",
+        "scenes": [
+            ("أكبر خطأ برمجي", "لماذا يكرر وكيل البرمجة نفس الأخطاء؟", "CONTEXT LOSS", "فقدان الذاكرة بعد ضغط المحادثة الطويلة",
+             "أكبر مشكلة تواجه المبرمجين مع وكلاء الذكاء الاصطناعي هي نسيان تفاصيل المشروع وتكرار نفس الأخطاء بعد ضغط المحادثة."),
+            ("قاعدة Default-FAIL", "لا تعتبر الميزة مكتملة بدون دليل مادي", "EVIDENCE", "فحص آلي يمنع الادعاءات الوهمية للوكيل",
+             "الحل الهندسي المعتمد هو فصل ذاكرة المشروع في ملف مهام خارجي يبدأ بحالة فشل افتراضي ولا يقبل الإنجاز إلا بدليل."),
+            ("توليد مجاني", "ولّد ملفات ذاكرة مشروعك في 10 ثوانٍ", "3 ملفات", "متوافقة مع جميع أدوات البرمجة الحديثة",
+             "يمكنك الآن توليد ملفات الذاكرة الأساسية لمشروعك مجاناً في متصفحك أو تحميل حزمة الخمسة عشر إطار عمل من الوصف."),
+        ],
+        "dubs": [
+            ("en-US", "en-US-AndrewMultilingualNeural",
+             "Why do AI coding agents lose track of your architecture after context compaction? Fix it in 10 seconds with an external Default-FAIL memory ledger. Compile your starter files free via the link in the description."),
+        ],
+    },
+    {
+        "id": "EP06",
+        "mp4_name": "EP06_Arabic_Short_1080x1920.mp4",
+        "thumb_name": "EP06_Editorial_Thumb_1280x720.png",
+        "title_ar": "كيف تضاعف طلبات مطعمك أو حجوزات عيادتك بكود QR واحد على واتساب؟ #shorts",
+        "funnel_url": "https://payhip.com/b/oNG7X",
+        "free_url": "https://loomcraft7575-debug.github.io/3-auto-projects/b2b-studio/",
+        "accent": "#141413",
+        "badge": "نمو المبيعات",
+        "thumb_l1": "منيو وحجز QR فوري",
+        "thumb_l2": "0% عمولة تطبيقات",
+        "thumb_sub": "طلبات مباشرة إلى واتساب نشاطك التجاري",
+        "scenes": [
+            ("عمولات التطبيقات", "تطبيقات التوصيل تقتطع حتى 30% من ربحك", "-30% ربح", "خسارة يومية للمطاعم والكافيهات والعيادات",
+             "هل تدفع ما يصل إلى ثلاثين بالمئة من أرباح مطعمك لتطبيقات التوصيل، أو تخسر مرضى عيادتك بسبب انشغال خط الهاتف؟"),
+            ("كود QR الذكي", "العميل يمسح الكود ويختار الخدمة في ثوانٍ", "0.3 ثانية", "تفتح فوراً بدون تحميل أي تطبيق",
+             "باستخدام صفحة حجز خفيفة وكود كيو آر على الطاولة أو الاستقبال، يختار العميل طلبه ويرسله جاهزاً لواتساب مباشرة."),
+            ("عاين صفحتك الآن", "جرّب اسم مطعمك أو عيادتك مجاناً", "$0 / شهر", "استضافة مجانية مدى الحياة بلا اشتراك",
+             "افتح الرابط في صندوق الوصف واكتب اسم نشاطك التجاري لتجربة صفحتك المخصصة وكود الكيو آر مجاناً الآن."),
+        ],
+        "dubs": [
+            ("en-US", "en-US-AndrewMultilingualNeural",
+             "Stop losing 30 percent of restaurant margins to delivery apps or missing clinic calls. Launch a 0.3-second QR menu and WhatsApp booking page with zero monthly fees—test your business live via the description link."),
+        ],
+    },
+]
+
 
 async def synth_edge_tts(text, voice, out_mp3):
     import edge_tts
@@ -331,10 +411,12 @@ def main():
     release_tag = "cloud-youtube-v1"
     repo = os.environ.get("GITHUB_REPOSITORY", "loomcraft7575-debug/3-auto-projects")
     base_dl = f"https://github.com/{repo}/releases/download/{release_tag}"
+    batch_mode = os.environ.get("YT_BATCH", "batch1").strip().lower()
+    active_eps = BATCH2_EPISODES if batch_mode == "batch2" else EPISODES
 
     all_assets = []
     manifest_eps = []
-    for ep in EPISODES:
+    for ep in active_eps:
         built = build_episode(ep)
         all_assets.extend(built)
         manifest_eps.append({
