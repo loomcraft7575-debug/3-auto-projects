@@ -1,114 +1,118 @@
 {
-  "updated_utc": "2026-12-17 13:06:57 UTC",
-  "jobs_analyzed": 161,
+  "updated_utc": "2026-12-17 22:06:32 UTC",
+  "jobs_analyzed": 167,
   "sources": {
     "remotive": 12,
-    "arbeitnow": 149
+    "arbeitnow": 155
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 68,
-      "demand_pct": 42.2
+      "count": 77,
+      "demand_pct": 46.1
     },
     {
       "skill": "Automation",
-      "count": 30,
+      "count": 31,
       "demand_pct": 18.6
     },
     {
-      "skill": "Data Analysis",
-      "count": 22,
-      "demand_pct": 13.7
-    },
-    {
-      "skill": "Python",
-      "count": 21,
-      "demand_pct": 13.0
-    },
-    {
-      "skill": "Customer Success",
-      "count": 20,
-      "demand_pct": 12.4
-    },
-    {
-      "skill": "SQL",
-      "count": 18,
-      "demand_pct": 11.2
-    },
-    {
       "skill": "CRM",
-      "count": 17,
-      "demand_pct": 10.6
-    },
-    {
-      "skill": "AWS",
-      "count": 14,
-      "demand_pct": 8.7
-    },
-    {
-      "skill": "Git",
-      "count": 11,
-      "demand_pct": 6.8
+      "count": 22,
+      "demand_pct": 13.2
     },
     {
       "skill": "Excel",
-      "count": 10,
-      "demand_pct": 6.2
+      "count": 21,
+      "demand_pct": 12.6
     },
     {
-      "skill": "Project Management",
-      "count": 10,
-      "demand_pct": 6.2
+      "skill": "Python",
+      "count": 19,
+      "demand_pct": 11.4
     },
     {
-      "skill": "Docker",
-      "count": 9,
-      "demand_pct": 5.6
+      "skill": "Data Analysis",
+      "count": 17,
+      "demand_pct": 10.2
     },
     {
-      "skill": "Agile",
-      "count": 9,
-      "demand_pct": 5.6
+      "skill": "Customer Success",
+      "count": 16,
+      "demand_pct": 9.6
+    },
+    {
+      "skill": "SQL",
+      "count": 14,
+      "demand_pct": 8.4
+    },
+    {
+      "skill": "TypeScript",
+      "count": 11,
+      "demand_pct": 6.6
     },
     {
       "skill": "React",
+      "count": 10,
+      "demand_pct": 6.0
+    },
+    {
+      "skill": "Git",
+      "count": 10,
+      "demand_pct": 6.0
+    },
+    {
+      "skill": "Project Management",
       "count": 7,
-      "demand_pct": 4.3
+      "demand_pct": 4.2
+    },
+    {
+      "skill": "Docker",
+      "count": 6,
+      "demand_pct": 3.6
+    },
+    {
+      "skill": "Linux",
+      "count": 6,
+      "demand_pct": 3.6
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "Cross-Functional",
-      "count": 23
+      "count": 14
     },
     {
       "phrase": "Customer Success",
-      "count": 17
-    },
-    {
-      "phrase": "Project Management",
-      "count": 8
-    },
-    {
-      "phrase": "Machine Learning",
-      "count": 8
-    },
-    {
-      "phrase": "Data Analysis",
-      "count": 5
-    },
-    {
-      "phrase": "CI/CD",
-      "count": 5
+      "count": 12
     },
     {
       "phrase": "Stakeholder Management",
+      "count": 7
+    },
+    {
+      "phrase": "Project Management",
+      "count": 7
+    },
+    {
+      "phrase": "Machine Learning",
+      "count": 7
+    },
+    {
+      "phrase": "CI/CD",
       "count": 4
     },
     {
+      "phrase": "Data Analysis",
+      "count": 3
+    },
+    {
       "phrase": "GitHub Actions",
+      "count": 2
+    },
+    {
+      "phrase": "REST API",
       "count": 1
     },
     {
@@ -118,28 +122,28 @@
   ],
   "top_categories": [
     {
-      "category": "Remote",
-      "count": 12
-    },
-    {
-      "category": "Engineering",
-      "count": 10
-    },
-    {
-      "category": "System and Network Administration",
-      "count": 9
-    },
-    {
       "category": "Marketing",
-      "count": 8
+      "count": 22
+    },
+    {
+      "category": "Remote",
+      "count": 9
     },
     {
       "category": "Customer Service",
       "count": 7
     },
     {
-      "category": "Sales",
-      "count": 5
+      "category": "Social Media Manager",
+      "count": 7
+    },
+    {
+      "category": "Engineering",
+      "count": 6
+    },
+    {
+      "category": "Power Engineering and Environmental Engineering",
+      "count": 6
     }
   ]
 }

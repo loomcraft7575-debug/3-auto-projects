@@ -2,7 +2,7 @@
 
 > Practical, privacy-first, zero-signup browser utilities and instant production template packages across 3 domains: (1) AI Coding Agent Default-FAIL Memory Harnesses (`AGENTS.md`, `CLAUDE.md`, `.cursorrules`, `feature_list.json`), (2) Full-Text Compound-Keyword ATS Resume Scanner & Watermark-Free A4 PDF Freelancer Invoice Maker (English & RTL Arabic), and (3) 0.3s Mobile WhatsApp Appointment Booking & Zero-Commission QR Menu Funnels for clinics, restaurants, and local SMBs. All free interactive tools run 100% client-side at `https://loomcraft7575-debug.github.io/3-auto-projects/`. Commercial downloadable kits ship immediately via Payhip (use coupon code `LAUNCH20` for 20% off any paid package; 14-day full refund guarantee).
 
-Last Updated: 2026-12-17 13:06:54 UTC
+Last Updated: 2026-12-17 22:06:28 UTC
 
 ## Free Interactive Browser Utilities (100% Client-Side, Zero Sign-Up, Zero Uploads)
 
