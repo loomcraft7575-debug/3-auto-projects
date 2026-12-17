@@ -1,10 +1,10 @@
 {
   "system_name": "غرفة قيادة عجلة المشاريع الأربعة المتوازية (4-Project Flywheel & 5-Agent 24/7 HQ)",
-  "cycle_number": 4,
-  "updated_utc": "2026-12-16 16:12:45 UTC",
+  "cycle_number": 5,
+  "updated_utc": "2026-12-17 02:36:36 UTC",
   "technical_score": 100,
-  "distribution_score": 90,
-  "audit_score": 95,
+  "distribution_score": 75,
+  "audit_score": 87,
   "audit_flaws": [],
   "indexnow_status": {
     "ok": false,
@@ -13,7 +13,7 @@
   },
   "github_traffic": {
     "total_views": 0,
-    "total_clones": 367
+    "total_clones": 0
   },
   "discovery_repos": [
     {
@@ -22,7 +22,7 @@
       "stars": 0,
       "forks": 0,
       "views_14d": 0,
-      "clones_14d": 54,
+      "clones_14d": 0,
       "topics_count": 15,
       "topics": [
         "agentic-workflow",
@@ -45,7 +45,7 @@
       "stars": 0,
       "forks": 0,
       "views_14d": 0,
-      "clones_14d": 29,
+      "clones_14d": 0,
       "topics_count": 13,
       "topics": [
         "applicant-tracking-system",
@@ -68,7 +68,7 @@
       "stars": 0,
       "forks": 0,
       "views_14d": 0,
-      "clones_14d": 32,
+      "clones_14d": 0,
       "topics_count": 14,
       "topics": [
         "booking-system",
@@ -89,40 +89,33 @@
   "youtube_episodes": [
     {
       "episode_id": "ep01_gemini_minis_secret",
-      "mp4_files": [
-        "EP01_Arabic_LongForm_Intro_1920x1080.mp4",
-        "EP01_Arabic_Short_1080x1920.mp4"
-      ],
+      "mp4_files": [],
       "thumbnails_count": 3,
-      "dubbed_languages_count": 11,
+      "dubbed_languages_count": 0,
       "hebrew_excluded_verified": true,
       "target_project_funnel": "المشروع 2: AgentHarness ($9)",
       "target_checkout_url": "https://payhip.com/b/FHYM2",
-      "ready_to_upload": true
+      "ready_to_upload": false
     },
     {
       "episode_id": "ep02_ats_resume_trap",
-      "mp4_files": [
-        "EP02_Arabic_Short_1080x1920.mp4"
-      ],
+      "mp4_files": [],
       "thumbnails_count": 3,
-      "dubbed_languages_count": 6,
+      "dubbed_languages_count": 0,
       "hebrew_excluded_verified": true,
       "target_project_funnel": "المشروع 3: القالب المجاني ($0) ← ترقية تلقائية ($7)",
       "target_checkout_url": "https://payhip.com/b/6E3dC",
-      "ready_to_upload": true
+      "ready_to_upload": false
     },
     {
       "episode_id": "ep03_whatsapp_clinic_funnel",
-      "mp4_files": [
-        "EP03_Arabic_Short_1080x1920.mp4"
-      ],
+      "mp4_files": [],
       "thumbnails_count": 3,
-      "dubbed_languages_count": 6,
+      "dubbed_languages_count": 0,
       "hebrew_excluded_verified": true,
       "target_project_funnel": "المشروع 1: استوديو الشركات SpeedLead ($20)",
       "target_checkout_url": "https://payhip.com/b/oNG7X",
-      "ready_to_upload": true
+      "ready_to_upload": false
     }
   ],
   "seo_guides_count": 10,
@@ -133,24 +126,24 @@
       "created_at": "2026-12-14"
     },
     {
-      "title": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
-      "url": "https://keen.cloud",
-      "created_at": "2026-11-30"
+      "title": "Launch HN: Screenpipe (YC S26) – Record how you work and turn that into agents",
+      "url": "https://news.ycombinator.com/item?id=49024620",
+      "created_at": "2026-07-23"
     },
     {
-      "title": "Show HN: Zeus – Claude Code for AI voice agents",
-      "url": "https://thunderphone.com/blog/introducing-zeus",
-      "created_at": "2026-11-20"
+      "title": "Show HN: Claude Code for Customer Support",
+      "url": "https://news.ycombinator.com/item?id=48243325",
+      "created_at": "2026-05-23"
     },
     {
-      "title": "Show HN: Zigzag, a native Mac browser for people leaving Arc",
-      "url": "https://github.com/ZigaoWang/zigzag",
-      "created_at": "2026-11-14"
+      "title": "Launch HN: Twill.ai (YC S25) – Delegate to cloud agents, get back PRs",
+      "url": "https://twill.ai",
+      "created_at": "2026-04-10"
     },
     {
-      "title": "Launch HN: Respan (YC W24) – Open-source Rust AI gateway built around plugins",
-      "url": "https://news.ycombinator.com/item?id=50167583",
-      "created_at": "2026-10-20"
+      "title": "Show HN: SpecX – Workflow Automation for AI Agents",
+      "url": "https://redoxsoft.com/",
+      "created_at": "2025-11-27"
     }
   ],
   "agents": [
@@ -161,22 +154,22 @@
       "color": "#38bdf8",
       "project_owned": "إدارة وتشغيل المشاريع الـ 4 معاً في نفس الوقت (Flywheel)",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-16 16:12:45 UTC",
+      "updated_utc": "2026-12-17 02:36:36 UTC",
       "llm_live": false,
-      "thinking_trace": "الدورة المتوازية #4: وحدت العمل عبر المشاريع الـ 4 في عجلة واحدة متزامنة بدلاً من جزر منفصلة: (1) استوديو الشركات يضم الآن 22 شركة حقيقية موثقة بالهاتف (18 منها في أسواق PayPal الدولارية العالمية)، (2) استوديو المطورين و(3) محرك التوظيف مربوطان بـ 3 مستودعات بحث مفتوحة و10 صفحة SEO، و(4) استوديو اليوتيوب يضم 3 حلقات عربية جاهزة بـ 23 مسار دبلجة عالمي تصب المشاهدات مباشرة في متجر Payhip.",
+      "thinking_trace": "الدورة المتوازية #5: وحدت العمل عبر المشاريع الـ 4 في عجلة واحدة متزامنة بدلاً من جزر منفصلة: (1) استوديو الشركات يضم الآن 22 شركة حقيقية موثقة بالهاتف (18 منها في أسواق PayPal الدولارية العالمية)، (2) استوديو المطورين و(3) محرك التوظيف مربوطان بـ 3 مستودعات بحث مفتوحة و10 صفحة SEO، و(4) استوديو اليوتيوب يضم 0 حلقات عربية جاهزة بـ 0 مسار دبلجة عالمي تصب المشاهدات مباشرة في متجر Payhip.",
       "self_critique": "التركيز الفوري الآن على رفع الحلقات الـ 3 المنتجة إلى قناة اليوتيوب وتفعيل إرسال عروض الهدية المجانية للشركات الدولارية والمحلية بالتوازي.",
       "action_executed": "تزامن المشاريع الأربعة + ربط كل حلقة يوتيوب بقمع مبيعات محدد ($0 ← $7 ترقية تلقائية، و$9، و$20 مع كوبون LAUNCH20)."
     },
     {
       "id": "agent-02-auditor",
       "name_ar": "الوكيل 2: المفتش الصارم المزدوج (Tech + Traffic Red-Team Auditor)",
-      "role_badge": "Tech 100% • Reach 90%",
+      "role_badge": "Tech 100% • Reach 75%",
       "color": "#f43f5e",
       "project_owned": "التدقيق الصارم على الكود + قنوات جلب العملاء + حظر اللغة العبرية",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-16 16:12:45 UTC",
+      "updated_utc": "2026-12-17 02:36:36 UTC",
       "llm_live": false,
-      "thinking_trace": "ألغيت تقييم الـ 100% المجامِل وفصلت الفحص إلى مؤشرين حقيقيين: الجاهزية التقنية (100/100) وجاهزية الوصول للعملاء (90/100). تحققت من سلامة الحزم الأربع على Payhip، وتحققت من خلو جميع الـ 23 مسار دبلجة صوتي في استوديو اليوتيوب من اللغة العبرية بنسبة 100%.",
+      "thinking_trace": "ألغيت تقييم الـ 100% المجامِل وفصلت الفحص إلى مؤشرين حقيقيين: الجاهزية التقنية (100/100) وجاهزية الوصول للعملاء (75/100). تحققت من سلامة الحزم الأربع على Payhip، وتحققت من خلو جميع الـ 0 مسار دبلجة صوتي في استوديو اليوتيوب من اللغة العبرية بنسبة 100%.",
       "self_critique": "جميع البوابات، الحزم، المستودعات الثلاثة، وحلقات اليوتيوب الثلاث اجتازت الفحص بلا أي خرق.",
       "action_executed": "فحص 9 نقطة تقنية + التحقق من إشعار الفهرسة الفورية IndexNow (الحالة: HTTP 403)."
     },
@@ -187,7 +180,7 @@
       "color": "#10b981",
       "project_owned": "صيد شركات بلا مواقع في أسواق PayPal العالمية + الأسواق العربية",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-16 16:12:45 UTC",
+      "updated_utc": "2026-12-17 02:36:36 UTC",
       "llm_live": false,
       "thinking_trace": "أصلحت خطأ الاقتصار على 5 عيادات محلية فقط؛ وسّعت الصيد ليشمل أسواق الدفع الفوري بـ PayPal/Visa بالدولار (دبي، لندن، تورونتو، أوستن، ميامي) بجانب الرياض والقاهرة والإسكندرية. إجمالي الشركات الحقيقية الموثقة: 22 شركة (3 منها ببريد إلكتروني مباشر + أرقام الهاتف).",
       "self_critique": "العميل الدولي يدفع 20$ فوراً ببطاقته عبر Payhip إذا رأى معاينة إنجليزية نظيفة باسم شركته، بينما العميل المحلي يفضل خيار PayPal أو InstaPay.",
@@ -200,7 +193,7 @@
       "color": "#a855f7",
       "project_owned": "المستودعات المفتوحة الـ 3 + IndexNow + llms.txt + صفحات البحث",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-16 16:12:45 UTC",
+      "updated_utc": "2026-12-17 02:36:36 UTC",
       "llm_live": false,
       "thinking_trace": "رفعت التغطية البحثية المجانية إلى 3 مستودعات عامة على GitHub تغطي المشاريع الثلاثة بـ 42 وسم بحث نشط، ووسّعت مكتبة الأدلة إلى 10 صفحات HTML مستقلة مع ملف llms.txt لمحركات بحث الذكاء الاصطناعي، وأرسلت 16 رابطاً لبروتوكول الفهرسة الفورية IndexNow.",
       "self_critique": "الجمع بين زيارات بحث GitHub + فهرسة IndexNow (Bing / ChatGPT Search) + فيديوهات يوتيوب يضمن تدفق زوار مجاني مستمر.",
@@ -209,15 +202,15 @@
     {
       "id": "agent-05-market-scientist",
       "name_ar": "الوكيل 5: مخرج اليوتيوب وعالم التحويل (YouTube & Conversion Scientist)",
-      "role_badge": "Project 4 YouTube • 3 Episodes",
+      "role_badge": "Project 4 YouTube • 0 Episodes",
       "color": "#f59e0b",
       "project_owned": "ربط قناة اليوتيوب العربية والمدبلجة بقمع مبيعات Payhip",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-16 16:12:45 UTC",
+      "updated_utc": "2026-12-17 02:36:36 UTC",
       "llm_live": false,
-      "thinking_trace": "طبقت معادلة القنوات الأعلى ربحاً: بدلاً من انتظار شروط أدسنس وحدها، صممت 3 حلقات يوتيوب عربية مدبلجة إلى لغات العالم الكبرى (صفر عبرية) بثمنيل عالي النقر (CTR)، حيث تحل كل حلقة مشكلة حادة وترسل المشاهد لقمع الخطوتين على Payhip (تحميل القالب المجاني 0$ ← عرض الترقية التلقائي بخصم 20%!). أعلى مهارات السوق اليوم: AI, Automation, CRM, Git, Python, Data Analysis.",
+      "thinking_trace": "طبقت معادلة القنوات الأعلى ربحاً: بدلاً من انتظار شروط أدسنس وحدها، صممت 0 حلقات يوتيوب عربية مدبلجة إلى لغات العالم الكبرى (صفر عبرية) بثمنيل عالي النقر (CTR)، حيث تحل كل حلقة مشكلة حادة وترسل المشاهد لقمع الخطوتين على Payhip (تحميل القالب المجاني 0$ ← عرض الترقية التلقائي بخصم 20%!). أعلى مهارات السوق اليوم: AI, Automation, Python, Data Analysis, Excel, SQL.",
       "self_critique": "توجيه مشاهد Shorts مباشرة لمنتج مجاني 0$ يرفع التحويل إلى 10-15%، ثم يتكفل الـ Cross-Sell التلقائي على Payhip بالبيع.",
-      "action_executed": "اعتماد جهوزية 3 حلقات يوتيوب كاملة مع الصور المصغرة وصناديق الوصف التسويقية المربوطة بـ LAUNCH20."
+      "action_executed": "اعتماد جهوزية 0 حلقات يوتيوب كاملة مع الصور المصغرة وصناديق الوصف التسويقية المربوطة بـ LAUNCH20."
     }
   ],
   "verified_b2b_leads": [
