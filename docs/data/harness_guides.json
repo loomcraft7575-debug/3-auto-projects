@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 20:53:01 UTC",
+  "updated_utc": "2026-12-17 00:06:09 UTC",
   "coupon_code": "LAUNCH20",
   "guides_count": 10,
   "guides": [
@@ -11,7 +11,7 @@
       "summary": "Eliminate AI coding agent context amnesia and premature victory claims using AGENTS.md, CLAUDE.md, Default-FAIL feature_list.json ledgers, and physical disk-evidence gates.",
       "url": "guides/anthropic-default-fail-agent-memory-harness.html",
       "buy_url": "https://payhip.com/b/FHYM2",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "run-24x7-autonomous-ai-agents-github-actions-free",
@@ -21,7 +21,7 @@
       "summary": "Complete concurrency-safe blueprint for running recurring 4-hour Python AI agent pipelines on free GitHub Actions Ubuntu runners while your laptop is powered off.",
       "url": "guides/run-24x7-autonomous-ai-agents-github-actions-free.html",
       "buy_url": "https://payhip.com/b/FHYM2",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "cursorrules-vs-claude-md-vs-agents-md-2026-guide",
@@ -31,7 +31,7 @@
       "summary": "Side-by-side 2026 comparison of .cursorrules, CLAUDE.md, and AGENTS.md—plus a zero-duplication sync setup so Claude Code, Cursor, Google Antigravity, and Codex obey identical rules.",
       "url": "guides/cursorrules-vs-claude-md-vs-agents-md-2026-guide.html",
       "buy_url": "https://payhip.com/b/FHYM2",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "parallel-claude-code-git-worktree-lock-tutorial",
@@ -41,7 +41,7 @@
       "summary": "Practical tutorial on isolating parallel AI coding agents in Git worktrees and enforcing atomic file-ownership locks so concurrent agents never overwrite shared code.",
       "url": "guides/parallel-claude-code-git-worktree-lock-tutorial.html",
       "buy_url": "https://payhip.com/b/FHYM2",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "how-to-pass-ats-resume-filters-compound-keywords",
@@ -51,7 +51,7 @@
       "summary": "Learn how Workday, Greenhouse, and Lever parse single-column resumes, score exact compound technical phrases, and penalize two-column graphic templates.",
       "url": "guides/how-to-pass-ats-resume-filters-compound-keywords.html",
       "buy_url": "https://payhip.com/b/NSgyG",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "ats-resume-keywords-software-engineer-data-analyst-2026",
@@ -61,7 +61,7 @@
       "summary": "High-frequency 2026 technical, architectural, and compound ATS resume keywords for Software Engineers, Data Analysts, and AI/Automation specialists—with exact placement examples.",
       "url": "guides/ats-resume-keywords-software-engineer-data-analyst-2026.html",
       "buy_url": "https://payhip.com/b/NSgyG",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "arabic-rtl-ats-resume-template-guide-gulf-egypt",
@@ -71,7 +71,7 @@
       "summary": "خطوات عملية ونموذج جاهز للنسخ لتصميم سيرة ذاتية احترافية متوافقة مع أنظمة الفرز الآلي ATS لشركات الخليج ومصر والشركات العالمية بدون أخطاء الجداول والأعمدة.",
       "url": "guides/arabic-rtl-ats-resume-template-guide-gulf-egypt.html",
       "buy_url": "https://payhip.com/b/NSgyG",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "free-printable-a4-freelance-invoice-pdf-no-watermark",
@@ -81,7 +81,7 @@
       "summary": "Generate clean, client-ready A4 PDF freelancer invoices directly in your browser with zero watermarks or account walls—plus copy-pasteable Net-7 & anti-scope-creep payment clauses.",
       "url": "guides/free-printable-a4-freelance-invoice-pdf-no-watermark.html",
       "buy_url": "https://payhip.com/b/NSgyG",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "whatsapp-appointment-booking-landing-page-clinics-dentists",
@@ -91,7 +91,7 @@
       "summary": "How dental, dermatology, and medical clinics convert Google Maps & Instagram mobile visitors into pre-filled 1-tap WhatsApp appointments with zero monthly SaaS or hosting fees.",
       "url": "guides/whatsapp-appointment-booking-landing-page-clinics-dentists.html",
       "buy_url": "https://payhip.com/b/oNG7X",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     },
     {
       "slug": "zero-commission-restaurant-qr-code-menu-whatsapp-order-html",
@@ -101,7 +101,7 @@
       "summary": "Replace 30%-commission food delivery aggregators and $29/mo QR menu SaaS tools with a 0.3s mobile HTML digital menu that sends itemized table & takeaway orders straight to WhatsApp.",
       "url": "guides/zero-commission-restaurant-qr-code-menu-whatsapp-order-html.html",
       "buy_url": "https://payhip.com/b/oNG7X",
-      "updated": "2026-12-16 20:53:01 UTC"
+      "updated": "2026-12-17 00:06:09 UTC"
     }
   ]
 }
