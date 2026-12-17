@@ -1,0 +1,56 @@
+name: Standalone Blender 3D & Pure Foley Animation Cloud Studio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blender-3d-cloud-studio
+  cancel-in-progress: false
+
+jobs:
+  render-blender-3d-episode:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Latest Main Tip
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Blender 3D, Xvfb OpenGL, FFmpeg & Arabic Fonts in Cloud (0 MB Owner Bandwidth)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq blender xvfb mesa-utils libgl1-mesa-dri ffmpeg fonts-dejavu-core fonts-noto-core
+          pip install -q edge-tts gTTS
+
+      - name: Render 4-Shot 3D Blender Exploded Cross-Section Pilot + Pure Foley SFX (Zero Music, Zero Ads)
+        run: python 04_YouTube_Arabic_Global_Studio/cloud_blender_3d_factory.py
+
+      - name: Publish 3D Blender MP4 & 3D Thumbnail to Cloud Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="cloud-youtube-3d-v1"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "Standalone 3D Blender Animated Episodes (Zero Music, Zero Ads)" --notes "Rendered 100% headlessly via Blender 3D Python (bpy) + Pure Physical Foley SFX inside GitHub Cloud."
+          fi
+          xargs -a /tmp/blender_3d_pilot/ASSETS_3D.txt gh release upload "$TAG" --clobber
+
+      - name: Save 3D Pilot Cloud URL Manifest
+        run: |
+          git config user.name "Blender 3D Cloud Studio"
+          git config user.email "loomcraft7575-debug@users.noreply.github.com"
+          git add docs/data/cloud_blender_3d_pilot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(blender-3d): publish standalone 3D animated pilot manifest [skip ci]"
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
+          fi
