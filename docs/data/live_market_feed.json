@@ -1,103 +1,99 @@
 {
-  "updated_utc": "2026-12-16 16:12:20 UTC",
-  "jobs_analyzed": 164,
+  "updated_utc": "2026-12-17 05:53:26 UTC",
+  "jobs_analyzed": 169,
   "sources": {
     "remotive": 12,
-    "arbeitnow": 152
+    "arbeitnow": 157
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 82,
-      "demand_pct": 50.0
+      "count": 101,
+      "demand_pct": 59.8
     },
     {
       "skill": "Automation",
-      "count": 41,
-      "demand_pct": 25.0
-    },
-    {
-      "skill": "CRM",
-      "count": 27,
-      "demand_pct": 16.5
-    },
-    {
-      "skill": "Git",
-      "count": 23,
-      "demand_pct": 14.0
-    },
-    {
-      "skill": "Python",
-      "count": 19,
-      "demand_pct": 11.6
+      "count": 48,
+      "demand_pct": 28.4
     },
     {
       "skill": "Data Analysis",
-      "count": 18,
-      "demand_pct": 11.0
+      "count": 30,
+      "demand_pct": 17.8
+    },
+    {
+      "skill": "Python",
+      "count": 30,
+      "demand_pct": 17.8
     },
     {
       "skill": "SQL",
-      "count": 16,
-      "demand_pct": 9.8
+      "count": 23,
+      "demand_pct": 13.6
     },
     {
       "skill": "Docker",
-      "count": 12,
-      "demand_pct": 7.3
+      "count": 21,
+      "demand_pct": 12.4
+    },
+    {
+      "skill": "AWS",
+      "count": 21,
+      "demand_pct": 12.4
+    },
+    {
+      "skill": "Excel",
+      "count": 20,
+      "demand_pct": 11.8
+    },
+    {
+      "skill": "Git",
+      "count": 18,
+      "demand_pct": 10.7
     },
     {
       "skill": "Customer Success",
-      "count": 12,
-      "demand_pct": 7.3
+      "count": 17,
+      "demand_pct": 10.1
+    },
+    {
+      "skill": "CRM",
+      "count": 16,
+      "demand_pct": 9.5
     },
     {
       "skill": "Agile",
       "count": 12,
-      "demand_pct": 7.3
+      "demand_pct": 7.1
     },
     {
-      "skill": "AWS",
-      "count": 11,
-      "demand_pct": 6.7
+      "skill": "TypeScript",
+      "count": 10,
+      "demand_pct": 5.9
     },
     {
-      "skill": "Project Management",
+      "skill": "Linux",
       "count": 8,
-      "demand_pct": 4.9
-    },
-    {
-      "skill": "Excel",
-      "count": 6,
-      "demand_pct": 3.7
-    },
-    {
-      "skill": "React",
-      "count": 5,
-      "demand_pct": 3.0
+      "demand_pct": 4.7
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "CI/CD",
-      "count": 13
+      "count": 19
     },
     {
       "phrase": "Cross-Functional",
-      "count": 9
-    },
-    {
-      "phrase": "Customer Success",
-      "count": 9
+      "count": 14
     },
     {
       "phrase": "Machine Learning",
-      "count": 8
+      "count": 13
     },
     {
-      "phrase": "Project Management",
-      "count": 7
+      "phrase": "Customer Success",
+      "count": 13
     },
     {
       "phrase": "Data Analysis",
@@ -105,40 +101,40 @@
     },
     {
       "phrase": "Stakeholder Management",
-      "count": 3
+      "count": 6
     },
     {
-      "phrase": "GitHub Actions",
-      "count": 2
+      "phrase": "Project Management",
+      "count": 5
     },
     {
-      "phrase": "REST API",
+      "phrase": "Process Optimization",
       "count": 1
     }
   ],
   "top_categories": [
     {
-      "category": "Entwicklung",
-      "count": 18
-    },
-    {
-      "category": "Remote",
-      "count": 16
+      "category": "Marketing",
+      "count": 33
     },
     {
       "category": "Sales",
       "count": 15
     },
     {
-      "category": "Marketing",
-      "count": 5
+      "category": "Customer Service",
+      "count": 6
     },
     {
-      "category": "Social Media Manager",
-      "count": 5
+      "category": "Technology",
+      "count": 6
     },
     {
-      "category": "Engineering",
+      "category": "AI Engineering",
+      "count": 6
+    },
+    {
+      "category": "Software Development",
       "count": 5
     }
   ]
