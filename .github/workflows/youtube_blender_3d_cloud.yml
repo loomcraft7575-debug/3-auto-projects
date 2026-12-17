@@ -8,11 +8,51 @@ permissions:
 
 concurrency:
   group: blender-3d-cloud-studio
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
-  render-blender-3d-episode:
+  render-3d-shots:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: true
+      matrix:
+        shot: [1, 2, 3, 4]
+    steps:
+      - name: Checkout Latest Main Tip
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Headless Blender 3D, Xvfb OpenGL & FFmpeg (0 MB Owner Bandwidth)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq blender xvfb mesa-utils libgl1-mesa-dri ffmpeg
+          pip install -q edge-tts gTTS
+
+      - name: Render Parallel 3D Blender Shot ${{ matrix.shot }} + Pure Physical Foley SFX (Zero Music)
+        run: |
+          python 04_YouTube_Arabic_Global_Studio/cloud_blender_3d_factory.py \
+            --mode shot \
+            --shot-id ${{ matrix.shot }} \
+            --out-dir /tmp/shot_out
+
+      - name: Upload Parallel 3D Shot ${{ matrix.shot }} Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: blender-3d-shot-${{ matrix.shot }}
+          path: /tmp/shot_out/*
+          retention-days: 2
+
+  assemble-and-publish:
+    needs: render-3d-shots
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout Latest Main Tip
         uses: actions/checkout@v4
@@ -25,24 +65,38 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install Blender 3D, Xvfb OpenGL, FFmpeg & Arabic Fonts in Cloud (0 MB Owner Bandwidth)
+      - name: Install FFmpeg, Arabic Fonts & Dubbing TTS
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq blender xvfb mesa-utils libgl1-mesa-dri ffmpeg fonts-dejavu-core fonts-noto-core
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core
+          fc-cache -f
           pip install -q edge-tts gTTS
 
-      - name: Render 4-Shot 3D Blender Exploded Cross-Section Pilot + Pure Foley SFX (Zero Music, Zero Ads)
-        run: python 04_YouTube_Arabic_Global_Studio/cloud_blender_3d_factory.py
+      - name: Download All 4 Parallel 3D Blender Shots
+        uses: actions/download-artifact@v4
+        with:
+          pattern: blender-3d-shot-*
+          path: /tmp/all_shots
+          merge-multiple: true
 
-      - name: Publish 3D Blender MP4 & 3D Thumbnail to Cloud Release
+      - name: Assemble 1080x1920 3D Episode, Arabic Safe-Zone Captions, 3D Thumbnail & Global Dubs
+        run: |
+          python 04_YouTube_Arabic_Global_Studio/cloud_blender_3d_factory.py \
+            --mode assemble \
+            --in-dir /tmp/all_shots \
+            --out-dir /tmp/final_3d
+
+      - name: Publish 3D Blender MP4, 3D Thumbnail & Global Dubs to Cloud Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="cloud-youtube-3d-v1"
           if ! gh release view "$TAG" >/dev/null 2>&1; then
-            gh release create "$TAG" --title "Standalone 3D Blender Animated Episodes (Zero Music, Zero Ads)" --notes "Rendered 100% headlessly via Blender 3D Python (bpy) + Pure Physical Foley SFX inside GitHub Cloud."
+            gh release create "$TAG" \
+              --title "Standalone 3D Blender Animated Episodes (Zero Music, Zero Ads)" \
+              --notes "Rendered 100% headlessly via 4-Way Parallel Blender 3D Python (bpy) + Pure Physical Foley SFX inside GitHub Cloud."
           fi
-          xargs -a /tmp/blender_3d_pilot/ASSETS_3D.txt gh release upload "$TAG" --clobber
+          xargs -a /tmp/final_3d/ASSETS_3D.txt gh release upload "$TAG" --clobber
 
       - name: Save 3D Pilot Cloud URL Manifest
         run: |

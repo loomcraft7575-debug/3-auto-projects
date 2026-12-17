@@ -1,0 +1,74 @@
+{
+  "channel_identity": {
+    "proposed_name_ar_en": "تشريح المستحيل | Inside 3D",
+    "proposed_handle": "@inside3d_ar",
+    "positioning": "100% Standalone Arabic + Multi-Language 3D Engineering, Science & Survival Storytelling Channel (Fern / Zack D. Films / Hoog aesthetic). ZERO connection to Payhip or software tools. ZERO product links. ZERO music.",
+    "bio_ar": "نشرح المستحيل من الداخل بالأبعاد الثلاثية (3D). كيف تنجو الآلات المستحيلة؟ وماذا يحدث في الأعماق واللحظات الحرجة؟ بدون موسيقى — صوت ومؤثرات فيزيائية واقعية فقط.",
+    "strict_rules": {
+      "product_ads_percent": 0,
+      "music_percent": 0,
+      "allowed_audio": "Human/Neural Voiceover + Non-Musical Physical Acoustic Foley SFX (air whoosh, mechanical clicks, pneumatic pressure, impact shockwaves, water/wind/sonar ambience)",
+      "forbidden_languages": ["he", "iw", "he-IL"],
+      "local_owner_bandwidth_mb": 0.0
+    }
+  },
+  "animation_ai_stack_2026": [
+    {
+      "layer": "Primary 3D Engine (Active Live in Cloud)",
+      "tool": "Headless Blender 4.0 Python (`bpy` + `BLENDER_EEVEE` AgX + 4-Way Parallel GitHub Matrix)",
+      "role": "Procedural 3D exploded cross-sections, metallic/clay shaders, 3-point studio lighting, camera tracking, debris physics, and 16-sample 1280x720 3D thumbnails."
+    },
+    {
+      "layer": "Cinematic AI Video B-Roll (Included in Owner's Google AI Pro $20/mo Plan)",
+      "tool": "Google Flow + Veo 3.1 (`labs.google/fx/tools/flow` — 1,000 monthly + 50 daily credits)",
+      "role": "High-realism macro 3D shots when needed, strictly prompted with 'no music, silent or realistic mechanical foley sound effects only' and stripped/remixed through our zero-music FFmpeg Foley pipeline."
+    },
+    {
+      "layer": "AI 3D Scene Coder Workers",
+      "tool": "Qwen3-Coder / Gemini Workers (`scripts/unlimited_workers_hub.py`)",
+      "role": "Writes validated multi-shot `bpy` Python 3D scripts for each episode in the queue while Antigravity acts purely as Director & Quality Auditor."
+    },
+    {
+      "layer": "Pure Physical Foley Sound Engine",
+      "tool": "Procedural Acoustic Foley Synthesizer (`cloud_blender_3d_factory.py`)",
+      "role": "Synthesizes non-tonal aerodynamic whooshes, titanium latch clicks, broadband crash impulses, and hydrophone sonar ticks — 0% musical notes, chords, or rhythms."
+    }
+  ],
+  "standalone_episode_queue": [
+    {
+      "ep": 1,
+      "format": "Short (1080x1920) + Multi-Dub",
+      "status": "RENDERING_IN_CLOUD",
+      "title_ar": "لماذا لا ينصهر الصندوق الأسود للطائرة في حرارة 1100 درجة أو قاع المحيط؟",
+      "thumb_hook_ar": "ماذا يوجد داخل الصندوق الأسود؟"
+    },
+    {
+      "ep": 2,
+      "format": "Short (1080x1920) + Multi-Dub",
+      "status": "QUEUED",
+      "title_ar": "كيف توقف فرامل الطوارئ مصعداً يسقط من الطابق الثمانين في جزء من الثانية؟",
+      "thumb_hook_ar": "سر فرامل المصعد المستحيلة"
+    },
+    {
+      "ep": 3,
+      "format": "Short (1080x1920) + Multi-Dub",
+      "status": "QUEUED",
+      "title_ar": "ماذا يحدث داخل غواصة الأعماق عندما تتجاوز حد الانسحاق تحت ضغط المحيط؟",
+      "thumb_hook_ar": "لحظة انسحاق الغواصة 3D"
+    },
+    {
+      "ep": 4,
+      "format": "Long-Form 3D Documentary (1920x1080, 6-8 min)",
+      "status": "QUEUED",
+      "title_ar": "تشريح هندسي كامل: كيف ينجو رواد الفضاء داخل كبسولة تحترق بحرارة 1600 درجة؟",
+      "thumb_hook_ar": "درع النجاة من الغلاف الجوي"
+    },
+    {
+      "ep": 5,
+      "format": "Short (1080x1920) + Multi-Dub",
+      "status": "QUEUED",
+      "title_ar": "كيف يعمل المقعد القاذف للطيار المقاتل بسرعة تفوق الصوت دون أن يكسر عموده الفقري؟",
+      "thumb_hook_ar": "0.2 ثانية للنجاة!"
+    }
+  ]
+}
