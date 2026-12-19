@@ -1,129 +1,129 @@
 {
-  "updated_utc": "2026-12-19 05:14:09 UTC",
-  "jobs_analyzed": 171,
+  "updated_utc": "2026-12-19 12:09:11 UTC",
+  "jobs_analyzed": 167,
   "sources": {
     "remotive": 13,
-    "arbeitnow": 158
+    "arbeitnow": 154
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 66,
-      "demand_pct": 38.6
+      "count": 71,
+      "demand_pct": 42.5
     },
     {
       "skill": "Automation",
-      "count": 40,
-      "demand_pct": 23.4
+      "count": 30,
+      "demand_pct": 18.0
     },
     {
       "skill": "Python",
-      "count": 34,
-      "demand_pct": 19.9
-    },
-    {
-      "skill": "Docker",
-      "count": 21,
-      "demand_pct": 12.3
-    },
-    {
-      "skill": "Data Analysis",
-      "count": 21,
-      "demand_pct": 12.3
+      "count": 28,
+      "demand_pct": 16.8
     },
     {
       "skill": "CRM",
-      "count": 21,
-      "demand_pct": 12.3
-    },
-    {
-      "skill": "Agile",
-      "count": 21,
-      "demand_pct": 12.3
-    },
-    {
-      "skill": "Excel",
-      "count": 19,
-      "demand_pct": 11.1
-    },
-    {
-      "skill": "Git",
-      "count": 19,
-      "demand_pct": 11.1
+      "count": 25,
+      "demand_pct": 15.0
     },
     {
       "skill": "Customer Success",
-      "count": 16,
-      "demand_pct": 9.4
+      "count": 17,
+      "demand_pct": 10.2
+    },
+    {
+      "skill": "Data Analysis",
+      "count": 15,
+      "demand_pct": 9.0
+    },
+    {
+      "skill": "Agile",
+      "count": 15,
+      "demand_pct": 9.0
+    },
+    {
+      "skill": "Excel",
+      "count": 14,
+      "demand_pct": 8.4
     },
     {
       "skill": "SQL",
-      "count": 15,
-      "demand_pct": 8.8
+      "count": 13,
+      "demand_pct": 7.8
+    },
+    {
+      "skill": "Git",
+      "count": 13,
+      "demand_pct": 7.8
+    },
+    {
+      "skill": "Docker",
+      "count": 10,
+      "demand_pct": 6.0
     },
     {
       "skill": "AWS",
-      "count": 14,
-      "demand_pct": 8.2
-    },
-    {
-      "skill": "Linux",
-      "count": 10,
-      "demand_pct": 5.8
-    },
-    {
-      "skill": "React",
       "count": 8,
-      "demand_pct": 4.7
+      "demand_pct": 4.8
+    },
+    {
+      "skill": "TypeScript",
+      "count": 7,
+      "demand_pct": 4.2
+    },
+    {
+      "skill": "Project Management",
+      "count": 7,
+      "demand_pct": 4.2
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "Cross-Functional",
-      "count": 24
-    },
-    {
-      "phrase": "CI/CD",
-      "count": 16
+      "count": 21
     },
     {
       "phrase": "Customer Success",
+      "count": 12
+    },
+    {
+      "phrase": "Machine Learning",
       "count": 10
     },
     {
-      "phrase": "Stakeholder Management",
-      "count": 6
+      "phrase": "CI/CD",
+      "count": 9
     },
     {
       "phrase": "Project Management",
       "count": 6
     },
     {
+      "phrase": "Stakeholder Management",
+      "count": 4
+    },
+    {
       "phrase": "Data Analysis",
-      "count": 5
+      "count": 3
     },
     {
       "phrase": "GitHub Actions",
-      "count": 5
-    },
-    {
-      "phrase": "Process Optimization",
-      "count": 1
+      "count": 3
     },
     {
       "phrase": "REST API",
-      "count": 1
+      "count": 2
     },
     {
-      "phrase": "KPI Reporting",
+      "phrase": "Process Optimization",
       "count": 1
     }
   ],
   "top_categories": [
     {
       "category": "Engineering",
-      "count": 14
+      "count": 15
     },
     {
       "category": "Regional Station Management Europe",
@@ -131,19 +131,19 @@
     },
     {
       "category": "Sales",
-      "count": 8
+      "count": 13
     },
     {
       "category": "Operations",
-      "count": 7
+      "count": 8
     },
     {
-      "category": "MAIT",
-      "count": 5
+      "category": "Marketing",
+      "count": 4
     },
     {
-      "category": "Tech & Operations",
-      "count": 5
+      "category": "Consulting",
+      "count": 4
     }
   ]
 }
