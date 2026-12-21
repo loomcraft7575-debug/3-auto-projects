@@ -1,144 +1,144 @@
 {
-  "updated_utc": "2026-12-20 21:38:04 UTC",
-  "jobs_analyzed": 163,
+  "updated_utc": "2026-12-21 05:41:43 UTC",
+  "jobs_analyzed": 165,
   "sources": {
     "remotive": 14,
-    "arbeitnow": 149
+    "arbeitnow": 151
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 97,
-      "demand_pct": 59.5
+      "count": 87,
+      "demand_pct": 52.7
     },
     {
       "skill": "Automation",
-      "count": 46,
-      "demand_pct": 28.2
-    },
-    {
-      "skill": "Customer Success",
-      "count": 31,
-      "demand_pct": 19.0
-    },
-    {
-      "skill": "Data Analysis",
-      "count": 25,
-      "demand_pct": 15.3
+      "count": 44,
+      "demand_pct": 26.7
     },
     {
       "skill": "CRM",
-      "count": 25,
-      "demand_pct": 15.3
+      "count": 31,
+      "demand_pct": 18.8
     },
     {
-      "skill": "Git",
-      "count": 21,
-      "demand_pct": 12.9
-    },
-    {
-      "skill": "AWS",
-      "count": 19,
-      "demand_pct": 11.7
+      "skill": "Data Analysis",
+      "count": 27,
+      "demand_pct": 16.4
     },
     {
       "skill": "SQL",
-      "count": 19,
-      "demand_pct": 11.7
-    },
-    {
-      "skill": "Excel",
-      "count": 15,
-      "demand_pct": 9.2
+      "count": 24,
+      "demand_pct": 14.5
     },
     {
       "skill": "Python",
-      "count": 14,
-      "demand_pct": 8.6
+      "count": 23,
+      "demand_pct": 13.9
     },
     {
-      "skill": "Docker",
-      "count": 12,
-      "demand_pct": 7.4
+      "skill": "Customer Success",
+      "count": 22,
+      "demand_pct": 13.3
     },
     {
-      "skill": "Agile",
-      "count": 12,
-      "demand_pct": 7.4
+      "skill": "AWS",
+      "count": 20,
+      "demand_pct": 12.1
     },
     {
-      "skill": "Project Management",
-      "count": 9,
-      "demand_pct": 5.5
+      "skill": "Git",
+      "count": 20,
+      "demand_pct": 12.1
+    },
+    {
+      "skill": "Excel",
+      "count": 19,
+      "demand_pct": 11.5
     },
     {
       "skill": "TypeScript",
-      "count": 8,
-      "demand_pct": 4.9
+      "count": 16,
+      "demand_pct": 9.7
+    },
+    {
+      "skill": "Docker",
+      "count": 16,
+      "demand_pct": 9.7
+    },
+    {
+      "skill": "Agile",
+      "count": 15,
+      "demand_pct": 9.1
+    },
+    {
+      "skill": "React",
+      "count": 13,
+      "demand_pct": 7.9
     }
   ],
   "compound_ats_phrases": [
-    {
-      "phrase": "Customer Success",
-      "count": 23
-    },
     {
       "phrase": "Cross-Functional",
       "count": 23
     },
     {
+      "phrase": "Customer Success",
+      "count": 18
+    },
+    {
       "phrase": "CI/CD",
-      "count": 11
+      "count": 15
     },
     {
       "phrase": "Project Management",
-      "count": 8
-    },
-    {
-      "phrase": "Stakeholder Management",
-      "count": 8
+      "count": 10
     },
     {
       "phrase": "Machine Learning",
-      "count": 6
+      "count": 10
     },
     {
       "phrase": "Data Analysis",
+      "count": 5
+    },
+    {
+      "phrase": "Stakeholder Management",
       "count": 4
     },
     {
-      "phrase": "GitHub Actions",
-      "count": 3
+      "phrase": "Cloud Architecture",
+      "count": 1
     },
     {
-      "phrase": "Cloud Architecture",
-      "count": 3
+      "phrase": "Process Optimization",
+      "count": 1
     }
   ],
   "top_categories": [
     {
-      "category": "Sales",
-      "count": 13
+      "category": "Engineering",
+      "count": 18
     },
     {
-      "category": "Engineering",
-      "count": 10
+      "category": "Sales",
+      "count": 16
     },
     {
       "category": "Remote",
-      "count": 8
+      "count": 9
+    },
+    {
+      "category": "Software Development",
+      "count": 5
+    },
+    {
+      "category": "System Engineering",
+      "count": 5
     },
     {
       "category": "Operations",
-      "count": 6
-    },
-    {
-      "category": "Media Management & Delivery",
-      "count": 6
-    },
-    {
-      "category": "Strategy",
       "count": 5
     }
   ]
