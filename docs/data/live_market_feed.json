@@ -1,144 +1,148 @@
 {
-  "updated_utc": "2026-12-21 15:23:30 UTC",
-  "jobs_analyzed": 164,
+  "updated_utc": "2026-12-22 00:37:21 UTC",
+  "jobs_analyzed": 159,
   "sources": {
     "remotive": 13,
-    "arbeitnow": 151
+    "arbeitnow": 146
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 63,
-      "demand_pct": 38.4
+      "count": 68,
+      "demand_pct": 42.8
     },
     {
       "skill": "Automation",
-      "count": 43,
-      "demand_pct": 26.2
-    },
-    {
-      "skill": "CRM",
-      "count": 28,
-      "demand_pct": 17.1
-    },
-    {
-      "skill": "Excel",
-      "count": 24,
-      "demand_pct": 14.6
-    },
-    {
-      "skill": "Data Analysis",
-      "count": 22,
-      "demand_pct": 13.4
+      "count": 42,
+      "demand_pct": 26.4
     },
     {
       "skill": "Python",
-      "count": 18,
-      "demand_pct": 11.0
+      "count": 24,
+      "demand_pct": 15.1
+    },
+    {
+      "skill": "Excel",
+      "count": 23,
+      "demand_pct": 14.5
     },
     {
       "skill": "SQL",
-      "count": 17,
-      "demand_pct": 10.4
+      "count": 20,
+      "demand_pct": 12.6
+    },
+    {
+      "skill": "Data Analysis",
+      "count": 19,
+      "demand_pct": 11.9
+    },
+    {
+      "skill": "Customer Success",
+      "count": 15,
+      "demand_pct": 9.4
     },
     {
       "skill": "Docker",
       "count": 14,
-      "demand_pct": 8.5
+      "demand_pct": 8.8
     },
     {
-      "skill": "Customer Success",
+      "skill": "CRM",
       "count": 14,
-      "demand_pct": 8.5
+      "demand_pct": 8.8
     },
     {
       "skill": "AWS",
-      "count": 13,
-      "demand_pct": 7.9
-    },
-    {
-      "skill": "Git",
-      "count": 13,
-      "demand_pct": 7.9
+      "count": 12,
+      "demand_pct": 7.5
     },
     {
       "skill": "Agile",
-      "count": 12,
-      "demand_pct": 7.3
+      "count": 11,
+      "demand_pct": 6.9
     },
     {
-      "skill": "TypeScript",
-      "count": 10,
-      "demand_pct": 6.1
+      "skill": "Linux",
+      "count": 9,
+      "demand_pct": 5.7
     },
     {
-      "skill": "React",
+      "skill": "Git",
       "count": 8,
-      "demand_pct": 4.9
+      "demand_pct": 5.0
+    },
+    {
+      "skill": "Project Management",
+      "count": 7,
+      "demand_pct": 4.4
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "Cross-Functional",
-      "count": 23
+      "count": 14
     },
     {
-      "phrase": "Stakeholder Management",
-      "count": 12
+      "phrase": "CI/CD",
+      "count": 10
     },
     {
       "phrase": "Customer Success",
       "count": 9
     },
     {
-      "phrase": "Project Management",
-      "count": 8
-    },
-    {
       "phrase": "Machine Learning",
       "count": 8
     },
     {
-      "phrase": "CI/CD",
-      "count": 8
-    },
-    {
-      "phrase": "Data Analysis",
-      "count": 5
-    },
-    {
-      "phrase": "GitHub Actions",
-      "count": 1
+      "phrase": "Project Management",
+      "count": 7
     },
     {
       "phrase": "Cloud Architecture",
+      "count": 4
+    },
+    {
+      "phrase": "Data Analysis",
+      "count": 3
+    },
+    {
+      "phrase": "Stakeholder Management",
+      "count": 3
+    },
+    {
+      "phrase": "KPI Reporting",
+      "count": 1
+    },
+    {
+      "phrase": "GitHub Actions",
       "count": 1
     }
   ],
   "top_categories": [
     {
-      "category": "Software Development",
-      "count": 9
+      "category": "Remote",
+      "count": 10
     },
     {
-      "category": "Management",
-      "count": 9
-    },
-    {
-      "category": "CEO Office",
+      "category": "Sales",
       "count": 8
     },
     {
-      "category": "Customer Service",
-      "count": 7
+      "category": "Software Development",
+      "count": 6
     },
     {
-      "category": "Remote",
-      "count": 7
+      "category": "Customer Service",
+      "count": 6
     },
     {
       "category": "Engineering",
+      "count": 6
+    },
+    {
+      "category": "TaxOps",
       "count": 6
     }
   ]
