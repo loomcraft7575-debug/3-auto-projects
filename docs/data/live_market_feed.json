@@ -1,145 +1,145 @@
 {
-  "updated_utc": "2026-12-24 06:06:12 UTC",
-  "jobs_analyzed": 167,
+  "updated_utc": "2026-12-24 13:54:55 UTC",
+  "jobs_analyzed": 171,
   "sources": {
     "remotive": 12,
-    "arbeitnow": 155
+    "arbeitnow": 159
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 103,
-      "demand_pct": 61.7
+      "count": 107,
+      "demand_pct": 62.6
     },
     {
       "skill": "Automation",
-      "count": 51,
-      "demand_pct": 30.5
+      "count": 48,
+      "demand_pct": 28.1
     },
     {
       "skill": "Python",
-      "count": 40,
-      "demand_pct": 24.0
+      "count": 34,
+      "demand_pct": 19.9
     },
     {
       "skill": "Data Analysis",
-      "count": 29,
-      "demand_pct": 17.4
-    },
-    {
-      "skill": "Customer Success",
-      "count": 26,
-      "demand_pct": 15.6
-    },
-    {
-      "skill": "Git",
-      "count": 22,
-      "demand_pct": 13.2
-    },
-    {
-      "skill": "CRM",
-      "count": 22,
-      "demand_pct": 13.2
+      "count": 31,
+      "demand_pct": 18.1
     },
     {
       "skill": "SQL",
+      "count": 22,
+      "demand_pct": 12.9
+    },
+    {
+      "skill": "Customer Success",
       "count": 21,
-      "demand_pct": 12.6
-    },
-    {
-      "skill": "Docker",
-      "count": 18,
-      "demand_pct": 10.8
-    },
-    {
-      "skill": "AWS",
-      "count": 16,
-      "demand_pct": 9.6
-    },
-    {
-      "skill": "TypeScript",
-      "count": 15,
-      "demand_pct": 9.0
+      "demand_pct": 12.3
     },
     {
       "skill": "Excel",
-      "count": 15,
-      "demand_pct": 9.0
+      "count": 20,
+      "demand_pct": 11.7
     },
     {
-      "skill": "React",
-      "count": 11,
-      "demand_pct": 6.6
+      "skill": "CRM",
+      "count": 19,
+      "demand_pct": 11.1
     },
     {
       "skill": "Agile",
-      "count": 11,
-      "demand_pct": 6.6
+      "count": 18,
+      "demand_pct": 10.5
+    },
+    {
+      "skill": "Git",
+      "count": 15,
+      "demand_pct": 8.8
+    },
+    {
+      "skill": "TypeScript",
+      "count": 14,
+      "demand_pct": 8.2
+    },
+    {
+      "skill": "React",
+      "count": 13,
+      "demand_pct": 7.6
+    },
+    {
+      "skill": "AWS",
+      "count": 13,
+      "demand_pct": 7.6
+    },
+    {
+      "skill": "Docker",
+      "count": 10,
+      "demand_pct": 5.8
     }
   ],
   "compound_ats_phrases": [
     {
-      "phrase": "Customer Success",
-      "count": 22
+      "phrase": "CI/CD",
+      "count": 16
     },
     {
       "phrase": "Cross-Functional",
-      "count": 20
+      "count": 15
     },
     {
       "phrase": "Machine Learning",
-      "count": 14
-    },
-    {
-      "phrase": "CI/CD",
       "count": 13
     },
     {
-      "phrase": "Data Analysis",
-      "count": 7
+      "phrase": "Customer Success",
+      "count": 13
     },
     {
       "phrase": "Stakeholder Management",
       "count": 7
     },
     {
-      "phrase": "Project Management",
-      "count": 4
+      "phrase": "Data Analysis",
+      "count": 6
     },
     {
-      "phrase": "GitHub Actions",
-      "count": 2
+      "phrase": "Project Management",
+      "count": 5
     },
     {
       "phrase": "Process Optimization",
+      "count": 2
+    },
+    {
+      "phrase": "GitHub Actions",
       "count": 1
     }
   ],
   "top_categories": [
     {
+      "category": "Engineering",
+      "count": 20
+    },
+    {
+      "category": "Marketing",
+      "count": 10
+    },
+    {
+      "category": "Commercial",
+      "count": 9
+    },
+    {
+      "category": "Operations",
+      "count": 8
+    },
+    {
       "category": "Ground Systems",
       "count": 8
     },
     {
-      "category": "Software Development",
-      "count": 6
-    },
-    {
-      "category": "AI & Data Transformation",
-      "count": 6
-    },
-    {
-      "category": "Remote",
-      "count": 5
-    },
-    {
-      "category": "Operations",
-      "count": 5
-    },
-    {
-      "category": "Marketing",
-      "count": 4
+      "category": "Finance",
+      "count": 7
     }
   ]
 }

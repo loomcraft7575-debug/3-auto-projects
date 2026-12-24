@@ -1,7 +1,7 @@
 {
   "system_name": "غرفة قيادة عجلة المشاريع الأربعة المتوازية (4-Project Flywheel & 5-Agent 24/7 HQ)",
-  "cycle_number": 26,
-  "updated_utc": "2026-12-24 06:06:18 UTC",
+  "cycle_number": 27,
+  "updated_utc": "2026-12-24 13:55:01 UTC",
   "technical_score": 100,
   "distribution_score": 75,
   "audit_score": 87,
@@ -126,24 +126,24 @@
       "created_at": "2026-12-14"
     },
     {
+      "title": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
+      "url": "https://keen.cloud",
+      "created_at": "2026-11-30"
+    },
+    {
+      "title": "Show HN: Zeus – Claude Code for AI voice agents",
+      "url": "https://thunderphone.com/blog/introducing-zeus",
+      "created_at": "2026-11-20"
+    },
+    {
+      "title": "Show HN: Zigzag, a native Mac browser for people leaving Arc",
+      "url": "https://github.com/ZigaoWang/zigzag",
+      "created_at": "2026-11-14"
+    },
+    {
       "title": "Show HN: I built Knemora – An Open-source AI Second brain",
       "url": "https://github.com/federicolaterra/knemora",
       "created_at": "2026-11-03"
-    },
-    {
-      "title": "Launch HN: Screenpipe (YC S26) – Record how you work and turn that into agents",
-      "url": "https://news.ycombinator.com/item?id=49024620",
-      "created_at": "2026-07-23"
-    },
-    {
-      "title": "Show HN: Build Rules for Claude Code, Cursor, and Codex",
-      "url": "https://kastra.ai/",
-      "created_at": "2026-07-13"
-    },
-    {
-      "title": "Show HN: Claude Code for Customer Support",
-      "url": "https://news.ycombinator.com/item?id=48243325",
-      "created_at": "2026-05-23"
     }
   ],
   "agents": [
@@ -154,9 +154,9 @@
       "color": "#38bdf8",
       "project_owned": "إدارة وتشغيل المشاريع الـ 4 معاً في نفس الوقت (Flywheel)",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-24 06:06:18 UTC",
+      "updated_utc": "2026-12-24 13:55:01 UTC",
       "llm_live": false,
-      "thinking_trace": "الدورة المتوازية #26: وحدت العمل عبر المشاريع الـ 4 في عجلة واحدة متزامنة بدلاً من جزر منفصلة: (1) استوديو الشركات يضم الآن 22 شركة حقيقية موثقة بالهاتف (18 منها في أسواق PayPal الدولارية العالمية)، (2) استوديو المطورين و(3) محرك التوظيف مربوطان بـ 3 مستودعات بحث مفتوحة و10 صفحة SEO، و(4) استوديو اليوتيوب يضم 0 حلقات عربية جاهزة بـ 0 مسار دبلجة عالمي تصب المشاهدات مباشرة في متجر Payhip.",
+      "thinking_trace": "الدورة المتوازية #27: وحدت العمل عبر المشاريع الـ 4 في عجلة واحدة متزامنة بدلاً من جزر منفصلة: (1) استوديو الشركات يضم الآن 22 شركة حقيقية موثقة بالهاتف (18 منها في أسواق PayPal الدولارية العالمية)، (2) استوديو المطورين و(3) محرك التوظيف مربوطان بـ 3 مستودعات بحث مفتوحة و10 صفحة SEO، و(4) استوديو اليوتيوب يضم 0 حلقات عربية جاهزة بـ 0 مسار دبلجة عالمي تصب المشاهدات مباشرة في متجر Payhip.",
       "self_critique": "التركيز الفوري الآن على رفع الحلقات الـ 3 المنتجة إلى قناة اليوتيوب وتفعيل إرسال عروض الهدية المجانية للشركات الدولارية والمحلية بالتوازي.",
       "action_executed": "تزامن المشاريع الأربعة + ربط كل حلقة يوتيوب بقمع مبيعات محدد ($0 ← $7 ترقية تلقائية، و$9، و$20 مع كوبون LAUNCH20)."
     },
@@ -167,7 +167,7 @@
       "color": "#f43f5e",
       "project_owned": "التدقيق الصارم على الكود + قنوات جلب العملاء + حظر اللغة العبرية",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-24 06:06:18 UTC",
+      "updated_utc": "2026-12-24 13:55:01 UTC",
       "llm_live": false,
       "thinking_trace": "ألغيت تقييم الـ 100% المجامِل وفصلت الفحص إلى مؤشرين حقيقيين: الجاهزية التقنية (100/100) وجاهزية الوصول للعملاء (75/100). تحققت من سلامة الحزم الأربع على Payhip، وتحققت من خلو جميع الـ 0 مسار دبلجة صوتي في استوديو اليوتيوب من اللغة العبرية بنسبة 100%.",
       "self_critique": "جميع البوابات، الحزم، المستودعات الثلاثة، وحلقات اليوتيوب الثلاث اجتازت الفحص بلا أي خرق.",
@@ -180,7 +180,7 @@
       "color": "#10b981",
       "project_owned": "صيد شركات بلا مواقع في أسواق PayPal العالمية + الأسواق العربية",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-24 06:06:18 UTC",
+      "updated_utc": "2026-12-24 13:55:01 UTC",
       "llm_live": false,
       "thinking_trace": "أصلحت خطأ الاقتصار على 5 عيادات محلية فقط؛ وسّعت الصيد ليشمل أسواق الدفع الفوري بـ PayPal/Visa بالدولار (دبي، لندن، تورونتو، أوستن، ميامي) بجانب الرياض والقاهرة والإسكندرية. إجمالي الشركات الحقيقية الموثقة: 22 شركة (3 منها ببريد إلكتروني مباشر + أرقام الهاتف).",
       "self_critique": "العميل الدولي يدفع 20$ فوراً ببطاقته عبر Payhip إذا رأى معاينة إنجليزية نظيفة باسم شركته، بينما العميل المحلي يفضل خيار PayPal أو InstaPay.",
@@ -193,7 +193,7 @@
       "color": "#a855f7",
       "project_owned": "المستودعات المفتوحة الـ 3 + IndexNow + llms.txt + صفحات البحث",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-24 06:06:18 UTC",
+      "updated_utc": "2026-12-24 13:55:01 UTC",
       "llm_live": false,
       "thinking_trace": "رفعت التغطية البحثية المجانية إلى 3 مستودعات عامة على GitHub تغطي المشاريع الثلاثة بـ 42 وسم بحث نشط، ووسّعت مكتبة الأدلة إلى 10 صفحات HTML مستقلة مع ملف llms.txt لمحركات بحث الذكاء الاصطناعي، وأرسلت 16 رابطاً لبروتوكول الفهرسة الفورية IndexNow.",
       "self_critique": "الجمع بين زيارات بحث GitHub + فهرسة IndexNow (Bing / ChatGPT Search) + فيديوهات يوتيوب يضمن تدفق زوار مجاني مستمر.",
@@ -206,9 +206,9 @@
       "color": "#f59e0b",
       "project_owned": "ربط قناة اليوتيوب العربية والمدبلجة بقمع مبيعات Payhip",
       "status": "ONLINE • 24/7 ACTIVE",
-      "updated_utc": "2026-12-24 06:06:18 UTC",
+      "updated_utc": "2026-12-24 13:55:01 UTC",
       "llm_live": false,
-      "thinking_trace": "طبقت معادلة القنوات الأعلى ربحاً: بدلاً من انتظار شروط أدسنس وحدها، صممت 0 حلقات يوتيوب عربية مدبلجة إلى لغات العالم الكبرى (صفر عبرية) بثمنيل عالي النقر (CTR)، حيث تحل كل حلقة مشكلة حادة وترسل المشاهد لقمع الخطوتين على Payhip (تحميل القالب المجاني 0$ ← عرض الترقية التلقائي بخصم 20%!). أعلى مهارات السوق اليوم: AI, Automation, Python, Data Analysis, Customer Success, Git.",
+      "thinking_trace": "طبقت معادلة القنوات الأعلى ربحاً: بدلاً من انتظار شروط أدسنس وحدها، صممت 0 حلقات يوتيوب عربية مدبلجة إلى لغات العالم الكبرى (صفر عبرية) بثمنيل عالي النقر (CTR)، حيث تحل كل حلقة مشكلة حادة وترسل المشاهد لقمع الخطوتين على Payhip (تحميل القالب المجاني 0$ ← عرض الترقية التلقائي بخصم 20%!). أعلى مهارات السوق اليوم: AI, Automation, Python, Data Analysis, SQL, Customer Success.",
       "self_critique": "توجيه مشاهد Shorts مباشرة لمنتج مجاني 0$ يرفع التحويل إلى 10-15%، ثم يتكفل الـ Cross-Sell التلقائي على Payhip بالبيع.",
       "action_executed": "اعتماد جهوزية 0 حلقات يوتيوب كاملة مع الصور المصغرة وصناديق الوصف التسويقية المربوطة بـ LAUNCH20."
     }
