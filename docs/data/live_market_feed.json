@@ -1,145 +1,145 @@
 {
-  "updated_utc": "2026-12-24 22:56:15 UTC",
-  "jobs_analyzed": 164,
+  "updated_utc": "2026-12-25 06:00:30 UTC",
+  "jobs_analyzed": 167,
   "sources": {
     "remotive": 12,
-    "arbeitnow": 152
+    "arbeitnow": 155
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 95,
-      "demand_pct": 57.9
+      "count": 93,
+      "demand_pct": 55.7
     },
     {
       "skill": "Automation",
-      "count": 40,
-      "demand_pct": 24.4
-    },
-    {
-      "skill": "Python",
-      "count": 28,
-      "demand_pct": 17.1
-    },
-    {
-      "skill": "Data Analysis",
-      "count": 28,
-      "demand_pct": 17.1
-    },
-    {
-      "skill": "SQL",
-      "count": 20,
-      "demand_pct": 12.2
-    },
-    {
-      "skill": "Git",
-      "count": 18,
-      "demand_pct": 11.0
-    },
-    {
-      "skill": "CRM",
-      "count": 18,
-      "demand_pct": 11.0
-    },
-    {
-      "skill": "Excel",
-      "count": 17,
-      "demand_pct": 10.4
-    },
-    {
-      "skill": "Agile",
-      "count": 16,
-      "demand_pct": 9.8
-    },
-    {
-      "skill": "TypeScript",
-      "count": 15,
-      "demand_pct": 9.1
+      "count": 37,
+      "demand_pct": 22.2
     },
     {
       "skill": "Customer Success",
-      "count": 15,
-      "demand_pct": 9.1
+      "count": 28,
+      "demand_pct": 16.8
     },
     {
-      "skill": "React",
+      "skill": "CRM",
+      "count": 27,
+      "demand_pct": 16.2
+    },
+    {
+      "skill": "Data Analysis",
+      "count": 25,
+      "demand_pct": 15.0
+    },
+    {
+      "skill": "Python",
+      "count": 20,
+      "demand_pct": 12.0
+    },
+    {
+      "skill": "Excel",
+      "count": 20,
+      "demand_pct": 12.0
+    },
+    {
+      "skill": "SQL",
+      "count": 18,
+      "demand_pct": 10.8
+    },
+    {
+      "skill": "Git",
+      "count": 16,
+      "demand_pct": 9.6
+    },
+    {
+      "skill": "TypeScript",
       "count": 14,
-      "demand_pct": 8.5
+      "demand_pct": 8.4
+    },
+    {
+      "skill": "Agile",
+      "count": 13,
+      "demand_pct": 7.8
     },
     {
       "skill": "AWS",
+      "count": 11,
+      "demand_pct": 6.6
+    },
+    {
+      "skill": "React",
       "count": 10,
-      "demand_pct": 6.1
+      "demand_pct": 6.0
     },
     {
       "skill": "Docker",
       "count": 9,
-      "demand_pct": 5.5
+      "demand_pct": 5.4
     }
   ],
   "compound_ats_phrases": [
+    {
+      "phrase": "Cross-Functional",
+      "count": 32
+    },
+    {
+      "phrase": "Customer Success",
+      "count": 21
+    },
     {
       "phrase": "Machine Learning",
       "count": 15
     },
     {
-      "phrase": "Cross-Functional",
-      "count": 14
-    },
-    {
-      "phrase": "CI/CD",
-      "count": 12
-    },
-    {
-      "phrase": "Customer Success",
-      "count": 8
-    },
-    {
-      "phrase": "Stakeholder Management",
+      "phrase": "Project Management",
       "count": 7
     },
     {
-      "phrase": "Project Management",
-      "count": 6
+      "phrase": "CI/CD",
+      "count": 7
     },
     {
-      "phrase": "Data Analysis",
+      "phrase": "Stakeholder Management",
       "count": 5
     },
     {
-      "phrase": "Process Optimization",
-      "count": 2
+      "phrase": "Data Analysis",
+      "count": 4
     },
     {
       "phrase": "GitHub Actions",
+      "count": 1
+    },
+    {
+      "phrase": "Process Optimization",
       "count": 1
     }
   ],
   "top_categories": [
     {
       "category": "Engineering",
-      "count": 20
+      "count": 18
     },
     {
       "category": "Sales",
-      "count": 8
+      "count": 6
+    },
+    {
+      "category": "Tech",
+      "count": 6
+    },
+    {
+      "category": "Software Development",
+      "count": 5
     },
     {
       "category": "Marketing",
-      "count": 7
+      "count": 5
     },
     {
-      "category": "Finance",
-      "count": 6
-    },
-    {
-      "category": "People",
-      "count": 6
-    },
-    {
-      "category": "Ground Systems",
-      "count": 6
+      "category": "Product",
+      "count": 5
     }
   ]
 }
