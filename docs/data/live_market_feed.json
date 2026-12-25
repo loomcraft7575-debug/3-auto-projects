@@ -1,149 +1,145 @@
 {
-  "updated_utc": "2026-12-25 13:48:16 UTC",
-  "jobs_analyzed": 170,
+  "updated_utc": "2026-12-25 22:56:22 UTC",
+  "jobs_analyzed": 160,
   "sources": {
     "remotive": 12,
-    "arbeitnow": 158
+    "arbeitnow": 148
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 95,
-      "demand_pct": 55.9
+      "count": 79,
+      "demand_pct": 49.4
     },
     {
       "skill": "Automation",
-      "count": 42,
-      "demand_pct": 24.7
-    },
-    {
-      "skill": "Customer Success",
-      "count": 29,
-      "demand_pct": 17.1
+      "count": 45,
+      "demand_pct": 28.1
     },
     {
       "skill": "Python",
-      "count": 28,
-      "demand_pct": 16.5
+      "count": 23,
+      "demand_pct": 14.4
     },
     {
       "skill": "CRM",
-      "count": 28,
-      "demand_pct": 16.5
+      "count": 20,
+      "demand_pct": 12.5
     },
     {
       "skill": "Data Analysis",
-      "count": 24,
-      "demand_pct": 14.1
+      "count": 18,
+      "demand_pct": 11.2
     },
     {
       "skill": "Excel",
-      "count": 20,
-      "demand_pct": 11.8
-    },
-    {
-      "skill": "SQL",
-      "count": 18,
+      "count": 17,
       "demand_pct": 10.6
     },
     {
-      "skill": "Git",
-      "count": 16,
-      "demand_pct": 9.4
+      "skill": "Customer Success",
+      "count": 17,
+      "demand_pct": 10.6
     },
     {
       "skill": "AWS",
-      "count": 13,
-      "demand_pct": 7.6
+      "count": 14,
+      "demand_pct": 8.8
     },
     {
-      "skill": "TypeScript",
-      "count": 12,
-      "demand_pct": 7.1
-    },
-    {
-      "skill": "Project Management",
-      "count": 11,
-      "demand_pct": 6.5
+      "skill": "Git",
+      "count": 14,
+      "demand_pct": 8.8
     },
     {
       "skill": "Docker",
-      "count": 11,
-      "demand_pct": 6.5
+      "count": 14,
+      "demand_pct": 8.8
+    },
+    {
+      "skill": "SQL",
+      "count": 12,
+      "demand_pct": 7.5
+    },
+    {
+      "skill": "Project Management",
+      "count": 9,
+      "demand_pct": 5.6
+    },
+    {
+      "skill": "Linux",
+      "count": 9,
+      "demand_pct": 5.6
     },
     {
       "skill": "React",
-      "count": 8,
-      "demand_pct": 4.7
+      "count": 6,
+      "demand_pct": 3.8
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "Cross-Functional",
-      "count": 32
+      "count": 17
     },
     {
       "phrase": "Customer Success",
-      "count": 21
-    },
-    {
-      "phrase": "Machine Learning",
-      "count": 12
-    },
-    {
-      "phrase": "Project Management",
-      "count": 10
+      "count": 14
     },
     {
       "phrase": "CI/CD",
-      "count": 7
-    },
-    {
-      "phrase": "Data Analysis",
-      "count": 5
+      "count": 11
     },
     {
       "phrase": "Stakeholder Management",
-      "count": 4
+      "count": 10
     },
     {
-      "phrase": "Process Optimization",
-      "count": 2
+      "phrase": "Project Management",
+      "count": 9
+    },
+    {
+      "phrase": "Machine Learning",
+      "count": 8
+    },
+    {
+      "phrase": "Data Analysis",
+      "count": 3
     },
     {
       "phrase": "GitHub Actions",
-      "count": 1
+      "count": 2
     },
     {
-      "phrase": "KPI Reporting",
+      "phrase": "Process Optimization",
       "count": 1
     }
   ],
   "top_categories": [
     {
-      "category": "Engineering",
-      "count": 16
+      "category": "Sales",
+      "count": 6
     },
     {
-      "category": "30 - Investment",
-      "count": 8
+      "category": "Sales Engineer",
+      "count": 6
+    },
+    {
+      "category": "Engineering",
+      "count": 6
+    },
+    {
+      "category": "Tech & Engineering",
+      "count": 6
     },
     {
       "category": "Software Development",
-      "count": 6
-    },
-    {
-      "category": "Marketing",
-      "count": 6
-    },
-    {
-      "category": "Commercial EU",
       "count": 5
     },
     {
-      "category": "Sales",
-      "count": 4
+      "category": "Customer Service",
+      "count": 5
     }
   ]
 }
