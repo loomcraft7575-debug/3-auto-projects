@@ -1,81 +1,81 @@
 {
-  "updated_utc": "2026-12-26 05:54:29 UTC",
-  "jobs_analyzed": 164,
+  "updated_utc": "2026-12-26 13:04:11 UTC",
+  "jobs_analyzed": 153,
   "sources": {
-    "remotive": 12,
-    "arbeitnow": 152
+    "remotive": 11,
+    "arbeitnow": 142
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 80,
-      "demand_pct": 48.8
+      "count": 67,
+      "demand_pct": 43.8
     },
     {
       "skill": "Automation",
-      "count": 38,
-      "demand_pct": 23.2
+      "count": 36,
+      "demand_pct": 23.5
     },
     {
       "skill": "Python",
-      "count": 24,
-      "demand_pct": 14.6
+      "count": 23,
+      "demand_pct": 15.0
     },
     {
       "skill": "CRM",
-      "count": 22,
-      "demand_pct": 13.4
+      "count": 23,
+      "demand_pct": 15.0
     },
     {
-      "skill": "Git",
-      "count": 19,
-      "demand_pct": 11.6
+      "skill": "SQL",
+      "count": 20,
+      "demand_pct": 13.1
+    },
+    {
+      "skill": "Excel",
+      "count": 20,
+      "demand_pct": 13.1
     },
     {
       "skill": "Data Analysis",
       "count": 18,
-      "demand_pct": 11.0
-    },
-    {
-      "skill": "SQL",
-      "count": 17,
-      "demand_pct": 10.4
-    },
-    {
-      "skill": "Excel",
-      "count": 17,
-      "demand_pct": 10.4
+      "demand_pct": 11.8
     },
     {
       "skill": "Customer Success",
-      "count": 17,
-      "demand_pct": 10.4
+      "count": 18,
+      "demand_pct": 11.8
     },
     {
-      "skill": "Docker",
-      "count": 11,
-      "demand_pct": 6.7
+      "skill": "Git",
+      "count": 14,
+      "demand_pct": 9.2
+    },
+    {
+      "skill": "AWS",
+      "count": 12,
+      "demand_pct": 7.8
     },
     {
       "skill": "Agile",
       "count": 11,
-      "demand_pct": 6.7
-    },
-    {
-      "skill": "AWS",
-      "count": 9,
-      "demand_pct": 5.5
+      "demand_pct": 7.2
     },
     {
       "skill": "Project Management",
-      "count": 8,
-      "demand_pct": 4.9
+      "count": 9,
+      "demand_pct": 5.9
     },
     {
-      "skill": "Linux",
+      "skill": "React",
       "count": 7,
-      "demand_pct": 4.3
+      "demand_pct": 4.6
+    },
+    {
+      "skill": "Docker",
+      "count": 7,
+      "demand_pct": 4.6
     }
   ],
   "compound_ats_phrases": [
@@ -85,60 +85,60 @@
     },
     {
       "phrase": "Customer Success",
-      "count": 14
-    },
-    {
-      "phrase": "Machine Learning",
-      "count": 9
+      "count": 15
     },
     {
       "phrase": "Project Management",
-      "count": 8
+      "count": 9
     },
     {
-      "phrase": "Stakeholder Management",
-      "count": 6
+      "phrase": "Machine Learning",
+      "count": 8
     },
     {
       "phrase": "CI/CD",
       "count": 5
     },
     {
-      "phrase": "Data Analysis",
-      "count": 3
+      "phrase": "Process Optimization",
+      "count": 4
     },
     {
-      "phrase": "Process Optimization",
-      "count": 3
+      "phrase": "Stakeholder Management",
+      "count": 4
     },
     {
       "phrase": "GitHub Actions",
       "count": 3
+    },
+    {
+      "phrase": "Data Analysis",
+      "count": 2
     }
   ],
   "top_categories": [
     {
       "category": "Engineering",
-      "count": 13
-    },
-    {
-      "category": "Sales",
       "count": 10
     },
     {
-      "category": "Sales Engineer",
-      "count": 6
+      "category": "Sales",
+      "count": 9
+    },
+    {
+      "category": "EWOR",
+      "count": 7
     },
     {
       "category": "Software Development",
-      "count": 5
-    },
-    {
-      "category": "Customer Service",
       "count": 4
     },
     {
-      "category": "Business",
+      "category": "Marketing",
+      "count": 4
+    },
+    {
+      "category": "Product",
       "count": 4
     }
   ]
