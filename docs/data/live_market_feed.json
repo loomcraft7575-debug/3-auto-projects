@@ -1,149 +1,145 @@
 {
-  "updated_utc": "2026-12-27 13:18:26 UTC",
-  "jobs_analyzed": 162,
+  "updated_utc": "2026-12-27 22:16:54 UTC",
+  "jobs_analyzed": 167,
   "sources": {
     "remotive": 11,
-    "arbeitnow": 151
+    "arbeitnow": 156
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 73,
-      "demand_pct": 45.1
+      "count": 71,
+      "demand_pct": 42.5
+    },
+    {
+      "skill": "CRM",
+      "count": 70,
+      "demand_pct": 41.9
     },
     {
       "skill": "Automation",
-      "count": 37,
-      "demand_pct": 22.8
-    },
-    {
-      "skill": "Excel",
-      "count": 30,
-      "demand_pct": 18.5
+      "count": 39,
+      "demand_pct": 23.4
     },
     {
       "skill": "Python",
       "count": 26,
-      "demand_pct": 16.0
-    },
-    {
-      "skill": "SQL",
-      "count": 26,
-      "demand_pct": 16.0
+      "demand_pct": 15.6
     },
     {
       "skill": "Data Analysis",
+      "count": 24,
+      "demand_pct": 14.4
+    },
+    {
+      "skill": "SQL",
       "count": 22,
-      "demand_pct": 13.6
-    },
-    {
-      "skill": "Git",
-      "count": 14,
-      "demand_pct": 8.6
-    },
-    {
-      "skill": "CRM",
-      "count": 14,
-      "demand_pct": 8.6
-    },
-    {
-      "skill": "Customer Success",
-      "count": 13,
-      "demand_pct": 8.0
-    },
-    {
-      "skill": "AWS",
-      "count": 12,
-      "demand_pct": 7.4
-    },
-    {
-      "skill": "Linux",
-      "count": 12,
-      "demand_pct": 7.4
-    },
-    {
-      "skill": "Project Management",
-      "count": 10,
-      "demand_pct": 6.2
+      "demand_pct": 13.2
     },
     {
       "skill": "Docker",
-      "count": 10,
-      "demand_pct": 6.2
+      "count": 19,
+      "demand_pct": 11.4
     },
     {
-      "skill": "TypeScript",
+      "skill": "Customer Success",
+      "count": 18,
+      "demand_pct": 10.8
+    },
+    {
+      "skill": "Git",
+      "count": 16,
+      "demand_pct": 9.6
+    },
+    {
+      "skill": "AWS",
+      "count": 14,
+      "demand_pct": 8.4
+    },
+    {
+      "skill": "Project Management",
+      "count": 12,
+      "demand_pct": 7.2
+    },
+    {
+      "skill": "Excel",
+      "count": 12,
+      "demand_pct": 7.2
+    },
+    {
+      "skill": "React",
+      "count": 8,
+      "demand_pct": 4.8
+    },
+    {
+      "skill": "Agile",
       "count": 7,
-      "demand_pct": 4.3
+      "demand_pct": 4.2
     }
   ],
   "compound_ats_phrases": [
     {
+      "phrase": "CI/CD",
+      "count": 13
+    },
+    {
       "phrase": "Cross-Functional",
-      "count": 20
+      "count": 13
+    },
+    {
+      "phrase": "Machine Learning",
+      "count": 12
+    },
+    {
+      "phrase": "Customer Success",
+      "count": 12
+    },
+    {
+      "phrase": "Stakeholder Management",
+      "count": 11
     },
     {
       "phrase": "Project Management",
       "count": 10
     },
     {
-      "phrase": "Customer Success",
-      "count": 10
-    },
-    {
-      "phrase": "Machine Learning",
-      "count": 8
-    },
-    {
-      "phrase": "CI/CD",
-      "count": 8
-    },
-    {
       "phrase": "Data Analysis",
-      "count": 4
-    },
-    {
-      "phrase": "Stakeholder Management",
-      "count": 3
+      "count": 6
     },
     {
       "phrase": "GitHub Actions",
-      "count": 2
+      "count": 3
     },
     {
       "phrase": "Process Optimization",
-      "count": 2
-    },
-    {
-      "phrase": "REST API",
       "count": 1
     }
   ],
   "top_categories": [
     {
       "category": "Engineering",
-      "count": 15
+      "count": 11
     },
     {
-      "category": "Production",
-      "count": 7
+      "category": "Sales",
+      "count": 9
+    },
+    {
+      "category": "HCM",
+      "count": 9
     },
     {
       "category": "Finance",
-      "count": 6
+      "count": 7
     },
     {
-      "category": "Antitrust & Competition Economics",
-      "count": 4
+      "category": "Value Engineering",
+      "count": 7
     },
     {
-      "category": "Software",
-      "count": 4
-    },
-    {
-      "category": "Customer Cluster Defense & Public Security",
-      "count": 4
+      "category": "AMS",
+      "count": 5
     }
   ]
 }
