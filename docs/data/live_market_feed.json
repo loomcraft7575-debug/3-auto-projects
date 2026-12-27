@@ -1,51 +1,41 @@
 {
-  "updated_utc": "2026-12-27 05:46:21 UTC",
-  "jobs_analyzed": 163,
+  "updated_utc": "2026-12-27 13:18:26 UTC",
+  "jobs_analyzed": 162,
   "sources": {
     "remotive": 11,
-    "arbeitnow": 152
+    "arbeitnow": 151
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 80,
-      "demand_pct": 49.1
+      "count": 73,
+      "demand_pct": 45.1
     },
     {
       "skill": "Automation",
-      "count": 38,
-      "demand_pct": 23.3
-    },
-    {
-      "skill": "Python",
-      "count": 28,
-      "demand_pct": 17.2
+      "count": 37,
+      "demand_pct": 22.8
     },
     {
       "skill": "Excel",
-      "count": 28,
-      "demand_pct": 17.2
+      "count": 30,
+      "demand_pct": 18.5
     },
     {
-      "skill": "Data Analysis",
-      "count": 24,
-      "demand_pct": 14.7
+      "skill": "Python",
+      "count": 26,
+      "demand_pct": 16.0
     },
     {
       "skill": "SQL",
-      "count": 23,
-      "demand_pct": 14.1
+      "count": 26,
+      "demand_pct": 16.0
     },
     {
-      "skill": "CRM",
-      "count": 21,
-      "demand_pct": 12.9
-    },
-    {
-      "skill": "Customer Success",
-      "count": 19,
-      "demand_pct": 11.7
+      "skill": "Data Analysis",
+      "count": 22,
+      "demand_pct": 13.6
     },
     {
       "skill": "Git",
@@ -53,59 +43,65 @@
       "demand_pct": 8.6
     },
     {
+      "skill": "CRM",
+      "count": 14,
+      "demand_pct": 8.6
+    },
+    {
+      "skill": "Customer Success",
+      "count": 13,
+      "demand_pct": 8.0
+    },
+    {
+      "skill": "AWS",
+      "count": 12,
+      "demand_pct": 7.4
+    },
+    {
       "skill": "Linux",
-      "count": 11,
-      "demand_pct": 6.7
+      "count": 12,
+      "demand_pct": 7.4
+    },
+    {
+      "skill": "Project Management",
+      "count": 10,
+      "demand_pct": 6.2
     },
     {
       "skill": "Docker",
       "count": 10,
-      "demand_pct": 6.1
-    },
-    {
-      "skill": "AWS",
-      "count": 9,
-      "demand_pct": 5.5
-    },
-    {
-      "skill": "Agile",
-      "count": 9,
-      "demand_pct": 5.5
+      "demand_pct": 6.2
     },
     {
       "skill": "TypeScript",
-      "count": 8,
-      "demand_pct": 4.9
+      "count": 7,
+      "demand_pct": 4.3
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "Cross-Functional",
-      "count": 23
-    },
-    {
-      "phrase": "Customer Success",
-      "count": 15
-    },
-    {
-      "phrase": "Machine Learning",
-      "count": 10
-    },
-    {
-      "phrase": "CI/CD",
-      "count": 10
+      "count": 20
     },
     {
       "phrase": "Project Management",
-      "count": 5
+      "count": 10
+    },
+    {
+      "phrase": "Customer Success",
+      "count": 10
+    },
+    {
+      "phrase": "Machine Learning",
+      "count": 8
+    },
+    {
+      "phrase": "CI/CD",
+      "count": 8
     },
     {
       "phrase": "Data Analysis",
-      "count": 5
-    },
-    {
-      "phrase": "Process Optimization",
-      "count": 3
+      "count": 4
     },
     {
       "phrase": "Stakeholder Management",
@@ -113,7 +109,11 @@
     },
     {
       "phrase": "GitHub Actions",
-      "count": 1
+      "count": 2
+    },
+    {
+      "phrase": "Process Optimization",
+      "count": 2
     },
     {
       "phrase": "REST API",
@@ -123,26 +123,26 @@
   "top_categories": [
     {
       "category": "Engineering",
-      "count": 14
+      "count": 15
     },
     {
-      "category": "Sales",
+      "category": "Production",
       "count": 7
     },
     {
       "category": "Finance",
-      "count": 5
+      "count": 6
     },
     {
-      "category": "Marketing",
-      "count": 5
-    },
-    {
-      "category": "Customer Cluster Defense & Public Security",
+      "category": "Antitrust & Competition Economics",
       "count": 4
     },
     {
-      "category": "Product",
+      "category": "Software",
+      "count": 4
+    },
+    {
+      "category": "Customer Cluster Defense & Public Security",
       "count": 4
     }
   ]
