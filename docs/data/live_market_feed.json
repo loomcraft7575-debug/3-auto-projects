@@ -1,145 +1,141 @@
 {
-  "updated_utc": "2026-12-28 06:35:29 UTC",
-  "jobs_analyzed": 166,
+  "updated_utc": "2026-12-28 22:29:00 UTC",
+  "jobs_analyzed": 160,
   "sources": {
-    "remotive": 11,
-    "arbeitnow": 155
+    "remotive": 10,
+    "arbeitnow": 150
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 97,
-      "demand_pct": 58.4
+      "count": 66,
+      "demand_pct": 41.2
     },
     {
       "skill": "Automation",
-      "count": 56,
-      "demand_pct": 33.7
-    },
-    {
-      "skill": "CRM",
-      "count": 47,
-      "demand_pct": 28.3
+      "count": 35,
+      "demand_pct": 21.9
     },
     {
       "skill": "Python",
-      "count": 36,
-      "demand_pct": 21.7
+      "count": 24,
+      "demand_pct": 15.0
     },
     {
       "skill": "Data Analysis",
-      "count": 31,
-      "demand_pct": 18.7
-    },
-    {
-      "skill": "SQL",
-      "count": 21,
-      "demand_pct": 12.7
-    },
-    {
-      "skill": "Customer Success",
-      "count": 20,
-      "demand_pct": 12.0
-    },
-    {
-      "skill": "Docker",
-      "count": 19,
-      "demand_pct": 11.4
+      "count": 22,
+      "demand_pct": 13.8
     },
     {
       "skill": "Git",
-      "count": 18,
-      "demand_pct": 10.8
+      "count": 20,
+      "demand_pct": 12.5
     },
     {
-      "skill": "AWS",
-      "count": 17,
-      "demand_pct": 10.2
-    },
-    {
-      "skill": "Agile",
-      "count": 16,
-      "demand_pct": 9.6
+      "skill": "CRM",
+      "count": 20,
+      "demand_pct": 12.5
     },
     {
       "skill": "Excel",
+      "count": 19,
+      "demand_pct": 11.9
+    },
+    {
+      "skill": "SQL",
       "count": 15,
-      "demand_pct": 9.0
+      "demand_pct": 9.4
+    },
+    {
+      "skill": "Customer Success",
+      "count": 15,
+      "demand_pct": 9.4
+    },
+    {
+      "skill": "AWS",
+      "count": 10,
+      "demand_pct": 6.2
+    },
+    {
+      "skill": "Docker",
+      "count": 9,
+      "demand_pct": 5.6
+    },
+    {
+      "skill": "Agile",
+      "count": 9,
+      "demand_pct": 5.6
+    },
+    {
+      "skill": "TypeScript",
+      "count": 8,
+      "demand_pct": 5.0
     },
     {
       "skill": "Project Management",
-      "count": 11,
-      "demand_pct": 6.6
-    },
-    {
-      "skill": "React",
-      "count": 10,
-      "demand_pct": 6.0
+      "count": 8,
+      "demand_pct": 5.0
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "Cross-Functional",
-      "count": 21
-    },
-    {
-      "phrase": "Machine Learning",
-      "count": 16
+      "count": 18
     },
     {
       "phrase": "CI/CD",
-      "count": 15
+      "count": 10
     },
     {
       "phrase": "Customer Success",
-      "count": 14
-    },
-    {
-      "phrase": "Stakeholder Management",
-      "count": 11
-    },
-    {
-      "phrase": "Project Management",
-      "count": 9
+      "count": 8
     },
     {
       "phrase": "Data Analysis",
       "count": 7
     },
     {
+      "phrase": "Project Management",
+      "count": 4
+    },
+    {
+      "phrase": "Machine Learning",
+      "count": 3
+    },
+    {
       "phrase": "GitHub Actions",
       "count": 3
     },
     {
-      "phrase": "Process Optimization",
-      "count": 1
+      "phrase": "Stakeholder Management",
+      "count": 2
     }
   ],
   "top_categories": [
     {
-      "category": "Sales",
-      "count": 13
+      "category": "Online Marketing",
+      "count": 9
     },
     {
-      "category": "Engineering",
-      "count": 11
-    },
-    {
-      "category": "Finance",
-      "count": 7
-    },
-    {
-      "category": "Value Engineering",
-      "count": 7
+      "category": "Social Media Manager",
+      "count": 8
     },
     {
       "category": "Remote",
-      "count": 4
+      "count": 7
     },
     {
-      "category": "Customer Cluster Defense & Public Security",
-      "count": 4
+      "category": "Marketing",
+      "count": 6
+    },
+    {
+      "category": "Sales",
+      "count": 6
+    },
+    {
+      "category": "Engineering & Product",
+      "count": 6
     }
   ]
 }
