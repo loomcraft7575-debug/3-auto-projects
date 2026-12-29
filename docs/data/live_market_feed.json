@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28 22:29:00 UTC",
+  "updated_utc": "2026-12-29 07:08:33 UTC",
   "jobs_analyzed": 160,
   "sources": {
     "remotive": 10,
@@ -9,18 +9,28 @@
   "top_skills": [
     {
       "skill": "AI",
-      "count": 66,
-      "demand_pct": 41.2
+      "count": 69,
+      "demand_pct": 43.1
     },
     {
       "skill": "Automation",
-      "count": 35,
-      "demand_pct": 21.9
+      "count": 36,
+      "demand_pct": 22.5
     },
     {
       "skill": "Python",
-      "count": 24,
-      "demand_pct": 15.0
+      "count": 31,
+      "demand_pct": 19.4
+    },
+    {
+      "skill": "CRM",
+      "count": 25,
+      "demand_pct": 15.6
+    },
+    {
+      "skill": "Excel",
+      "count": 22,
+      "demand_pct": 13.8
     },
     {
       "skill": "Data Analysis",
@@ -28,29 +38,24 @@
       "demand_pct": 13.8
     },
     {
-      "skill": "Git",
-      "count": 20,
-      "demand_pct": 12.5
-    },
-    {
-      "skill": "CRM",
-      "count": 20,
-      "demand_pct": 12.5
-    },
-    {
-      "skill": "Excel",
+      "skill": "Customer Success",
       "count": 19,
       "demand_pct": 11.9
     },
     {
       "skill": "SQL",
-      "count": 15,
-      "demand_pct": 9.4
+      "count": 18,
+      "demand_pct": 11.2
     },
     {
-      "skill": "Customer Success",
-      "count": 15,
-      "demand_pct": 9.4
+      "skill": "Git",
+      "count": 14,
+      "demand_pct": 8.8
+    },
+    {
+      "skill": "Docker",
+      "count": 12,
+      "demand_pct": 7.5
     },
     {
       "skill": "AWS",
@@ -58,79 +63,74 @@
       "demand_pct": 6.2
     },
     {
-      "skill": "Docker",
+      "skill": "Project Management",
       "count": 9,
       "demand_pct": 5.6
     },
     {
-      "skill": "Agile",
-      "count": 9,
-      "demand_pct": 5.6
+      "skill": "React",
+      "count": 7,
+      "demand_pct": 4.4
     },
     {
       "skill": "TypeScript",
-      "count": 8,
-      "demand_pct": 5.0
-    },
-    {
-      "skill": "Project Management",
-      "count": 8,
-      "demand_pct": 5.0
+      "count": 7,
+      "demand_pct": 4.4
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "Cross-Functional",
-      "count": 18
-    },
-    {
-      "phrase": "CI/CD",
-      "count": 10
+      "count": 22
     },
     {
       "phrase": "Customer Success",
-      "count": 8
+      "count": 12
     },
     {
-      "phrase": "Data Analysis",
+      "phrase": "CI/CD",
+      "count": 9
+    },
+    {
+      "phrase": "Machine Learning",
       "count": 7
     },
     {
       "phrase": "Project Management",
+      "count": 6
+    },
+    {
+      "phrase": "Data Analysis",
       "count": 4
     },
     {
-      "phrase": "Machine Learning",
+      "phrase": "Stakeholder Management",
       "count": 3
     },
     {
       "phrase": "GitHub Actions",
-      "count": 3
-    },
-    {
-      "phrase": "Stakeholder Management",
-      "count": 2
+      "count": 1
     }
   ],
   "top_categories": [
     {
-      "category": "Online Marketing",
+      "category": "Installation PV",
+      "count": 11
+    },
+    {
+      "category": "Sales",
       "count": 9
     },
     {
-      "category": "Social Media Manager",
+      "category": "Engineering",
+      "count": 9
+    },
+    {
+      "category": "Online Marketing",
       "count": 8
     },
     {
       "category": "Remote",
-      "count": 7
-    },
-    {
-      "category": "Marketing",
-      "count": 6
-    },
-    {
-      "category": "Sales",
       "count": 6
     },
     {
