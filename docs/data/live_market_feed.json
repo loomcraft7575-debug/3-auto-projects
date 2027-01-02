@@ -1,136 +1,144 @@
 {
-  "updated_utc": "2027-01-02 06:17:03 UTC",
-  "jobs_analyzed": 164,
+  "updated_utc": "2027-01-02 18:24:30 UTC",
+  "jobs_analyzed": 157,
   "sources": {
     "remotive": 9,
-    "arbeitnow": 155
+    "arbeitnow": 148
   },
   "methodology": "Exact word-boundary regex taxonomy across live Remotive + Arbeitnow postings",
   "top_skills": [
     {
       "skill": "AI",
-      "count": 75,
-      "demand_pct": 45.7
+      "count": 95,
+      "demand_pct": 60.5
     },
     {
       "skill": "Automation",
-      "count": 28,
-      "demand_pct": 17.1
-    },
-    {
-      "skill": "CRM",
-      "count": 19,
-      "demand_pct": 11.6
+      "count": 35,
+      "demand_pct": 22.3
     },
     {
       "skill": "Python",
-      "count": 17,
-      "demand_pct": 10.4
-    },
-    {
-      "skill": "Customer Success",
-      "count": 14,
-      "demand_pct": 8.5
-    },
-    {
-      "skill": "Excel",
-      "count": 12,
-      "demand_pct": 7.3
-    },
-    {
-      "skill": "Docker",
-      "count": 12,
-      "demand_pct": 7.3
+      "count": 32,
+      "demand_pct": 20.4
     },
     {
       "skill": "Data Analysis",
-      "count": 10,
-      "demand_pct": 6.1
+      "count": 26,
+      "demand_pct": 16.6
     },
     {
-      "skill": "AWS",
-      "count": 10,
-      "demand_pct": 6.1
+      "skill": "CRM",
+      "count": 21,
+      "demand_pct": 13.4
+    },
+    {
+      "skill": "Customer Success",
+      "count": 21,
+      "demand_pct": 13.4
     },
     {
       "skill": "SQL",
-      "count": 8,
-      "demand_pct": 4.9
-    },
-    {
-      "skill": "React",
-      "count": 7,
-      "demand_pct": 4.3
+      "count": 17,
+      "demand_pct": 10.8
     },
     {
       "skill": "Git",
-      "count": 7,
-      "demand_pct": 4.3
-    },
-    {
-      "skill": "TypeScript",
-      "count": 7,
-      "demand_pct": 4.3
+      "count": 16,
+      "demand_pct": 10.2
     },
     {
       "skill": "Project Management",
-      "count": 6,
-      "demand_pct": 3.7
+      "count": 15,
+      "demand_pct": 9.6
+    },
+    {
+      "skill": "Excel",
+      "count": 14,
+      "demand_pct": 8.9
+    },
+    {
+      "skill": "Docker",
+      "count": 13,
+      "demand_pct": 8.3
+    },
+    {
+      "skill": "AWS",
+      "count": 12,
+      "demand_pct": 7.6
+    },
+    {
+      "skill": "TypeScript",
+      "count": 10,
+      "demand_pct": 6.4
+    },
+    {
+      "skill": "Agile",
+      "count": 9,
+      "demand_pct": 5.7
     }
   ],
   "compound_ats_phrases": [
     {
       "phrase": "Cross-Functional",
-      "count": 17
-    },
-    {
-      "phrase": "Customer Success",
-      "count": 11
-    },
-    {
-      "phrase": "Machine Learning",
-      "count": 9
-    },
-    {
-      "phrase": "CI/CD",
-      "count": 8
+      "count": 19
     },
     {
       "phrase": "Project Management",
-      "count": 6
-    },
-    {
-      "phrase": "Data Analysis",
-      "count": 3
+      "count": 15
     },
     {
       "phrase": "Stakeholder Management",
-      "count": 3
+      "count": 13
+    },
+    {
+      "phrase": "Customer Success",
+      "count": 12
+    },
+    {
+      "phrase": "Data Analysis",
+      "count": 7
+    },
+    {
+      "phrase": "CI/CD",
+      "count": 7
+    },
+    {
+      "phrase": "Machine Learning",
+      "count": 5
+    },
+    {
+      "phrase": "GitHub Actions",
+      "count": 1
+    },
+    {
+      "phrase": "REST API",
+      "count": 1
     }
   ],
   "top_categories": [
     {
+      "category": "Engineering",
+      "count": 13
+    },
+    {
       "category": "Sales",
-      "count": 14
+      "count": 9
+    },
+    {
+      "category": "Regional Station Management Europe",
+      "count": 9
+    },
+    {
+      "category": "Value Engineering",
+      "count": 9
     },
     {
       "category": "Product",
-      "count": 12
+      "count": 8
     },
     {
-      "category": "Engineering",
-      "count": 11
-    },
-    {
-      "category": "Remote",
-      "count": 7
-    },
-    {
-      "category": "Sales Engineer",
-      "count": 6
-    },
-    {
-      "category": "Beratung & Projekte",
+      "category": "Social Media Manager",
       "count": 5
     }
   ]
